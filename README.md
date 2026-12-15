@@ -1,4 +1,13 @@
-<h1 align="center">你好，我是 烟囱鸭 🦆</h1>
+<h1 align="center">你好，我是 烟囱鸭</h1>
+
+<p align="center">
+  <img
+    src="assets/study-scout.svg"
+    alt="烟囱鸭 IP 形象：托腮思考的定格动画探员"
+    width="200"
+    height="200"
+  />
+</p>
 
 <p align="center">
   <img
@@ -171,6 +180,6 @@
 ---
 
 <p align="center">
-  🦆 感谢你看到这里 · 欢迎 <a href="https://github.com/yancongya/yancongya/star">⭐ Star 本主页仓库</a><br />
+  <img src="assets/study-scout.svg" alt="烟囱鸭" width="56" height="56" /> 感谢你看到这里 · 欢迎 <a href="https://github.com/yancongya/yancongya/star">⭐ Star 本主页仓库</a><br />
   <sub>贡献图动画由 <a href="https://github.com/yancongya/yancongya/actions/workflows/snake.yml">GitHub Actions</a> 每天自动刷新</sub>
 </p>
