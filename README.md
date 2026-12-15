@@ -163,19 +163,15 @@
 
 ---
 
-## 📈 最近动态
+## 📫 联系我
 
-<!-- 这一段由 GitHub Actions 自动刷新，无需手动维护 -->
+- 💡 **想法 / Bug 反馈**：直接在相关仓库开 [Issue](https://github.com/yancongya)
+- 🤝 **合作 / 交流**：Star 你喜欢的项目，或在仓库里留言，我都会看
+- ⏰ **时区**：中国 · UTC+8
+
+---
 
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-readme-activity-graph.vercel.app/graph?username=yancongya&amp;theme=github-dark"
-    />
-    <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=yancongya&amp;theme=react"
-      alt="最近贡献活动图"
-    />
-  </picture>
+  🦆 感谢你看到这里 · 欢迎 <a href="https://github.com/yancongya/yancongya/star">⭐ Star 本主页仓库</a><br />
+  <sub>贡献图动画由 <a href="https://github.com/yancongya/yancongya/actions/workflows/snake.yml">GitHub Actions</a> 每天自动刷新</sub>
 </p>
