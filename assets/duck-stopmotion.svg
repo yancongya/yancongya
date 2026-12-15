@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 154 166" width="154" height="166" role="img" aria-labelledby="duckTitle duckDesc">
+  <title id="duckTitle">烟囱鸭 · 三轮车定格动画</title>
+  <desc id="duckDesc">8 帧定格动画，关键帧取自 scroll-casebook 的 stopMotionMascot.ts（cruise 节奏 108ms/帧）</desc>
+
+  <defs>
+    <!-- 葱叶到鸭白的竖向渐变（userSpaceOnUse，作用于葱冠局部坐标） -->
+    <linearGradient id="leekGrad" x1="0" y1="-54" x2="0" y2="4" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D4F358" />
+      <stop offset="52%" stop-color="#BFE949" />
+      <stop offset="78%" stop-color="#E5F9A8" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+  </defs>
+
+  <!-- 本地坐标原点即原舞台中的鸭子基准点 (240, 90) -->
+  <g transform="translate(55 82)">
+
+    <!-- 地面投影 -->
+    <ellipse cx="2" cy="68" rx="35" ry="4.2" fill="#1C1B18" opacity="0.14" />
+
+    <!-- 急行速度线（x1/x2 逐帧跳变，等价于源码的 frameIndex % 2） -->
+    <g stroke="#5A554C" stroke-width="1.6" stroke-linecap="round" opacity="0.45">
+      <line x1="48" y1="34" x2="74" y2="34">
+        <animate attributeName="x1" values="48;54;48;54;48;54;48;54;48"
+          dur="0.864s" calcMode="discrete" repeatCount="indefinite" />
+        <animate attributeName="x2" values="74;82;74;82;74;82;74;82;74"
+          dur="0.864s" calcMode="discrete" repeatCount="indefinite" />
+      </line>
+      <line x1="54" y1="48" x2="86" y2="48">
+        <animate attributeName="x1" values="54;50;54;50;54;50;54;50;54"
+          dur="0.864s" calcMode="discrete" repeatCount="indefinite" />
+      </line>
+    </g>
+
+    <!-- 尾尘定格烟雾 -->
+    <g>
+      <animate attributeName="opacity"
+        values="0.85;0.95;0.6;0.3;0.88;0.92;0.52;0.25;0.85"
+        dur="0.864s" calcMode="discrete" repeatCount="indefinite" />
+      <g transform="translate(46 56)">
+        <g>
+          <animateTransform attributeName="transform" type="scale"
+            values="0.72 0.72;1 1;1.18 1.18;0.55 0.55;0.8 0.8;1.08 1.08;1.24 1.24;0.48 0.48;0.72 0.72"
+            dur="0.864s" calcMode="discrete" repeatCount="indefinite" />
+          <circle cx="0" cy="0" r="5.5" fill="#FAF6EE" stroke="#5A554C" stroke-width="1.4" />
+          <circle cx="8" cy="-4" r="3.8" fill="#FFFDF8" stroke="#5A554C" stroke-width="1.2" />
+        </g>
+      </g>
+    </g>
+
+    <!-- 整车 + 鸭：弹跳位移 -> 压扁拉伸（cruise 模式 wheelie 恒为 0，省略 rotate 层） -->
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;0 -2.4;0 0.8;0 -1.6;0 0.2;0 -2.8;0 1.1;0 -1.2;0 0"
+        dur="0.864s" calcMode="discrete" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="scale"
+          values="1 1;0.98 1.03;1.025 0.97;0.99 1.015;1.01 0.99;0.975 1.035;1.03 0.965;0.995 1.01;1 1"
+          dur="0.864s" calcMode="discrete" repeatCount="indefinite" />
+
+        <!-- 1. 后轮 + 橙色踏板车架 -->
+        <g transform="translate(33 55)">
+          <circle cx="0" cy="0" r="8.5" fill="#4A4A4D" stroke="#1C1B18" stroke-width="2.2" />
+          <circle cx="0" cy="0" r="4.2" fill="#707076" />
+          <g>
+            <animateTransform attributeName="transform" type="rotate"
+              values="0;45;90;135;180;225;270;315;0"
+              dur="0.864s" calcMode="discrete" repeatCount="indefinite" />
+            <line x1="-5" y1="0" x2="5" y2="0" stroke="#1C1B18" stroke-width="1.2" />
+          </g>
+        </g>
+
+        <!-- 橙色踏板车身 -->
+        <path d="M -21 44 L 31 46 C 35 46, 37 51, 33 54 L 18 56 L -12 53 Z"
+          fill="#FF9F1C" stroke="#1C1B18" stroke-width="2.3" stroke-linejoin="round" />
+
+        <!-- 2. 左后青色踏板 + 鸭蹼（踏频） -->
+        <g>
+          <animateTransform attributeName="transform" type="translate"
+            values="0 49.24;0 50.23;0 52.21;0 52.87;0 52.54;0 51.33;0 49.845;0 49.075;0 49.24"
+            dur="0.864s" calcMode="discrete" repeatCount="indefinite" />
+          <g transform="translate(-31 0)">
+            <rect x="-6" y="3" width="11" height="4" rx="1.8" fill="#66D7FA" stroke="#1C1B18" stroke-width="1.5" />
+            <path d="M -7 3 C -9 -2, 2 -4, 4 3 Z" fill="#FF9F1C" stroke="#1C1B18" stroke-width="1.8" />
+          </g>
+        </g>
+
+        <!-- 3. 葱冠 + 鸭身（整体摆动） -->
+        <g transform="translate(-2 -16)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate"
+              values="-2.2 0 26;1.4 0 26;3.1 0 26;0.4 0 26;-2.8 0 26;-0.6 0 26;2.8 0 26;-1.1 0 26;-2.2 0 26"
+              dur="0.864s" calcMode="discrete" repeatCount="indefinite" />
+
+            <!-- 背后探头的葱叶 -->
+            <path d="M 14 -38 L 31 -32 L 18 8 Z" fill="#A8D843" stroke="#1C1B18" stroke-width="2.3" stroke-linejoin="round" />
+
+            <!-- 主葱冠 + 鸭身剪影 -->
+            <path d="M -18 -2 C -20 -18, -24 -36, -27 -48 L -11 -47 C -8 -33, -7 -20, -6 -8 C -4 -22, -2 -40, 2 -54 L 28 -44 C 24 -25, 19 -12, 16 2 C 20 18, 22 36, 22 46 L 31 39 C 28 50, 22 57, 13 60 C -4 62, -20 60, -24 53 C -26 42, -23 20, -18 -2 Z"
+              fill="url(#leekGrad)" stroke="#1C1B18" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+
+            <!-- 纸感肚皮阴影 -->
+            <path d="M 15 24 C 18 35, 16 49, 10 54 C 14 48, 15 36, 13 24 Z" fill="#E8E4DA" opacity="0.6" />
+
+            <!-- 表情 -->
+            <ellipse cx="-16" cy="14" rx="5.2" ry="3.1" fill="#FF84A6" opacity="0.9" />
+            <ellipse cx="14" cy="14.5" rx="5.2" ry="3.1" fill="#FF84A6" opacity="0.9" />
+            <line x1="-14" y1="2.5" x2="-6" y2="5" stroke="#1C1B18" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="13" y1="2.5" x2="5" y2="5" stroke="#1C1B18" stroke-width="2.2" stroke-linecap="round" />
+            <ellipse cx="-9.5" cy="8.2" rx="3.2" ry="2.4" fill="#1C1B18" />
+            <ellipse cx="8" cy="8.2" rx="3.2" ry="2.4" fill="#1C1B18" />
+            <circle cx="-10.5" cy="7.5" r="0.85" fill="#FFFDF8" />
+            <circle cx="7" cy="7.5" r="0.85" fill="#FFFDF8" />
+
+            <!-- 黄色鸭喙 + 鼓腮折线 -->
+            <path d="M -14 17 C -14 10, 4 10, 5 17 C 5 22, -14 23, -14 17 Z"
+              fill="#FFE05B" stroke="#1C1B18" stroke-width="2.2" stroke-linejoin="round" />
+            <path d="M -10 21 Q -4.5 25, 1 21" fill="#ECA928" stroke="#1C1B18" stroke-width="1.8" stroke-linecap="round" />
+            <path d="M 5 11.5 C 11 14, 11 21, 4.5 24" fill="none" stroke="#1C1B18" stroke-width="2.2" stroke-linecap="round" />
+          </g>
+        </g>
+
+        <!-- 4. 左后翅膀搭车把 -->
+        <path d="M -21 15 C -33 17, -42 25, -36 28 C -29 29, -22 25, -18 22 Z"
+          fill="#FFFFFF" stroke="#1C1B18" stroke-width="2.3" stroke-linejoin="round" />
+
+        <!-- 5. 转向柱 + 青黄车把（倾斜） -->
+        <g transform="translate(-22 26)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate"
+              values="-1.4;0.5;1.6;0.2;-1.1;0.7;1.5;-0.4;-1.4"
+              dur="0.864s" calcMode="discrete" repeatCount="indefinite" />
+            <rect x="-3.8" y="0" width="7.6" height="24" rx="2" fill="#FFE227" stroke="#1C1B18" stroke-width="2.2" />
+            <rect x="-19" y="-3.5" width="36" height="7.5" rx="3.6" fill="#FFE227" stroke="#1C1B18" stroke-width="2.2" />
+            <rect x="-21" y="-3.5" width="10" height="7.5" rx="3.4" fill="#66D7FA" stroke="#1C1B18" stroke-width="2" />
+            <rect x="9" y="-3.5" width="10" height="7.5" rx="3.4" fill="#66D7FA" stroke="#1C1B18" stroke-width="2" />
+          </g>
+        </g>
+
+        <!-- 6. 右前翅膀握把 -->
+        <path d="M -2 12 C -12 18, -14 26, -6 29 C 1 30, 6 22, 4 14 Z"
+          fill="#FFFFFF" stroke="#1C1B18" stroke-width="2.3" stroke-linejoin="round" />
+
+        <!-- 7. 前大轮 + 橙色前叉 -->
+        <g transform="translate(-21 51)">
+          <circle cx="0" cy="0" r="15.5" fill="#4B4B4E" stroke="#1C1B18" stroke-width="2.5" />
+          <circle cx="0" cy="0" r="8.2" fill="#6F7076" />
+          <g>
+            <animateTransform attributeName="transform" type="rotate"
+              values="0;45;90;135;180;225;270;315;0"
+              dur="0.864s" calcMode="discrete" repeatCount="indefinite" />
+            <line x1="-11" y1="0" x2="11" y2="0" stroke="#2D2D30" stroke-width="1.8" />
+            <line x1="0" y1="-11" x2="0" y2="11" stroke="#2D2D30" stroke-width="1.8" />
+            <circle cx="0" cy="-12.5" r="1.4" fill="#FAF6EE" />
+          </g>
+          <circle cx="0" cy="0" r="3" fill="#FF9F1C" stroke="#1C1B18" stroke-width="1.4" />
+        </g>
+
+        <!-- 橙色前叉罩 -->
+        <path d="M -27 42 C -22 39, -15 41, -13 46 L -28 47 Z"
+          fill="#FF9F1C" stroke="#1C1B18" stroke-width="2.1" stroke-linejoin="round" />
+
+        <!-- 8. 右前鸭蹼 + 青色踏板（踏频） -->
+        <g>
+          <animateTransform attributeName="transform" type="translate"
+            values="0 56.2;0 54.4;0 50.8;0 49.6;0 50.2;0 52.4;0 55.1;0 56.5;0 56.2"
+            dur="0.864s" calcMode="discrete" repeatCount="indefinite" />
+          <g transform="translate(-14 0)">
+            <rect x="-6" y="4" width="13" height="4.5" rx="2" fill="#66D7FA" stroke="#1C1B18" stroke-width="1.6" />
+            <path d="M -5 4 C -4 -2, 3 -3, 7 4 Z" fill="#FF9F1C" stroke="#1C1B18" stroke-width="2" stroke-linejoin="round" />
+          </g>
+        </g>
+
+      </g>
+    </g>
+  </g>
+</svg>
