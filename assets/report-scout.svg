@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" role="img" aria-labelledby="scene-title">
+  <title id="scene-title">刷案簿：CLI 采证、热力日历与趋势核验手绘定格动画</title>
+  <style>
+    .actor,.work,.flick,.tick,.stare,.gaze {
+      animation-duration: 3.6s;
+      animation-timing-function: steps(1, end);
+      animation-iteration-count: infinite;
+    }
+    .actor { animation-name: peek-pop-cel; transform-origin: 144px 226px; }
+    .gaze { animation-name: gaze-scan-cel; }
+    .work { animation-name: ledger-stamp-cel; transform-origin: 234px 206px; }
+    .flick { animation-name: spark-cel; }
+    .tick { animation-name: check-cel; }
+    .stare { animation-name: stare-cel; transform-origin: 120px 140px; }
+    @keyframes peek-pop-cel {
+      0%,100% { transform: none; }
+      16%,64% { transform: translateY(4px) rotate(-1.6deg); }
+      34%,82% { transform: translateY(-3px) rotate(1.4deg); }
+      50% { transform: translateY(1px) rotate(-.6deg); }
+    }
+    @keyframes gaze-scan-cel {
+      0%,100% { transform: none; }
+      18% { transform: translate(-4px, 0); }
+      38% { transform: translate(4px, -1px); }
+      58% { transform: translate(0, 1px); }
+      78% { transform: translate(-3px, 0); }
+    }
+    @keyframes ledger-stamp-cel {
+      0%,27%,100% { transform: none; }
+      28%,48% { transform: translate(-3px, -6px) rotate(-14deg); }
+      52%,74% { transform: translate(0, 2px) rotate(4deg); }
+      76%,94% { transform: translate(-2px, -3px) rotate(-6deg); }
+    }
+    @keyframes spark-cel {
+      0%,30%,62%,88% { opacity: .18; }
+      14%,76%,100% { opacity: 1; }
+      46% { opacity: .62; }
+    }
+    @keyframes check-cel {
+      0%,44% { opacity: 0; }
+      52%,92% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    @keyframes stare-cel {
+      0%,100% { transform: none; }
+      25%,75% { transform: scale(1.03) translate(-1px, -1px); }
+      50% { transform: scale(.98) translate(1px, 1px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .actor,.work,.flick,.tick,.stare,.gaze { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="modal-report-leek" x1="146" y1="26" x2="146" y2="212" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ceec51" />
+      <stop offset="56%" stop-color="#bfe549" />
+      <stop offset="80%" stop-color="#edf9bf" />
+      <stop offset="100%" stop-color="#fffdf8" />
+    </linearGradient>
+    <clipPath id="report-ledge-clip">
+      <rect x="0" y="0" width="280" height="224" />
+    </clipPath>
+  </defs>
+
+  <!-- Subtle background report slips tucked beside the peeking IP character -->
+  <g stroke="#1c1b18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-9 44 188)">
+      <path d="M18 164l46-3 3 58-48 2z" fill="#e2be8a" stroke="none" transform="translate(3 4)" />
+      <path d="M17 162l47-2 2 57-48 2z" fill="#fff4da" />
+      <path d="M18 176l47-1" fill="none" />
+      <path d="M27 186h10m6 0h11m-27 10h10m6 0h11" fill="none" stroke="#baa07a" stroke-width="2" />
+      <path class="tick" d="M40 206l5 5 11-12" fill="none" stroke="#d94322" stroke-width="3" />
+    </g>
+
+    <g transform="rotate(7 235 190)">
+      <path d="M202 162l54-2 3 58-56 2z" fill="#bfa882" stroke="none" transform="translate(3 4)" />
+      <path d="M201 160l55-2 3 58-57 2z" fill="#fff8ea" />
+      <path d="M211 196l9-7 9 4 11-14 8 3" fill="none" stroke="#d94322" stroke-width="2.8" />
+      <path d="M210 208h36" fill="none" stroke="#8a7e6b" stroke-width="1.8" />
+    </g>
+  </g>
+
+  <!-- Exact 「盯——」 Peeking Scallion Duck Hero matching the card character & reference sticker -->
+  <g clip-path="url(#report-ledge-clip)">
+    <g class="actor">
+      <g stroke="#1c1b18" stroke-linecap="round" stroke-linejoin="round">
+        <!-- Small 3rd green leaf behind right side -->
+        <path d="M209 103l30 16-24 62z" fill="#a4d140" stroke-width="4.4" />
+
+        <!-- Signature wide two-pronged green-to-white Scallion Duck body peeking behind ledge -->
+        <path
+          d="M66 226c-4-47-12-104-21-148l48-15c7 34 11 66 13 94 7-42 15-88 28-127l89 15c-11 49-20 97-24 143 3 13 5 26 5 38z"
+          fill="url(#modal-report-leek)"
+          stroke-width="5"
+        />
+
+        <!-- Inner olive fold shadow strip on left prong -->
+        <path
+          d="M72 72l13-4c6 30 10 59 12 85l-13 2c-3-28-7-56-12-83z"
+          fill="#80a82e"
+          opacity=".34"
+          stroke="none"
+        />
+
+        <!-- Signature pastel pink oval cheeks -->
+        <ellipse cx="83" cy="204" rx="13" ry="7" fill="#ff89aa" stroke="none" opacity=".9" />
+        <ellipse cx="182" cy="204" rx="13" ry="7" fill="#ff89aa" stroke="none" opacity=".9" />
+
+        <!-- Determined inward-slanted brows + solid black tilted oval eyes (no white dots, matching sticker!) -->
+        <path d="M97 173l20 8.5m51-8.5-20 8.5" fill="none" stroke-width="4.6" />
+        <g class="gaze" fill="#1c1b18" stroke="none">
+          <ellipse cx="109" cy="189" rx="9" ry="5.8" transform="rotate(-17 109 189)" />
+          <ellipse cx="160" cy="189" rx="9" ry="5.8" transform="rotate(17 160 189)" />
+        </g>
+
+        <!-- Plump yellow dome bill resting on ledge + right cheek crease -->
+        <path d="M106 225c2-26 52-26 54 0z" fill="#ffe05b" stroke-width="4.4" />
+        <path d="M161 200c11 6 12 19 3 25" fill="none" stroke-width="3.8" />
+      </g>
+
+      <!-- Bold 「盯——」 ink callout overlapping left edge and sweeping across the stalks -->
+      <g class="stare" fill="none" stroke="#1c1b18" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M24 114h19v47H24z M24 129h19 M24 145h19 M51 117h27 M65 117v44l-8-3" stroke-width="5.5" />
+        <path d="M94 134c42-2 94-1 138 6" stroke-width="6.2" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Bottom horizon desk ledge -->
+  <line x1="20" y1="224" x2="260" y2="224" stroke="#1c1b18" stroke-width="5.2" stroke-linecap="round" />
+
+  <!-- Animated audit red pencil ticking the daily casebook chart (.work keeps 0%..27% still for check_plugin_art timing) -->
+  <g class="work" stroke="#1c1b18" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M214 196l28-19 5 7-28 19-9 2z" fill="#d94322" stroke-width="2.4" />
+    <path d="M210 205l5-7 4 5z" fill="#fff8ea" stroke-width="1.8" />
+  </g>
+
+  <!-- Loose ink flicks & yellow star accent -->
+  <g class="flick" fill="none" stroke="#d94322" stroke-linecap="round">
+    <path d="M240 62l13-9m-7 19 15 0m-31-14 3-11" stroke-width="2.8" />
+  </g>
+  <path d="M46 42l4 8 8 3-8 3-4 8-3-8-8-3 8-3z" fill="#ffe05b" stroke="#1c1b18" stroke-width="2" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 94" width="186" height="94" role="img" aria-label="RustWTM · Windows 系统 · fork · ★ 0　·　推送 2026-12-11">
+<title>RustWTM · Windows 系统 · fork · ★ 0　·　推送 2026-12-11</title>
+<style>
+  .panel{fill:#f8faf7;stroke:#d3ded8}text{fill:#1c2923;font-family:system-ui,"Microsoft YaHei UI","PingFang SC",sans-serif}
+  .name{font-size:19px;font-weight:750}.tag{fill:#53606b;font-size:12px;font-weight:650}
+  .meta{fill:#53655c;font:11.5px system-ui,sans-serif}.edge{stroke:#dce6e0}.arrow{stroke:#53606b;fill:none}
+  @media(prefers-color-scheme:dark){
+    .panel{fill:#16221c;stroke:#3a4f44}text{fill:#eef6ee}.tag{fill:#b2c0cb}
+    .meta{fill:#b9cbbf}.edge{stroke:#364b40}.arrow{stroke:#b2c0cb}
+  }
+</style>
+<rect class="panel" x=".5" y=".5" width="185" height="93" rx="9"/>
+<text x="12" y="20" class="tag">Windows 系统 · fork</text>
+<path class="arrow" d="M160 17h12m-5-4 5 4-5 4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="12" y="47" class="name">RustWTM</text>
+<path class="edge" d="M12 59h162"/>
+<text x="12" y="77" class="meta">★ 0　·　推送 2026-12-11</text>
+</svg>
