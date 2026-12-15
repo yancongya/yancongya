@@ -101,7 +101,6 @@
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&amp;logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&amp;logoColor=white" alt="Vue.js" />
   <img src="https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&amp;logoColor=000000" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&amp;logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Windows-0078D4?logo=windows&amp;logoColor=white" alt="Windows" />
   <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&amp;logoColor=white" alt="Android" />
