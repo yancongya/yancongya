@@ -47,10 +47,14 @@
 ## 技术栈
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,ts,py,cs,kotlin,tauri,vue,githubactions&amp;theme=dark" />
-  <img src="https://skillicons.dev/icons?i=rust,ts,py,cs,kotlin,tauri,vue,githubactions&amp;theme=light" width="350" alt="Rust、TypeScript、Python、C#、Kotlin、Tauri、Vue、GitHub Actions" />
-</picture>
+  <img src="assets/tech-stack/rust.svg" width="38" height="38" alt="Rust" />
+  <img src="assets/tech-stack/typescript.svg" width="38" height="38" alt="TypeScript" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack/python-dark.svg" /><img src="assets/tech-stack/python-light.svg" width="38" height="38" alt="Python" /></picture>
+  <img src="assets/tech-stack/csharp.svg" width="38" height="38" alt="C#" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack/kotlin-dark.svg" /><img src="assets/tech-stack/kotlin-light.svg" width="38" height="38" alt="Kotlin" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack/tauri-dark.svg" /><img src="assets/tech-stack/tauri-light.svg" width="38" height="38" alt="Tauri" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack/vue-dark.svg" /><img src="assets/tech-stack/vue-light.svg" width="38" height="38" alt="Vue" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack/github-actions-dark.svg" /><img src="assets/tech-stack/github-actions-light.svg" width="38" height="38" alt="GitHub Actions" /></picture>
 </p>
 
 ## 联系
