@@ -47,7 +47,7 @@
 ## 技术栈
 
 <p>
-  <img src="assets/tech-stack.svg?v=stack-v3" width="880" alt="技术栈：Rust、TypeScript、Python、C#、Kotlin、Tauri、Vue、GitHub Actions" />
+  <img src="assets/tech-stack.svg?v=stack-v4" width="880" alt="技术栈：Rust、TypeScript、Python、C#、Kotlin、Tauri、Vue、GitHub Actions" />
 </p>
 
 ## 联系
