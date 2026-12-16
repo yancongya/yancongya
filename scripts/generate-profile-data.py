@@ -158,18 +158,35 @@ def repo_card(name, info):
 """
 
 
-def event_icon(x, y, label):
+def event_kind(label):
     if label == "标星":
-        shape = '<path fill="#d79a23" d="m8 0 2.3 4.9 5.4.7-4 3.8 1 5.4L8 12.2 3.3 14.8l1-5.4-4-3.8 5.4-.7Z"/>'
-    elif label == "Fork":
-        shape = ('<g fill="none" class="event-fork" stroke-width="1.6">'
+        return "star"
+    if label == "Fork":
+        return "fork"
+    if label.startswith("创建"):
+        return "create"
+    if label == "推送":
+        return "push"
+    return "other"
+
+
+def event_icon(x, y, label):
+    kind = event_kind(label)
+    if kind == "star":
+        shape = '<path class="k-star" d="m8 0 2.3 4.9 5.4.7-4 3.8 1 5.4L8 12.2 3.3 14.8l1-5.4-4-3.8 5.4-.7Z"/>'
+    elif kind == "fork":
+        shape = ('<g fill="none" class="k-fork" stroke-width="1.7">'
                  '<path d="M4 5v1a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2V5M8 8v3"/>'
                  '<circle cx="4" cy="3" r="2"/><circle cx="12" cy="3" r="2"/>'
                  '<circle cx="8" cy="13" r="2"/></g>')
-    elif label.startswith("创建"):
-        shape = '<path class="event-create" d="M8 0q1.3 6.7 8 8-6.7 1.3-8 8Q6.7 9.3 0 8 6.7 6.7 8 0Z"/>'
+    elif kind == "create":
+        shape = '<path class="k-create" d="M8 0q1.3 6.7 8 8-6.7 1.3-8 8Q6.7 9.3 0 8 6.7 6.7 8 0Z"/>'
+    elif kind == "push":
+        shape = ('<g fill="none" class="k-push" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'
+                 '<path d="M8 10.2V2.6M4.9 5.7 8 2.6l3.1 3.1"/>'
+                 '<path d="M3.2 10.2v2.4a1.3 1.3 0 0 0 1.3 1.3h7a1.3 1.3 0 0 0 1.3-1.3v-2.4"/></g>')
     else:
-        shape = '<circle class="event-other" cx="8" cy="8" r="3.2"/>'
+        shape = '<circle class="k-other" cx="8" cy="8" r="3"/>'
     return f'<g transform="translate({x} {y})" aria-hidden="true">{shape}</g>'
 
 
@@ -179,38 +196,104 @@ def activity_card(recent, *, compact=False, still=False):
     source = (Path(__file__).resolve().parents[1] / "assets" / art).read_text(encoding="utf-8")
     illustration = source.split(">", 1)[1].rsplit("</svg>", 1)[0]
     illustration = re.sub(r"<title\\b[^>]*>[^<]*</title>", "", illustration, count=1)
-    duck_x, duck_y, scale = (368, -15, .39) if compact else (654, -17, .51)
-    activity = [
-        '<style>.event-fork{stroke:#79c0ff}.event-create{fill:#d2a8ff}.event-other{fill:#8b949e}'
-        '.row-line{stroke:#30363d}.event-kind{font-size:14px;font-weight:650}'
-        '@media(prefers-color-scheme:light){.event-fork{stroke:#0969da}'
-        '.event-create{fill:#8250df}.row-line{stroke:#d8dee4}}</style>',
-        text(pad, 36, "公开活动", "heading"),
-        f'<g class="activity-mascot" transform="translate({duck_x} {duck_y}) scale({scale})" aria-hidden="true">{illustration}</g>',
-    ]
-    for i, label in enumerate(("标星", "Fork", "创建")):
-        x = pad + 73*i
-        activity += [event_icon(x, 51, label), text(x+22, 64, label, "muted")]
+    if compact:
+        row_top, row_h, chip, chip_pad, icon_pad = 54, 34, 24, 5, 4
+        title_y, meta_y = 34, 32
+        kind_x, repo_x = pad + 34, pad + 96
+        wm_x, wm_y, wm_scale = 406, 132, .36
+    else:
+        row_top, row_h, chip, chip_pad, icon_pad = 62, 38, 28, 5, 6
+        title_y, meta_y = 40, 38
+        kind_x, repo_x = pad + 38, pad + 114
+        wm_x, wm_y, wm_scale = 666, 128, .6
+    rows = max(1, len(recent))
+    height = row_top + rows * row_h + (12 if compact else 14)
+    date_right = width - pad
+    wm_size = 280 * wm_scale
+    clip_right = date_right - (42 if compact else 46)
+    heading_style = ' style="font-size:19px"' if compact else ''
+    meta_size = ' style="font-size:11.5px"' if compact else ''
+    repo_class = "repo" if not compact else "repo compact"
 
-    row_top = 91 if compact else 109
-    date_x = width - pad - 45
-    repo_x = pad + 119
-    activity.append(f'<defs><clipPath id="repo-label"><rect x="{repo_x}" y="{row_top}"'
-                    f' width="{date_x-repo_x-16}" height="350"/></clipPath></defs>')
+    parts = [
+        '<style>'
+        '.panel{fill:#fbfaf5;stroke:#d8e0d2}'
+        'text{fill:#193025;stroke:none;paint-order:normal;font-family:system-ui,"Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",sans-serif}'
+        '.heading{font-size:21px;font-weight:750;letter-spacing:.2px}'
+        '.meta{fill:#5f7769;font-size:12px;font-weight:550}'
+        '.muted{fill:#5f7769;font-size:12px}'
+        '.row-line{stroke:#dfe6d7}'
+        '.repo{fill:#193025;font-size:15px;font-weight:600}'
+        '.repo.compact{font-size:14px}'
+        '.kind{font-size:12.5px;font-weight:650}'
+        '.k-star{fill:#b7791f}.chip-star{fill:#b7791f;fill-opacity:.13}'
+        '.k-fork{stroke:#1b63c9}.chip-fork{fill:#1b63c9;fill-opacity:.11}'
+        '.k-create{fill:#7443c4}.chip-create{fill:#7443c4;fill-opacity:.12}'
+        '.k-push{stroke:#177a36}.chip-push{fill:#177a36;fill-opacity:.12}'
+        '.k-other{fill:#63776b}.chip-other{fill:#63776b;fill-opacity:.12}'
+        '.t-star{fill:#94600f}.t-fork{fill:#1a5cbb}.t-create{fill:#6937bd}.t-push{fill:#136b2e}.t-other{fill:#5b6f63}'
+        '.mascot{opacity:.22}.mascot.compact{opacity:.17}'
+        '@media(prefers-color-scheme:dark){'
+        '.panel{fill:#111914;stroke:#2c3d34}'
+        'text{fill:#edf5e9}'
+        '.meta,.muted{fill:#93ad9f}'
+        '.row-line{stroke:#24332c}'
+        '.repo{fill:#e9f2e6}'
+        '.k-star{fill:#f0b232}.chip-star{fill:#f0b232;fill-opacity:.16}'
+        '.k-fork{stroke:#7cc4f5}.chip-fork{fill:#7cc4f5;fill-opacity:.15}'
+        '.k-create{fill:#c9a6ff}.chip-create{fill:#c9a6ff;fill-opacity:.15}'
+        '.k-push{stroke:#5cc97d}.chip-push{fill:#5cc97d;fill-opacity:.15}'
+        '.k-other{fill:#8fa69a}.chip-other{fill:#8fa69a;fill-opacity:.14}'
+        '.t-star{fill:#f0b232}.t-fork{fill:#8ccbf7}.t-create{fill:#cfb0ff}.t-push{fill:#6fd18d}.t-other{fill:#9db3a6}'
+        '.mascot{opacity:.23}.mascot.compact{opacity:.20}'
+        '}'
+        '</style>',
+        f'<defs>'
+        f'<clipPath id="act-card"><rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="12"/></clipPath>'
+        f'<radialGradient id="act-glow" cx="1" cy="1" r="1">'
+        f'<stop offset="0" stop-color="#cfe95a" stop-opacity=".20"/><stop offset="1" stop-color="#cfe95a" stop-opacity="0"/>'
+        f'</radialGradient>'
+        f'<linearGradient id="act-fade" x1="{wm_x}" y1="{wm_y}" x2="{wm_x + wm_size:g}" y2="{wm_y + wm_size:g}" gradientUnits="userSpaceOnUse">'
+        f'<stop offset="0" stop-color="#000"/><stop offset=".38" stop-color="#4a4a4a"/><stop offset="1" stop-color="#fff"/>'
+        f'</linearGradient>'
+        f'<mask id="act-mask" maskUnits="userSpaceOnUse" x="{wm_x}" y="{wm_y}" width="{wm_size:g}" height="{wm_size:g}">'
+        f'<rect x="{wm_x}" y="{wm_y}" width="{wm_size:g}" height="{wm_size:g}" fill="url(#act-fade)"/>'
+        f'</mask>'
+        f'<clipPath id="repo-label"><rect x="{repo_x}" y="{row_top}" width="{clip_right - repo_x}" height="{rows * row_h}"/></clipPath>'
+        f'</defs>',
+        f'<rect class="panel" x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="12"/>',
+        f'<g clip-path="url(#act-card)">'
+        f'<circle cx="{width}" cy="{height}" r="{int(wm_size * 1.15)}" fill="url(#act-glow)"/>'
+        f'<g class="mascot{" compact" if compact else ""}" mask="url(#act-mask)"><g transform="translate({wm_x} {wm_y}) scale({wm_scale})">{illustration}</g></g>'
+        f'</g>',
+        text(pad, title_y, "公开活动", "heading").replace('class="heading"', f'class="heading"{heading_style}'),
+    ]
+    if recent:
+        meta = f"最近 {len(recent)} 条"
+        if not compact:
+            meta += f" · 截至 {recent[0][0]:%m-%d}"
+        parts.append(f'<text x="{width - pad}" y="{meta_y}" class="meta" text-anchor="end"{meta_size}>{meta}</text>')
+
+    offset_x = (chip - 16) // 2
     for i, (day, label, name) in enumerate(recent):
-        y = row_top+i*31
-        # Reserve a clear date column and preserve the full repository in the title.
-        max_chars = 32 if compact else 65
-        shown = name if len(name) <= max_chars else name[:max_chars-1] + "…"
-        activity += [f'<g><title>{day.isoformat()} UTC · {escape(label)} · {escape(name)}</title>',
-                     f'<path class="row-line" d="M{pad} {y}H{width-pad}"/>',
-                     event_icon(pad, y+8, label), text(pad+24, y+21, label, "event-kind"),
-                     f'<g clip-path="url(#repo-label)">{text(repo_x, y+21, shown)}</g>',
-                     text(date_x, y+21, day.isoformat()[5:], "muted"), '</g>']
+        y = row_top + i * row_h
+        kind = event_kind(label)
+        max_chars = 30 if compact else 60
+        shown = name if len(name) <= max_chars else name[:max_chars - 1] + "…"
+        center = y + row_h // 2
+        parts += [
+            f'<g><title>{day.isoformat()} UTC · {escape(label)} · {escape(name)}</title>',
+            f'<path class="row-line" d="M{pad} {y}H{date_right}"/>',
+            f'<rect class="chip chip-{kind}" x="{pad}" y="{y + chip_pad}" width="{chip}" height="{chip}" rx="{8 if compact else 8}"/>',
+            event_icon(pad + icon_pad, y + chip_pad + icon_pad, label),
+            text(kind_x, center + 4, label, f"kind t-{kind}"),
+            f'<g clip-path="url(#repo-label)">{text(repo_x, center + 5, shown, repo_class)}</g>',
+            f'<text x="{date_right}" y="{center + 4}" class="muted" text-anchor="end">{day.isoformat()[5:]}</text>',
+            '</g>',
+        ]
     if not recent:
-        activity.append(text(pad, row_top+22, "没有可确认的近期公开事件", "muted"))
-    return svg("GitHub 公开活动 · 标星、Fork、创建和其他近期事件", row_top+max(1, len(recent))*31+10,
-               activity, width=width)
+        parts.append(text(pad, row_top + row_h // 2 + 4, "没有可确认的近期公开事件", "muted"))
+    return svg("GitHub 公开活动 · 标星、Fork、创建和推送等近期事件", height, parts, width=width)
 
 
 def activity_grid(daily):

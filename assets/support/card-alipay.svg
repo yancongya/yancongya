@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="576" height="352" viewBox="0 0 576 352" role="img" aria-label="支付宝，请我喝杯冰美式">
+<title>支付宝 · 请我喝杯冰美式</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4FA8FF"/><stop offset="1" stop-color="#0F6FE6"/></linearGradient>
+<clipPath id="card"><rect x="0" y="0" width="576" height="352" rx="32"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="576" height="352" fill="url(#bg)"/>
+<circle cx="528.841" cy="-34.6883" r="170" fill="#ffffff" opacity=".12"/>
+<circle cx="63.124" cy="393.686" r="160" fill="#ffffff" opacity=".08"/>
+<g transform="translate(-46 199.929) scale(11.25)" fill="#ffffff" opacity="0.105"><path d="M19.695 15.07c3.426 1.158 4.203 1.22 4.203 1.22V3.846c0-2.124-1.705-3.845-3.81-3.845H3.914C1.808.001.102 1.722.102 3.846v16.31c0 2.123 1.706 3.845 3.813 3.845h16.173c2.105 0 3.81-1.722 3.81-3.845v-.157s-6.19-2.602-9.315-4.119c-2.096 2.602-4.8 4.181-7.607 4.181-4.75 0-6.361-4.19-4.112-6.949.49-.602 1.324-1.175 2.617-1.497 2.025-.502 5.247.313 8.266 1.317a16.796 16.796 0 0 0 1.341-3.302H5.781v-.952h4.799V6.975H4.77v-.953h5.81V3.591s0-.409.411-.409h2.347v2.84h5.744v.951h-5.744v1.704h4.69a19.453 19.453 0 0 1-1.986 5.06c1.424.52 2.702 1.011 3.654 1.333m-13.81-2.032c-.596.06-1.71.325-2.321.869-1.83 1.608-.735 4.55 2.968 4.55 2.151 0 4.301-1.388 5.99-3.61-2.403-1.182-4.438-2.028-6.637-1.809"/></g>
+<path d="M12 0c0 5-4 9-9 9 5 0 9 4 9 9 0-5 4-9 9-9-5 0-9-4-9-9z" transform="translate(236 56.46) scale(1.262)" fill="#ffffff" opacity="0.497"/>
+<path d="M12 0c0 5-4 9-9 9 5 0 9 4 9 9 0-5 4-9 9-9-5 0-9-4-9-9z" transform="translate(262 96.47) scale(0.549)" fill="#ffffff" opacity="0.378"/>
+<path d="M12 0c0 5-4 9-9 9 5 0 9 4 9 9 0-5 4-9 9-9-5 0-9-4-9-9z" transform="translate(512 297.74) scale(0.603)" fill="#ffffff" opacity="0.214"/>
+<path d="M12 0c0 5-4 9-9 9 5 0 9 4 9 9 0-5 4-9 9-9-5 0-9-4-9-9z" transform="translate(72 62.29) scale(0.623)" fill="#ffffff" opacity="0.247"/>
+<circle cx="300" cy="309.6" r="8" fill="#ffffff" opacity="0.127"/>
+<circle cx="322" cy="264.2" r="5" fill="#ffffff" opacity="0.166"/>
+<circle cx="250" cy="239.0" r="4" fill="#ffffff" opacity="0.064"/>
+<circle cx="532" cy="261.8" r="6" fill="#ffffff" opacity="0.108"/>
+<rect x="344" y="82" width="204" height="204" rx="30" fill="#001133" opacity=".16"/>
+<rect x="344" y="76" width="204" height="204" rx="30" fill="#ffffff"/>
+<image x="358" y="90" width="176" height="176" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALAAAACwCAIAAAAg1XMJAAAEj0lEQVR42u3d0Y7bMAxE0W6x///L26cCBYoFJHFGdotzHwMncZwBOaYp6uPr6+sH8JufLgEIAgQBggBBYMrn3y99fHzEv2ZyLzM5n+++98/P3D3mu/P57piV3757Pr3/RYQAQYAgcO4h3pD7d9/byLuT377rS3b9R+9/ESFAECAIZDzEbj7ezW279+uTXL5SV1h5PfUbU3WF7P8iQoAgQBDIe4ib7ObaybOD3c9peIL39K2JECAIEATe6yF28/cbcvmkXrJybu16jAgBggBB4EkPkcptkzrBxE+svDflYybHNK6nCAGCAEHgtodorAWY9CXs3utPehVT/ROp69D+X0QIEAQIAnsJ/X7lfOIJJvWM9jrPSX2lV1cQIUAQIAg8U4dYyX/PzjM4O749+6G9rnXiY0QIEAQIAi0PkfIKk/y60nu4W7eY+JWU52gck/J8IgQIAgSBvUTzd0aZ1Nvf8N6b8xueeu7QmJUpQoAgQBCY1iFWclIjv07WTaTuxd/Qq9E4h/XrJkKAIEAQOK9DTO53J6RqDO31Djd7LO73bIoQIAgQBM49RGotw9LXX1w30fYuu7+3fQ5nv12EAEGAIHCvDjHJYSu5rdHr0DjP+l9V6DXhISBlgCDQqkOkcnxjrcdNf/OGHtLJsxIRAlIGCAJxPs/ydOr5Qmqf60l/Rttz7NZR2vt964eAlAGCQKsOMcmjjdmRE9/QeNbQ7nO82YMpQoAgQBBI1iFW9p2azIl6qraf8kM3Z1pPfq/5EJAyQBC4XYdo70+Rqnns5uZ2j8XkmrxnXYkIAYIAQeDcQ7TrCo01iql83/AHk+vZnmFlXQakDBAEbniIVB5trKdo7MHd8A0Tb7TimeZ+S4QAQYAgsMhGP8TkmEbN4A39kpP3puoW2ZlgIgQIAgSBTB2icY/e3kO8PYeqvS/Xs7O5RAgQBAgCGQ+R8hO7OS/lLdpzI3a90c31sWe+TYQAQYAgsMhnwIaE5hk0agaT+/Wn9gS5M9NahABBgCCQr0M09pho5LzG7Min+jwaNZWzGo8IAYIAQSDjIVL5qVF7v/nsYLfGcHOvL/tlQMoAQeAtHiKVyxv1iZs1hvY61V0vcsdniBAgCBAE8h6inadv7sHd9j0N/3Gn7iJCgCBAEFjkcD5EKk+n+iFSz1Mmn9N+RrN7fc78mQgBggBB4NxDpPJTux9id43Drh9KrR9p+4BsXUeEAEGAILCa7Ob9EKk8msqFjT2rUt7ibeiHgJQBgkDLQ1S+svDcoT1Dc9dzpLxRu6+Ch4CUAYLAMZ9neXR+v5v1H6lnHyueZnJ9Jn7izl4eIgQIAgSBcw+Ryv3t2dW733vz/BvrU1L7eKlDQMoAQeCGh2jk+N33Zmcond3TT2ZRp+oHjeNFCBAECAI3PESKxnyIlfydqj00njs0nlOcXWcRAgQBgsB7PcQk/03y7r+yZnVy3SafKUKAIEAQaHmIVF9kY/+Idg0gNS8rNe+h57dECBAECAIZD3Fz/sFuft19vTGvqbFX+KTeoB8CUgYIAtd4YD4ERAgQBAgCBAGCwH/NL+UMh5CBWC0LAAAAAElFTkSuQmCC" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALAAAACwCAIAAAAg1XMJAAAEj0lEQVR42u3d0Y7bMAxE0W6x///L26cCBYoFJHFGdotzHwMncZwBOaYp6uPr6+sH8JufLgEIAgQBggBBYMrn3y99fHzEv2ZyLzM5n+++98/P3D3mu/P57piV3757Pr3/RYQAQYAgcO4h3pD7d9/byLuT377rS3b9R+9/ESFAECAIZDzEbj7ezW279+uTXL5SV1h5PfUbU3WF7P8iQoAgQBDIe4ib7ObaybOD3c9peIL39K2JECAIEATe6yF28/cbcvmkXrJybu16jAgBggBB4EkPkcptkzrBxE+svDflYybHNK6nCAGCAEHgtodorAWY9CXs3utPehVT/ROp69D+X0QIEAQIAnsJ/X7lfOIJJvWM9jrPSX2lV1cQIUAQIAg8U4dYyX/PzjM4O749+6G9rnXiY0QIEAQIAi0PkfIKk/y60nu4W7eY+JWU52gck/J8IgQIAgSBvUTzd0aZ1Nvf8N6b8xueeu7QmJUpQoAgQBCY1iFWclIjv07WTaTuxd/Qq9E4h/XrJkKAIEAQOK9DTO53J6RqDO31Djd7LO73bIoQIAgQBM49RGotw9LXX1w30fYuu7+3fQ5nv12EAEGAIHCvDjHJYSu5rdHr0DjP+l9V6DXhISBlgCDQqkOkcnxjrcdNf/OGHtLJsxIRAlIGCAJxPs/ydOr5Qmqf60l/Rttz7NZR2vt964eAlAGCQKsOMcmjjdmRE9/QeNbQ7nO82YMpQoAgQBBI1iFW9p2azIl6qraf8kM3Z1pPfq/5EJAyQBC4XYdo70+Rqnns5uZ2j8XkmrxnXYkIAYIAQeDcQ7TrCo01iql83/AHk+vZnmFlXQakDBAEbniIVB5trKdo7MHd8A0Tb7TimeZ+S4QAQYAgsMhGP8TkmEbN4A39kpP3puoW2ZlgIgQIAgSBTB2icY/e3kO8PYeqvS/Xs7O5RAgQBAgCGQ+R8hO7OS/lLdpzI3a90c31sWe+TYQAQYAgsMhnwIaE5hk0agaT+/Wn9gS5M9NahABBgCCQr0M09pho5LzG7Min+jwaNZWzGo8IAYIAQSDjIVL5qVF7v/nsYLfGcHOvL/tlQMoAQeAtHiKVyxv1iZs1hvY61V0vcsdniBAgCBAE8h6inadv7sHd9j0N/3Gn7iJCgCBAEFjkcD5EKk+n+iFSz1Mmn9N+RrN7fc78mQgBggBB4NxDpPJTux9id43Drh9KrR9p+4BsXUeEAEGAILCa7Ob9EKk8msqFjT2rUt7ibeiHgJQBgkDLQ1S+svDcoT1Dc9dzpLxRu6+Ch4CUAYLAMZ9neXR+v5v1H6lnHyueZnJ9Jn7izl4eIgQIAgSBcw+Ryv3t2dW733vz/BvrU1L7eKlDQMoAQeCGh2jk+N33Zmcond3TT2ZRp+oHjeNFCBAECAI3PESKxnyIlfydqj00njs0nlOcXWcRAgQBgsB7PcQk/03y7r+yZnVy3SafKUKAIEAQaHmIVF9kY/+Idg0gNS8rNe+h57dECBAECAIZD3Fz/sFuft19vTGvqbFX+KTeoB8CUgYIAtd4YD4ERAgQBAgCBAGCwH/NL+UMh5CBWC0LAAAAAElFTkSuQmCC"/>
+<rect x="338.1" y="70.1" width="215.8" height="215.8" rx="35.9" fill="none" stroke="#ffffff" stroke-width="2.4" opacity="0.202"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#ffffff">
+<text x="36" y="92" font-size="19" font-weight="500" letter-spacing="2" opacity=".78">支持开发</text>
+<text x="36" y="150" font-size="43" font-weight="700">支付宝</text>
+<text x="36" y="196" font-size="23" font-weight="400" opacity=".96">请我喝杯冰美式</text>
+<rect x="36" y="254" width="156" height="46" rx="23" fill="#ffffff" fill-opacity=".16" stroke="#ffffff" stroke-opacity=".38" stroke-width="1.5"/>
+<text x="58" y="284" font-size="21" font-weight="600" opacity=".96">扫码支持</text>
+<path d="M152 277h17m-6-6 6 6-6 6" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9" transform="translate(2.46 0)"/>
+</g>
+</g>
+</svg>

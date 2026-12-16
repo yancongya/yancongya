@@ -1,17 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="256" viewBox="0 0 960 256" role="img" aria-labelledby="title desc">
 <title id="title">烟囱鸭 · @yancongya</title>
-<desc id="desc">手绘定格烟囱鸭。我做动画，也给创作者写工具。After Effects 扩展、桌面效率工具与 Agent Skills。2020 年加入 GitHub。</desc>
+<desc id="desc">手绘定格烟囱鸭。做动画的，偶尔捣鼓点乱七八糟的。After Effects 扩展、桌面效率工具与 Agent Skills。2020 年加入 GitHub。</desc>
 <style>
-.bg{fill:#fafaf6;stroke:#dce4da} .ink,.num{fill:#193025} .body{fill:#253d30} .handle,.stats-label{fill:#4b6557} .divider{stroke:#d1ded3}
-.handle{font-size:20px;font-weight:550} .num{font-size:24px;font-weight:750} .stats-label{font-size:17px;font-weight:550} .pill-text{fill:var(--ink);font-size:15px;font-weight:650}
-.glyph{stroke:var(--ink);fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round} .pill{fill:var(--tint)}
-.violet{--tint:#ede6fa;--ink:#5f3b8e} .blue{--tint:#e3eff8;--ink:#225a81} .amber{--tint:#faecd9;--ink:#87520c}
-@media(prefers-color-scheme:dark){ .bg{fill:#151e19;stroke:#34443c} .ink,.num{fill:#edf5e9} .body{fill:#deece1} .handle,.stats-label{fill:#b1cdbb} .divider{stroke:#3c4e44}
-.violet{--tint:#302641;--ink:#cfbcff} .blue{--tint:#203541;--ink:#a0d4f2} .amber{--tint:#3d3020;--ink:#ffcb80} }
+.bg{fill:#fafaf6;stroke:#dce4da}
+.ink,.num{fill:#193025}
+.body{fill:#253d30}
+.handle{fill:#4b6557}
+.soft{fill:#5b7a6a}
+.pill{fill:rgba(25,48,37,.035);stroke:rgba(25,48,37,.38);stroke-width:1.5}
+.pill-text{fill:#193025;font-weight:650}
+.handle{font-size:18px;font-weight:550}
+.num{font-size:16px;font-weight:750}
+.soft{font-weight:550}
+.violet{--ink:#5f3b8e} .blue{--ink:#225a81} .amber{--ink:#87520c}
+.glyph{stroke:var(--ink);fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.pill-text{font-size:15px}
+@media(prefers-color-scheme:dark){
+  .bg{fill:#151e19;stroke:#34443c}
+  .ink,.num{fill:#edf5e9} .body{fill:#deece1} .handle{fill:#b1cdbb} .soft{fill:#8fb3a1}
+  .pill{fill:rgba(237,245,233,.05);stroke:rgba(237,245,233,.30)}
+  .pill-text{fill:#edf5e9}
+  .violet{--ink:#cfbcff} .blue{--ink:#a0d4f2} .amber{--ink:#ffcb80}
+}
+</style>
+<style>
+.film,.hl,.underline,.caret{animation-duration:3.6s;animation-timing-function:steps(1,end);animation-iteration-count:infinite}
+.film{animation-name:film-bob}
+.hl1{animation-name:hl1-cel}.hl2{animation-name:hl2-cel}.hl3{animation-name:hl3-cel}
+.underline{animation-name:line-draw;stroke-dasharray:175;stroke-dashoffset:0}
+.caret{animation-name:caret-blink}
+@keyframes film-bob{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}50%{transform:translateX(0)}75%{transform:translateX(4px)}}
+@keyframes hl1-cel{0%,32%{opacity:1}33%,99%{opacity:.12}100%{opacity:1}}
+@keyframes hl2-cel{0%,32%{opacity:.12}33%,65%{opacity:1}66%,100%{opacity:.12}}
+@keyframes hl3-cel{0%,65%{opacity:.12}66%,99%{opacity:1}100%{opacity:.12}}
+@keyframes line-draw{0%,6%{stroke-dashoffset:175}14%{stroke-dashoffset:140}22%{stroke-dashoffset:105}30%{stroke-dashoffset:70}38%{stroke-dashoffset:35}46%,100%{stroke-dashoffset:0}}
+@keyframes caret-blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.film,.hl,.underline,.caret{animation:none}}
 </style>
 <rect class="bg" x=".5" y=".5" width="959" height="255" rx="18"/>
 <!-- Original illustration: scroll-casebook/landing/src/assets/study-scout.svg -->
-<g aria-hidden="true" transform="translate(28 9) scale(0.83)">
+<g aria-hidden="true" transform="translate(710 3) scale(0.78)">
 
 
   <style>
@@ -171,20 +199,28 @@
 
 </g>
 
+<g class="film" aria-hidden="true"><g transform="rotate(-7 592 112)">
+<rect x="470" y="78" width="248" height="68" rx="6" fill="#4f493f" stroke="#1c1b18" stroke-width="2.4"/>
+<g fill="#f6efdc" opacity=".92"><rect x="478" y="82" width="9" height="5" rx="1.5"/><rect x="494" y="82" width="9" height="5" rx="1.5"/><rect x="510" y="82" width="9" height="5" rx="1.5"/><rect x="526" y="82" width="9" height="5" rx="1.5"/><rect x="542" y="82" width="9" height="5" rx="1.5"/><rect x="558" y="82" width="9" height="5" rx="1.5"/><rect x="574" y="82" width="9" height="5" rx="1.5"/><rect x="590" y="82" width="9" height="5" rx="1.5"/><rect x="606" y="82" width="9" height="5" rx="1.5"/><rect x="622" y="82" width="9" height="5" rx="1.5"/><rect x="638" y="82" width="9" height="5" rx="1.5"/><rect x="654" y="82" width="9" height="5" rx="1.5"/><rect x="670" y="82" width="9" height="5" rx="1.5"/><rect x="686" y="82" width="9" height="5" rx="1.5"/><rect x="702" y="82" width="9" height="5" rx="1.5"/><rect x="478" y="137" width="9" height="5" rx="1.5"/><rect x="494" y="137" width="9" height="5" rx="1.5"/><rect x="510" y="137" width="9" height="5" rx="1.5"/><rect x="526" y="137" width="9" height="5" rx="1.5"/><rect x="542" y="137" width="9" height="5" rx="1.5"/><rect x="558" y="137" width="9" height="5" rx="1.5"/><rect x="574" y="137" width="9" height="5" rx="1.5"/><rect x="590" y="137" width="9" height="5" rx="1.5"/><rect x="606" y="137" width="9" height="5" rx="1.5"/><rect x="622" y="137" width="9" height="5" rx="1.5"/><rect x="638" y="137" width="9" height="5" rx="1.5"/><rect x="654" y="137" width="9" height="5" rx="1.5"/><rect x="670" y="137" width="9" height="5" rx="1.5"/><rect x="686" y="137" width="9" height="5" rx="1.5"/><rect x="702" y="137" width="9" height="5" rx="1.5"/></g>
+<rect x="487" y="90" width="64" height="42" rx="2" fill="#d8dcc7"/><path d="M505 101l16 10-16 10z" fill="#fff5da" stroke="#235789" stroke-width="1.8"/><path d="M495 124l5-2 4 5 4-13 5 14 4-8 4 3" fill="none" stroke="#235789" stroke-width="1.8" stroke-linejoin="round"/><rect x="557" y="90" width="64" height="42" rx="2" fill="#d8dcc7"/><path d="M573 102l9 9-9 9M590 121h13" fill="none" stroke="#235789" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="627" y="90" width="64" height="42" rx="2" fill="#d8dcc7"/><path d="M659 97l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#ffe05b" stroke="#1c1b18" stroke-width="1.6" stroke-linejoin="round"/>
+<rect class="hl hl1" x="484" y="87" width="70" height="48" rx="4" fill="none" stroke="#ffe05b" stroke-width="2.6"/><rect class="hl hl2" x="554" y="87" width="70" height="48" rx="4" fill="none" stroke="#ffe05b" stroke-width="2.6"/><rect class="hl hl3" x="624" y="87" width="70" height="48" rx="4" fill="none" stroke="#ffe05b" stroke-width="2.6"/>
+</g></g>
 <g font-family="system-ui,'Microsoft YaHei UI','PingFang SC','Noto Sans CJK SC',sans-serif">
-<text class="ink" x="267" y="80" font-size="61" font-weight="850">烟囱鸭</text>
-<text class="handle" x="269" y="115">@yancongya · 2020 年加入</text>
-<text class="body" x="269" y="160" font-size="29" font-weight="700">我做动画，也给创作者写工具。</text>
-<rect class="pill violet" x="269" y="177" width="177" height="29" rx="7"/><g class="glyph violet" aria-hidden="true" transform="translate(278 181) scale(0.88)"><path d="M3 4h18v16H3zM7 4v16m10-16v16M3 9h4m-4 6h4m10-6h4m-4 6h4"/></g><text class="pill-text violet" x="306" y="197">After Effects 扩展</text>
-<rect class="pill blue" x="460" y="177" width="184" height="29" rx="7"/><g class="glyph blue" aria-hidden="true" transform="translate(469 181) scale(0.88)"><path d="M3 5h18v14H3zM7 9l3 3-3 3m6 0h4"/></g><text class="pill-text blue" x="497" y="197">桌面效率工具</text>
-<rect class="pill amber" x="656" y="177" width="153" height="29" rx="7"/><g class="glyph amber" aria-hidden="true" transform="translate(665 181) scale(0.88)"><path d="M12 3c0 5-4 9-9 9 5 0 9 4 9 9 0-5 4-9 9-9-5 0-9-4-9-9z"/></g><text class="pill-text amber" x="693" y="197">Agent Skills</text>
-
-<path class="divider" d="M40 216H920"/>
-<g class="glyph violet" aria-hidden="true" transform="translate(40 223) scale(0.85)"><path d="M5 3h14v15H7a2 2 0 0 0-2 2V3zm0 16a2 2 0 0 0 2 2h12M9 7h6"/></g><text class="num" id="metric-public_repos" x="69" y="241">88</text><text class="stats-label" x="115" y="241">公开仓库</text>
-<path class="divider" d="M323 224v20" opacity=".7"/>
-<g class="glyph blue" aria-hidden="true" transform="translate(333 223) scale(0.85)"><path d="M12 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm-5 8v-2a5 5 0 0 1 10 0v2M4 19v-2a5 5 0 0 1 2-4m14 6v-2a5 5 0 0 0-2-4"/></g><text class="num" id="metric-followers" x="362" y="241">5</text><text class="stats-label" x="408" y="241">粉丝</text>
-<path class="divider" d="M616 224v20" opacity=".7"/>
-<g class="glyph amber" aria-hidden="true" transform="translate(626 223) scale(0.85)"><path d="M7 17 17 7M9 7h8v8"/></g><text class="num" id="metric-following" x="655" y="241">2</text><text class="stats-label" x="701" y="241">关注中</text>
-
+<text class="ink" x="40" y="74" font-size="58" font-weight="850">烟囱鸭</text>
+<path class="underline" d="M42 88c9-6 18 6 27 0s18-6 27 0 18 6 27 0 18-6 27 0 18 6 27 0" fill="none" stroke="#ffd23f" stroke-width="4" stroke-linecap="round"/>
+<text class="handle" x="40" y="112">@yancongya · 2020 年加入</text>
+<text class="body" x="40" y="154" font-size="25" font-weight="700">做动画的，偶尔捣鼓点乱七八糟的。</text>
+<rect class="caret" x="440" y="133" width="3" height="24" rx="1.5" fill="#193025"/>
+<rect class="pill violet" x="40" y="168" width="177" height="29" rx="8"/><g class="glyph violet" aria-hidden="true" transform="translate(49 172) scale(0.88)"><path d="M3 4h18v16H3zM7 4v16m10-16v16M3 9h4m-4 6h4m10-6h4m-4 6h4"/></g><text class="pill-text violet" x="77" y="187">After Effects 扩展</text><rect class="pill blue" x="231" y="168" width="184" height="29" rx="8"/><g class="glyph blue" aria-hidden="true" transform="translate(240 172) scale(0.88)"><path d="M3 5h18v14H3zM7 9l3 3-3 3m6 0h4"/></g><text class="pill-text blue" x="268" y="187">桌面效率工具</text><rect class="pill amber" x="427" y="168" width="153" height="29" rx="8"/><g class="glyph amber" aria-hidden="true" transform="translate(436 172) scale(0.88)"><path d="M12 3c0 5-4 9-9 9 5 0 9 4 9 9 0-5 4-9 9-9-5 0-9-4-9-9z"/></g><text class="pill-text amber" x="464" y="187">Agent Skills</text>
+<text class="soft" x="40" y="226" font-size="15">2020 加入</text>
+<text class="soft" x="116" y="226" font-size="15" opacity=".7">·</text>
+<text class="num" id="metric-public_repos" x="130" y="226">88</text>
+<text class="soft" x="162" y="226" font-size="15">公开仓库</text>
+<text class="soft" x="232" y="226" font-size="15" opacity=".7">·</text>
+<text class="num" id="metric-followers" x="242" y="226">5</text>
+<text class="soft" x="262" y="226" font-size="15">粉丝</text>
+<text class="soft" x="300" y="226" font-size="15" opacity=".7">·</text>
+<text class="num" id="metric-following" x="310" y="226">2</text>
+<text class="soft" x="330" y="226" font-size="15">关注中</text>
 </g>
 </svg>

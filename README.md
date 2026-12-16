@@ -3,7 +3,7 @@
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/profile-hero-compact-still.svg" />
     <source media="(max-width: 600px)" srcset="assets/profile-hero-compact.svg" />
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-hero-still.svg" />
-    <img src="assets/profile-hero.svg" width="960" alt="烟囱鸭 @yancongya：我做动画，也给创作者写工具。After Effects 扩展、桌面效率工具和 Agent Skills。" />
+    <img src="assets/profile-hero.svg?v=hero-v2" width="960" alt="烟囱鸭 @yancongya：做动画的，偶尔捣鼓点乱七八糟的。After Effects 扩展、桌面效率工具和 Agent Skills。" />
   </picture></a>
 </p>
 
@@ -36,10 +36,10 @@
 <p>
   <a href="https://github.com/yancongya?tab=overview">
     <picture>
-      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/github-public-activity-compact-still.svg" />
-      <source media="(max-width: 600px)" srcset="assets/github-public-activity-compact.svg" />
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/github-public-activity-still.svg" />
-      <img src="assets/github-public-activity.svg" width="960" alt="GitHub 公开活动：标星、Fork、创建和其他近期事件" />
+      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/github-public-activity-compact-still.svg?v=act-v2" />
+      <source media="(max-width: 600px)" srcset="assets/github-public-activity-compact.svg?v=act-v2" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/github-public-activity-still.svg?v=act-v2" />
+      <img src="assets/github-public-activity.svg?v=act-v2" width="960" alt="GitHub 公开活动：标星、Fork、创建、推送等近期事件" />
     </picture>
   </a>
 </p>
@@ -47,48 +47,23 @@
 ## 技术栈
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,ts,py,cs,kotlin,tauri,vue,githubactions&amp;theme=dark" />
-  <img src="https://skillicons.dev/icons?i=rust,ts,py,cs,kotlin,tauri,vue,githubactions&amp;theme=light" width="350" alt="Rust、TypeScript、Python、C#、Kotlin、Tauri、Vue、GitHub Actions" />
-</picture>
+  <img src="assets/tech-stack.svg?v=stack-v2" width="880" alt="技术栈：Rust、TypeScript、Python、C#、Kotlin、Tauri、Vue、GitHub Actions" />
 </p>
 
 ## 联系
 
-<p>
-  <a href="https://space.bilibili.com/100881808/"><picture>
-    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/bilibili-dark.png" />
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/bilibili-light.png" />
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contact/bilibili-dark.webp" />
-    <img src="assets/contact/bilibili-light.webp" width="116" height="48" alt="B 站" />
-  </picture></a>
-  <a href="https://xhslink.com/m/9v4RK5HQzsc"><picture>
-    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/rednote-dark.png" />
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/rednote-light.png" />
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contact/rednote-dark.webp" />
-    <img src="assets/contact/rednote-light.webp" width="116" height="48" alt="小红书" />
-  </picture></a>
-  <a href="mailto:2655283737@qq.com"><picture>
-    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/email-dark.png" />
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/email-light.png" />
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contact/email-dark.webp" />
-    <img src="assets/contact/email-light.webp" width="116" height="48" alt="邮件" />
-  </picture></a>
+<p align="center">
+  <a href="https://space.bilibili.com/100881808/"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/card-bilibili-dark.png?v=card-v7" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/card-bilibili-light.png?v=card-v7" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/card-bilibili-dark.webp?v=card-v7" /><img src="assets/contact/card-bilibili-light.webp?v=card-v7" width="432" height="88" alt="B 站 · 烟囱鸭，动画区养老，更新看缘分" /></picture></a>&nbsp;&nbsp;<a href="https://xhslink.com/m/9v4RK5HQzsc"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/card-rednote-dark.png?v=card-v7" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/card-rednote-light.png?v=card-v7" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/card-rednote-dark.webp?v=card-v7" /><img src="assets/contact/card-rednote-light.webp?v=card-v7" width="432" height="88" alt="小红书 · 烟囱鸭，图比话多，偶尔发疯" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="mailto:admin@itycon.cn"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/card-site-mail-dark.png?v=card-v7" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/card-site-mail-light.png?v=card-v7" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/card-site-mail-dark.webp?v=card-v7" /><img src="assets/contact/card-site-mail-light.webp?v=card-v7" width="432" height="88" alt="站点邮箱，正经事，走这边" /></picture></a>&nbsp;&nbsp;<a href="mailto:2655283737@qq.com"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/card-qq-mail-dark.png?v=card-v7" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/card-qq-mail-light.png?v=card-v7" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/card-qq-mail-dark.webp?v=card-v7" /><img src="assets/contact/card-qq-mail-light.webp?v=card-v7" width="432" height="88" alt="QQ 邮箱，摸鱼聊天，敲门就好" /></picture></a>
 </p>
 
 ## 支持开发
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/support/alipay-dark.png" />
-    <img src="assets/support/alipay-light.png" width="130" height="144" alt="支付宝收款码" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/support/wechat-dark.png" />
-    <img src="assets/support/wechat-light.png" width="130" height="144" alt="微信收款码" />
-  </picture>
-  <a href="https://ifdian.net/a/tycon"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/support/afdian-dark.png" />
-    <img src="assets/support/afdian-light.png" width="130" height="144" alt="爱发电赞助页" />
-  </picture></a>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/support/card-alipay.png?v=support-v2" /><img src="assets/support/card-alipay.webp?v=support-v2" width="288" height="176" alt="支付宝收款码：请我喝杯冰美式" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/support/card-wechat.png?v=support-v2" /><img src="assets/support/card-wechat.webp?v=support-v2" width="288" height="176" alt="微信收款码：发个红包也不嫌少" /></picture>
+  <a href="https://ifdian.net/a/tycon"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/support/card-afdian.png?v=support-v2" /><img src="assets/support/card-afdian.webp?v=support-v2" width="288" height="176" alt="爱发电赞助页：想长期投喂，走这边" /></picture></a>
 </p>

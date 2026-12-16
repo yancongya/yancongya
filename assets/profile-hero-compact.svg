@@ -1,17 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="632" height="313" viewBox="0 0 632 313" role="img" aria-labelledby="title desc">
 <title id="title">烟囱鸭 · @yancongya</title>
-<desc id="desc">手绘定格烟囱鸭。我做动画，也给创作者写工具。After Effects 扩展、桌面效率工具与 Agent Skills。2020 年加入 GitHub。</desc>
+<desc id="desc">手绘定格烟囱鸭。做动画的，偶尔捣鼓点乱七八糟的。After Effects 扩展、桌面效率工具与 Agent Skills。2020 年加入 GitHub。</desc>
 <style>
-.bg{fill:#fafaf6;stroke:#dce4da} .ink,.num{fill:#193025} .body{fill:#253d30} .handle,.stats-label{fill:#4b6557} .divider{stroke:#d1ded3}
-.handle{font-size:24px;font-weight:550} .num{font-size:28px;font-weight:750} .stats-label{font-size:20px;font-weight:550} .pill-text{fill:var(--ink);font-size:19px;font-weight:650}
-.glyph{stroke:var(--ink);fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round} .pill{fill:var(--tint)}
-.violet{--tint:#ede6fa;--ink:#5f3b8e} .blue{--tint:#e3eff8;--ink:#225a81} .amber{--tint:#faecd9;--ink:#87520c}
-@media(prefers-color-scheme:dark){ .bg{fill:#151e19;stroke:#34443c} .ink,.num{fill:#edf5e9} .body{fill:#deece1} .handle,.stats-label{fill:#b1cdbb} .divider{stroke:#3c4e44}
-.violet{--tint:#302641;--ink:#cfbcff} .blue{--tint:#203541;--ink:#a0d4f2} .amber{--tint:#3d3020;--ink:#ffcb80} }
+.bg{fill:#fafaf6;stroke:#dce4da}
+.ink,.num{fill:#193025}
+.body{fill:#253d30}
+.handle{fill:#4b6557}
+.soft{fill:#5b7a6a}
+.pill{fill:rgba(25,48,37,.035);stroke:rgba(25,48,37,.38);stroke-width:1.5}
+.pill-text{fill:#193025;font-weight:650}
+.handle{font-size:24px;font-weight:550}
+.num{font-size:19px;font-weight:750}
+.soft{font-weight:550}
+.violet{--ink:#5f3b8e} .blue{--ink:#225a81} .amber{--ink:#87520c}
+.glyph{stroke:var(--ink);fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.pill-text{font-size:19px}
+@media(prefers-color-scheme:dark){
+  .bg{fill:#151e19;stroke:#34443c}
+  .ink,.num{fill:#edf5e9} .body{fill:#deece1} .handle{fill:#b1cdbb} .soft{fill:#8fb3a1}
+  .pill{fill:rgba(237,245,233,.05);stroke:rgba(237,245,233,.30)}
+  .pill-text{fill:#edf5e9}
+  .violet{--ink:#cfbcff} .blue{--ink:#a0d4f2} .amber{--ink:#ffcb80}
+}
+</style>
+<style>
+.film,.hl,.underline,.caret{animation-duration:3.6s;animation-timing-function:steps(1,end);animation-iteration-count:infinite}
+.film{animation-name:film-bob}
+.hl1{animation-name:hl1-cel}.hl2{animation-name:hl2-cel}.hl3{animation-name:hl3-cel}
+.underline{animation-name:line-draw;stroke-dasharray:175;stroke-dashoffset:0}
+.caret{animation-name:caret-blink}
+@keyframes film-bob{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}50%{transform:translateX(0)}75%{transform:translateX(4px)}}
+@keyframes hl1-cel{0%,32%{opacity:1}33%,99%{opacity:.12}100%{opacity:1}}
+@keyframes hl2-cel{0%,32%{opacity:.12}33%,65%{opacity:1}66%,100%{opacity:.12}}
+@keyframes hl3-cel{0%,65%{opacity:.12}66%,99%{opacity:1}100%{opacity:.12}}
+@keyframes line-draw{0%,6%{stroke-dashoffset:175}14%{stroke-dashoffset:140}22%{stroke-dashoffset:105}30%{stroke-dashoffset:70}38%{stroke-dashoffset:35}46%,100%{stroke-dashoffset:0}}
+@keyframes caret-blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.film,.hl,.underline,.caret{animation:none}}
 </style>
 <rect class="bg" x=".5" y=".5" width="631" height="312" rx="18"/>
 <!-- Original illustration: scroll-casebook/landing/src/assets/study-scout.svg -->
-<g aria-hidden="true" transform="translate(10 22) scale(0.66)">
+<g aria-hidden="true" transform="translate(440 46) scale(0.63)">
 
 
   <style>
@@ -172,19 +200,22 @@
 </g>
 
 <g font-family="system-ui,'Microsoft YaHei UI','PingFang SC','Noto Sans CJK SC',sans-serif">
-<text class="ink" x="200" y="73" font-size="55" font-weight="850">烟囱鸭</text>
-<text class="handle" x="202" y="108">@yancongya · 2020 年加入</text>
-<text class="body" x="202" y="152" font-size="29" font-weight="700">我做动画，也给创作者写工具。</text>
-<rect class="pill violet" x="202" y="171" width="221" height="33" rx="7"/><g class="glyph violet" aria-hidden="true" transform="translate(211 177) scale(0.88)"><path d="M3 4h18v16H3zM7 4v16m10-16v16M3 9h4m-4 6h4m10-6h4m-4 6h4"/></g><text class="pill-text violet" x="239" y="194">After Effects 扩展</text>
-<rect class="pill blue" x="434" y="171" width="171" height="33" rx="7"/><g class="glyph blue" aria-hidden="true" transform="translate(443 177) scale(0.88)"><path d="M3 5h18v14H3zM7 9l3 3-3 3m6 0h4"/></g><text class="pill-text blue" x="471" y="194">桌面效率工具</text>
-<rect class="pill amber" x="202" y="214" width="155" height="33" rx="7"/><g class="glyph amber" aria-hidden="true" transform="translate(211 220) scale(0.88)"><path d="M12 3c0 5-4 9-9 9 5 0 9 4 9 9 0-5 4-9 9-9-5 0-9-4-9-9z"/></g><text class="pill-text amber" x="239" y="237">Agent Skills</text>
-
-<path class="divider" d="M28 258H604"/>
-<g class="glyph violet" aria-hidden="true" transform="translate(28 273) scale(0.85)"><path d="M5 3h14v15H7a2 2 0 0 0-2 2V3zm0 16a2 2 0 0 0 2 2h12M9 7h6"/></g><text class="num" id="metric-public_repos" x="57" y="291">88</text><text class="stats-label" x="103" y="291">公开仓库</text>
-<path class="divider" d="M210 274v20" opacity=".7"/>
-<g class="glyph blue" aria-hidden="true" transform="translate(220 273) scale(0.85)"><path d="M12 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm-5 8v-2a5 5 0 0 1 10 0v2M4 19v-2a5 5 0 0 1 2-4m14 6v-2a5 5 0 0 0-2-4"/></g><text class="num" id="metric-followers" x="249" y="291">5</text><text class="stats-label" x="295" y="291">粉丝</text>
-<path class="divider" d="M402 274v20" opacity=".7"/>
-<g class="glyph amber" aria-hidden="true" transform="translate(412 273) scale(0.85)"><path d="M7 17 17 7M9 7h8v8"/></g><text class="num" id="metric-following" x="441" y="291">2</text><text class="stats-label" x="487" y="291">关注中</text>
-
+<text class="ink" x="26" y="73" font-size="55" font-weight="850">烟囱鸭</text>
+<path class="underline" d="M28 87c9-6 18 6 27 0s18-6 27 0 18 6 27 0 18-6 27 0 18 6 27 0" fill="none" stroke="#ffd23f" stroke-width="4" stroke-linecap="round"/>
+<text class="handle" x="26" y="110">@yancongya · 2020 年加入</text>
+<text class="body" x="26" y="152" font-size="24" font-weight="700">做动画的，偶尔捣鼓点乱七八糟的。</text>
+<rect class="caret" x="414" y="133" width="3" height="23" rx="1.5" fill="#193025"/>
+<rect class="pill violet" x="26" y="170" width="221" height="33" rx="8"/><g class="glyph violet" aria-hidden="true" transform="translate(35 176) scale(0.88)"><path d="M3 4h18v16H3zM7 4v16m10-16v16M3 9h4m-4 6h4m10-6h4m-4 6h4"/></g><text class="pill-text violet" x="63" y="193">After Effects 扩展</text><rect class="pill blue" x="258" y="170" width="171" height="29" rx="8"/><g class="glyph blue" aria-hidden="true" transform="translate(267 176) scale(0.88)"><path d="M3 5h18v14H3zM7 9l3 3-3 3m6 0h4"/></g><text class="pill-text blue" x="295" y="193">桌面效率工具</text>
+<rect class="pill amber" x="26" y="211" width="155" height="33" rx="8"/><g class="glyph amber" aria-hidden="true" transform="translate(35 217) scale(0.88)"><path d="M12 3c0 5-4 9-9 9 5 0 9 4 9 9 0-5 4-9 9-9-5 0-9-4-9-9z"/></g><text class="pill-text amber" x="63" y="234">Agent Skills</text>
+<text class="soft" x="26" y="286" font-size="18">2020 加入</text>
+<text class="soft" x="116" y="286" font-size="18" opacity=".7">·</text>
+<text class="num" id="metric-public_repos" x="132" y="286">88</text>
+<text class="soft" x="166" y="286" font-size="18">公开仓库</text>
+<text class="soft" x="246" y="286" font-size="18" opacity=".7">·</text>
+<text class="num" id="metric-followers" x="260" y="286">5</text>
+<text class="soft" x="278" y="286" font-size="18">粉丝</text>
+<text class="soft" x="318" y="286" font-size="18" opacity=".7">·</text>
+<text class="num" id="metric-following" x="332" y="286">2</text>
+<text class="soft" x="350" y="286" font-size="18">关注中</text>
 </g>
 </svg>

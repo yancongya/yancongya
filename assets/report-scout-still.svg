@@ -70,6 +70,7 @@
 
       <!-- Bold 「盯——」 ink callout overlapping left edge and sweeping across the stalks -->
       <g class="stare" fill="none" stroke="#1c1b18" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M24 114h19v47H24z M24 129h19 M24 145h19 M51 117h27 M65 117v44l-8-3" stroke="#fff" stroke-width="11" class="stare-glyph-outline" aria-hidden="true" />
         <path d="M24 114h19v47H24z M24 129h19 M24 145h19 M51 117h27 M65 117v44l-8-3" stroke-width="5.5" />
         <path d="M94 134c42-2 94-1 138 6" stroke-width="6.2" />
       </g>

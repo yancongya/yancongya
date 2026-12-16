@@ -1,6 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" role="img" aria-labelledby="scene-title">
   <title id="scene-title">视频总结：关键帧对齐、字幕切片与结构化笔记手绘定格动画</title>
   <style>
+    .paper { fill:#eef4e9; stroke:#dae5d4; }
+    .table-shadow { fill:#4f6957; opacity:.15; }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill:#25342c; stroke:#405447; }
+      .table-shadow { fill:#101812; opacity:.42; }
+    }
     .actor,.work,.flick,.tick,.selected-frame,.thought {
       animation-duration: 3.6s;
       animation-timing-function: steps(1, end);
@@ -46,6 +52,7 @@
     }
     @media (prefers-reduced-motion: reduce) {
       .actor,.work,.flick,.tick,.selected-frame,.thought { animation: none; }
+      .tick { opacity: 1; }
     }
   </style>
   <defs>
@@ -56,6 +63,9 @@
       <stop offset="100%" stop-color="#fffdf8" />
     </linearGradient>
   </defs>
+
+  <rect class="paper" x="4" y="4" width="272" height="272" rx="22"/>
+  <ellipse class="table-shadow" cx="144" cy="246" rx="83" ry="10"/>
 
   <!-- Left background video filmstrip -->
   <g stroke="#1c1b18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
