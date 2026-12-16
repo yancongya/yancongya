@@ -36,10 +36,10 @@
 <p>
   <a href="https://github.com/yancongya?tab=overview">
     <picture>
-      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/github-public-activity-compact-still.svg" />
-      <source media="(max-width: 600px)" srcset="assets/github-public-activity-compact.svg" />
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/github-public-activity-still.svg" />
-      <img src="assets/github-public-activity.svg" width="960" alt="GitHub 公开活动：标星、Fork、创建和其他近期事件" />
+      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/github-public-activity-compact-still.svg?v=outline4" />
+      <source media="(max-width: 600px)" srcset="assets/github-public-activity-compact.svg?v=outline4" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/github-public-activity-still.svg?v=outline4" />
+      <img src="assets/github-public-activity.svg?v=outline4" width="960" alt="GitHub 公开活动：标星、Fork、创建和其他近期事件" />
     </picture>
   </a>
 </p>

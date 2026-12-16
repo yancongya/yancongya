@@ -5,7 +5,7 @@
 @media (prefers-color-scheme:light){ .panel{fill:#f6f8fa;stroke:#d0d7de} text{fill:#1f2328} .muted{fill:#4b596b} .accent{fill:#0756a4} .none{fill:#e8edf2} .unknown{stroke:#6e7781} .l1{fill:#9be9a8} .l2{fill:#40c463} .l3{fill:#30a14e} .l4{fill:#216e39} }
 </style>
 <rect class="panel" x=".5" y=".5" width="831" height="273" rx="12"/>
-<style>.event-fork{stroke:#79c0ff}.event-create{fill:#d2a8ff}.event-other{fill:#8b949e}.row-line{stroke:#30363d}.event-kind{font-size:14px;font-weight:650}text{paint-order:stroke fill;stroke-linejoin:round}@media(prefers-color-scheme:light){.event-fork{stroke:#0969da}.event-create{fill:#8250df}.row-line{stroke:#d8dee4}text{stroke:#fff;stroke-width:3px}}</style><text x="24" y="36" class="heading">公开活动</text><g class="activity-mascot" transform="translate(654 -17) scale(0.51)" aria-hidden="true">
+<style>.event-fork{stroke:#79c0ff}.event-create{fill:#d2a8ff}.event-other{fill:#8b949e}.row-line{stroke:#30363d}.event-kind{font-size:14px;font-weight:650}text{paint-order:stroke fill;stroke-linejoin:round;stroke:#fff;stroke-width:3px;stroke-opacity:.58}@media(prefers-color-scheme:light){.event-fork{stroke:#0969da}.event-create{fill:#8250df}.row-line{stroke:#d8dee4}text{stroke-opacity:1}}</style><text x="24" y="36" class="heading">公开活动</text><g class="activity-mascot" transform="translate(654 -17) scale(0.51)" aria-hidden="true">
   <title id="scene-title">刷案簿：CLI 采证、热力日历与趋势核验手绘定格动画</title>
   <defs>
     <linearGradient id="modal-report-leek" x1="146" y1="26" x2="146" y2="212" gradientUnits="userSpaceOnUse">
