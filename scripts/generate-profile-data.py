@@ -12,8 +12,8 @@ from urllib.request import Request, urlopen
 from xml.sax.saxutils import escape
 
 OWNER = "yancongya"
-PROJECTS = ("QuickLook.Plugin.PluginManager", "skilldo", "compressO", "iSparta-next",
-            "AppMarket", "RustWTM", "Eagle2Ae", "scroll-casebook")
+PROJECTS = ("iSparta-next", "wechat-mcp-macos", "mac-dev-cleanup", "skilldo",
+            "bitwardenagents", "QuickLook.Plugin.PluginManager", "swarm-builder", "duik-zh")
 EVENT_LABELS = {
     "PushEvent": "推送", "PullRequestEvent": "拉取请求", "IssuesEvent": "议题",
     "IssueCommentEvent": "议题评论", "PullRequestReviewEvent": "拉取请求审阅",
@@ -131,6 +131,11 @@ REPO_CARDS = {
     "compressO": ("compressO", "媒体压缩 · fork", "#53606b", "#b2c0cb"),
     "RustWTM": ("RustWTM", "Windows 系统 · fork", "#53606b", "#b2c0cb"),
     "AppMarket": ("AppMarket", "安卓应用源 · fork", "#53606b", "#b2c0cb"),
+    "wechat-mcp-macos": ("WeChat MCP", "微信本地数据", "#26754e", "#91d1ac"),
+    "mac-dev-cleanup": ("mac-dev-cleanup", "Mac 缓存清理", "#805618", "#edc681"),
+    "bitwardenagents": ("Bitwarden", "Agent 密码库管理", "#1f5fbf", "#7cc4f5"),
+    "swarm-builder": ("swarm-builder", "页面重建库", "#584099", "#c9adff"),
+    "duik-zh": ("duik-zh", "Duik 中文文档", "#805618", "#edc681"),
 }
 
 

@@ -10,20 +10,19 @@
 ## 项目
 
 <p>
-  <a href="https://github.com/yancongya/QuickLook.Plugin.PluginManager"><img src="assets/stats/QuickLook.Plugin.PluginManager.svg" width="174" alt="QuickLook 插件管理器" /></a>
-  <a href="https://github.com/yancongya/skilldo"><img src="assets/stats/skilldo.svg" width="174" alt="skilldo" /></a>
-  <a href="https://github.com/yancongya/iSparta-next"><img src="assets/stats/iSparta-next.svg" width="174" alt="iSparta-next" /></a>
-  <a href="https://github.com/yancongya/Eagle2Ae"><img src="assets/stats/Eagle2Ae.svg" width="174" alt="Eagle2Ae" /></a>
+  <a href="https://yancongya.github.io/iSparta-next/"><img src="assets/stats/iSparta-next.svg" width="174" alt="iSparta-next · 动图转换" /></a>
+  <a href="https://github.com/yancongya/wechat-mcp-macos"><img src="assets/stats/wechat-mcp-macos.svg" width="174" alt="WeChat MCP · 微信本地数据" /></a>
+  <a href="https://yancongya.github.io/mac-dev-cleanup/"><img src="assets/stats/mac-dev-cleanup.svg" width="174" alt="mac-dev-cleanup · Mac 缓存清理" /></a>
+  <a href="https://yancongya.github.io/skilldo/"><img src="assets/stats/skilldo.svg" width="174" alt="skilldo · AI Agent Skills" /></a>
 </p>
 
 <p>
-  <a href="https://github.com/yancongya/scroll-casebook"><img src="assets/stats/scroll-casebook.svg" width="174" alt="刷案簿" /></a>
-  <a href="https://github.com/yancongya/compressO"><img src="assets/stats/compressO.svg" width="174" alt="compressO fork" /></a>
-  <a href="https://github.com/yancongya/RustWTM"><img src="assets/stats/RustWTM.svg" width="174" alt="RustWTM fork" /></a>
-  <a href="https://github.com/yancongya/AppMarket"><img src="assets/stats/AppMarket.svg" width="174" alt="AppMarket fork" /></a>
+  <a href="https://bitwardenagents.itycon.cn/"><img src="assets/stats/bitwardenagents.svg" width="174" alt="Bitwarden · Agent 密码库管理" /></a>
+  <a href="https://yancongya.github.io/QuickLook.Plugin.PluginManager/"><img src="assets/stats/QuickLook.Plugin.PluginManager.svg" width="174" alt="QuickLook 插件管理器" /></a>
+  <a href="https://yancongya.github.io/swarm-builder/"><img src="assets/stats/swarm-builder.svg" width="174" alt="swarm-builder · 页面重建库" /></a>
+  <a href="https://yancongya.github.io/duik-zh/"><img src="assets/stats/duik-zh.svg" width="174" alt="duik-zh · Duik 中文文档" /></a>
 </p>
 
-<p><a href="https://github.com/yancongya?tab=repositories">全部公开仓库 →</a></p>
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yancongya/yancongya/output/github-snake-dark.svg" />
