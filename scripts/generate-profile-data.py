@@ -311,7 +311,7 @@ text{{fill:#656d76;font:14px system-ui,sans-serif}}.l0{{fill:#ebedf0}}.l1{{fill:
 @media(prefers-color-scheme:dark){{text{{fill:#9198a1}}.l0{{fill:#21262d}}.l1{{fill:#0e4429}}.l2{{fill:#006d32}}.l3{{fill:#26a641}}.l4{{fill:#39d353}}}}
 </style>
 {''.join(cells)}
-<text x="{pad}" y="57">{first:%m/%d}</text><text x="416" y="57" text-anchor="middle">近 29 天 · 虚线为覆盖不足</text><text x="{width-pad}" y="57" text-anchor="end">{last:%m/%d}</text>
+<text x="{pad}" y="57">{first:%m/%d}</text><text x="{width-pad}" y="57" text-anchor="end">{last:%m/%d}</text>
 </svg>
 """
 

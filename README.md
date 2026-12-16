@@ -31,7 +31,7 @@
   </picture>
 </p>
 
-<p><img src="assets/github-activity-grid.svg" width="960" alt="最近 29 个完整 UTC 日的公开活动格子条；空心格表示数据覆盖不足" /></p>
+<p><img src="assets/github-activity-grid.svg?v=grid-v2" width="960" alt="最近 29 个完整 UTC 日的公开活动格子条；空心格表示数据覆盖不足" /></p>
 
 <p>
   <a href="https://github.com/yancongya?tab=overview">
