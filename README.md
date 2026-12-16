@@ -36,10 +36,10 @@
 <p>
   <a href="https://github.com/yancongya?tab=overview">
     <picture>
-      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/github-public-activity-compact-still.svg?v=mascot-outline5" />
-      <source media="(max-width: 600px)" srcset="assets/github-public-activity-compact.svg?v=mascot-outline5" />
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/github-public-activity-still.svg?v=mascot-outline5" />
-      <img src="assets/github-public-activity.svg?v=mascot-outline5" width="960" alt="GitHub 公开活动：标星、Fork、创建和其他近期事件" />
+      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/github-public-activity-compact-still.svg?v=stare-glyph-1000" />
+      <source media="(max-width: 600px)" srcset="assets/github-public-activity-compact.svg?v=stare-glyph-1000" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/github-public-activity-still.svg?v=stare-glyph-1000" />
+      <img src="assets/github-public-activity.svg?v=stare-glyph-1000" width="960" alt="GitHub 公开活动：标星、Fork、创建和其他近期事件" />
     </picture>
   </a>
 </p>
@@ -59,25 +59,19 @@
 
 ## 联系
 
-<table><tbody><tr>
-<td width="99" align="center" valign="middle"><a href="https://space.bilibili.com/100881808/"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/bilibili-dark.png" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/bilibili-light.png" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/bilibili-dark.webp" /><img src="assets/contact/bilibili-light.webp" width="88" height="36" alt="B 站" /></picture></a></td>
-<td width="232" valign="middle"><strong><a href="https://space.bilibili.com/100881808/">烟囱鸭</a></strong><br /><sub>UID 100881808</sub></td>
-</tr></tbody></table>
+<p><a href="https://space.bilibili.com/100881808/"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/card-bilibili-dark.png?v=single-layer-1019" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/card-bilibili-light.png?v=single-layer-1019" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/card-bilibili-dark.webp?v=single-layer-1019" /><img src="assets/contact/card-bilibili-light.webp?v=single-layer-1019" width="352" height="65" alt="B 站 · 烟囱鸭，UID 100881808" /></picture></a></p>
 
-<table><tbody><tr>
-<td width="99" align="center" valign="middle"><a href="https://xhslink.com/m/9v4RK5HQzsc"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/rednote-dark.png" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/rednote-light.png" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/rednote-dark.webp" /><img src="assets/contact/rednote-light.webp" width="88" height="36" alt="小红书" /></picture></a></td>
-<td width="232" valign="middle"><strong><a href="https://xhslink.com/m/9v4RK5HQzsc">烟囱鸭</a></strong><br /><sub>小红书号 412919574</sub></td>
-</tr></tbody></table>
+<p><a href="https://xhslink.com/m/9v4RK5HQzsc"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/card-rednote-dark.png?v=single-layer-1019" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/card-rednote-light.png?v=single-layer-1019" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/card-rednote-dark.webp?v=single-layer-1019" /><img src="assets/contact/card-rednote-light.webp?v=single-layer-1019" width="352" height="65" alt="小红书 · 烟囱鸭，小红书号 412919574" /></picture></a></p>
 
-<table><tbody><tr>
-<td width="99" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/email-dark.png" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/email-light.png" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/email-dark.webp" /><img src="assets/contact/email-light.webp" width="88" height="36" alt="站点邮箱" /></picture></td>
-<td width="232" valign="middle"><strong>站点邮箱</strong><pre><code>admin@itycon.cn</code></pre></td>
-</tr></tbody></table>
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/card-site-mail-dark.png?v=single-layer-1019" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/card-site-mail-light.png?v=single-layer-1019" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/card-site-mail-dark.webp?v=single-layer-1019" /><img src="assets/contact/card-site-mail-light.webp?v=single-layer-1019" width="352" height="65" alt="站点邮箱，admin@itycon.cn" /></picture></summary>
+<pre><code>admin@itycon.cn</code></pre>
+</details>
 
-<table><tbody><tr>
-<td width="99" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/email-dark.png" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/email-light.png" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/email-dark.webp" /><img src="assets/contact/email-light.webp" width="88" height="36" alt="QQ 邮箱" /></picture></td>
-<td width="232" valign="middle"><strong>QQ 邮箱</strong><pre><code>2655283737@qq.com</code></pre></td>
-</tr></tbody></table>
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/card-qq-mail-dark.png?v=single-layer-1019" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/card-qq-mail-light.png?v=single-layer-1019" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/card-qq-mail-dark.webp?v=single-layer-1019" /><img src="assets/contact/card-qq-mail-light.webp?v=single-layer-1019" width="352" height="65" alt="QQ 邮箱，2655283737@qq.com" /></picture></summary>
+<pre><code>2655283737@qq.com</code></pre>
+</details>
 
 ## 支持开发
 

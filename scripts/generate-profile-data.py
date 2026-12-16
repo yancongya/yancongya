@@ -182,12 +182,11 @@ def activity_card(recent, *, compact=False, still=False):
     duck_x, duck_y, scale = (368, -15, .39) if compact else (654, -17, .51)
     activity = [
         '<style>.event-fork{stroke:#79c0ff}.event-create{fill:#d2a8ff}.event-other{fill:#8b949e}'
-        '.row-line{stroke:#30363d}.event-kind{font-size:14px;font-weight:650}'
+        '.row-line{stroke:#30363d}.event-kind{font-size:14px;font-weight:650}text{stroke:none;paint-order:normal}'
         '@media(prefers-color-scheme:light){.event-fork{stroke:#0969da}'
         '.event-create{fill:#8250df}.row-line{stroke:#d8dee4}}</style>',
-        '<defs><filter id="mascot-white-outline" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="expanded"/><feFlood flood-color="#fff" result="white"/><feComposite in="white" in2="expanded" operator="in" result="edge"/><feMerge><feMergeNode in="edge"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>',
         text(pad, 36, "公开活动", "heading"),
-        f'<g class="activity-mascot" filter="url(#mascot-white-outline)" transform="translate({duck_x} {duck_y}) scale({scale})" aria-hidden="true">{illustration}</g>',
+        f'<g class="activity-mascot" transform="translate({duck_x} {duck_y}) scale({scale})" aria-hidden="true">{illustration}</g>',
     ]
     for i, label in enumerate(("标星", "Fork", "创建")):
         x = pad + 73*i
