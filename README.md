@@ -59,7 +59,11 @@
   <a href="mailto:admin@itycon.cn"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/card-site-mail-dark.png?v=card-v7" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/card-site-mail-light.png?v=card-v7" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/card-site-mail-dark.webp?v=card-v7" /><img src="assets/contact/card-site-mail-light.webp?v=card-v7" width="412" height="84" alt="站点邮箱，正经事，走这边" /></picture></a>&nbsp;&nbsp;<a href="mailto:2655283737@qq.com"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/card-qq-mail-dark.png?v=card-v7" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/card-qq-mail-light.png?v=card-v7" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/card-qq-mail-dark.webp?v=card-v7" /><img src="assets/contact/card-qq-mail-light.webp?v=card-v7" width="412" height="84" alt="QQ 邮箱，摸鱼聊天，敲门就好" /></picture></a>
 </p>
 
-## 支持开发
+<hr>
+
+<p>
+  <img src="assets/support/beg-bowl.svg?v=beg-v2" width="520" alt="行行好吧：手捧搪瓷碗" />
+</p>
 
 <p align="center">
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/support/card-alipay.png?v=support-v2" /><img src="assets/support/card-alipay.webp?v=support-v2" width="272" height="166" alt="支付宝收款码：请我喝杯冰美式" /></picture>
