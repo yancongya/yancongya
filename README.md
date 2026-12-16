@@ -36,10 +36,10 @@
 <p>
   <a href="https://github.com/yancongya?tab=overview">
     <picture>
-      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/github-public-activity-compact-still.svg?v=outline4" />
-      <source media="(max-width: 600px)" srcset="assets/github-public-activity-compact.svg?v=outline4" />
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/github-public-activity-still.svg?v=outline4" />
-      <img src="assets/github-public-activity.svg?v=outline4" width="960" alt="GitHub 公开活动：标星、Fork、创建和其他近期事件" />
+      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/github-public-activity-compact-still.svg?v=mascot-outline5" />
+      <source media="(max-width: 600px)" srcset="assets/github-public-activity-compact.svg?v=mascot-outline5" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/github-public-activity-still.svg?v=mascot-outline5" />
+      <img src="assets/github-public-activity.svg?v=mascot-outline5" width="960" alt="GitHub 公开活动：标星、Fork、创建和其他近期事件" />
     </picture>
   </a>
 </p>
@@ -59,14 +59,25 @@
 
 ## 联系
 
-<table>
-<tbody>
-<tr><th scope="row">B 站</th><td><a href="https://space.bilibili.com/100881808/">烟囱鸭</a> · UID 100881808</td></tr>
-<tr><th scope="row">小红书</th><td><a href="https://xhslink.com/m/9v4RK5HQzsc">烟囱鸭</a> · 412919574</td></tr>
-<tr><th scope="row">站点邮箱</th><td><pre><code>admin@itycon.cn</code></pre></td></tr>
-<tr><th scope="row">QQ 邮箱</th><td><pre><code>2655283737@qq.com</code></pre></td></tr>
-</tbody>
-</table>
+<table><tbody><tr>
+<td width="99" align="center" valign="middle"><a href="https://space.bilibili.com/100881808/"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/bilibili-dark.png" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/bilibili-light.png" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/bilibili-dark.webp" /><img src="assets/contact/bilibili-light.webp" width="88" height="36" alt="B 站" /></picture></a></td>
+<td width="232" valign="middle"><strong><a href="https://space.bilibili.com/100881808/">烟囱鸭</a></strong><br /><sub>UID 100881808</sub></td>
+</tr></tbody></table>
+
+<table><tbody><tr>
+<td width="99" align="center" valign="middle"><a href="https://xhslink.com/m/9v4RK5HQzsc"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/rednote-dark.png" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/rednote-light.png" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/rednote-dark.webp" /><img src="assets/contact/rednote-light.webp" width="88" height="36" alt="小红书" /></picture></a></td>
+<td width="232" valign="middle"><strong><a href="https://xhslink.com/m/9v4RK5HQzsc">烟囱鸭</a></strong><br /><sub>小红书号 412919574</sub></td>
+</tr></tbody></table>
+
+<table><tbody><tr>
+<td width="99" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/email-dark.png" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/email-light.png" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/email-dark.webp" /><img src="assets/contact/email-light.webp" width="88" height="36" alt="站点邮箱" /></picture></td>
+<td width="232" valign="middle"><strong>站点邮箱</strong><pre><code>admin@itycon.cn</code></pre></td>
+</tr></tbody></table>
+
+<table><tbody><tr>
+<td width="99" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/email-dark.png" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/email-light.png" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/email-dark.webp" /><img src="assets/contact/email-light.webp" width="88" height="36" alt="QQ 邮箱" /></picture></td>
+<td width="232" valign="middle"><strong>QQ 邮箱</strong><pre><code>2655283737@qq.com</code></pre></td>
+</tr></tbody></table>
 
 ## 支持开发
 
