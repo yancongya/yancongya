@@ -11,7 +11,7 @@
 </style>
 <rect class="bg" x=".5" y=".5" width="959" height="255" rx="18"/>
 <!-- Original illustration: scroll-casebook/landing/src/assets/study-scout.svg -->
-<g aria-hidden="true" transform="translate(28 9) scale(0.83)">
+<g aria-hidden="true" transform="translate(710 3) scale(0.78)">
 
 
   <style>
@@ -172,12 +172,12 @@
 </g>
 
 <g font-family="system-ui,'Microsoft YaHei UI','PingFang SC','Noto Sans CJK SC',sans-serif">
-<text class="ink" x="267" y="80" font-size="61" font-weight="850">烟囱鸭</text>
-<text class="handle" x="269" y="115">@yancongya · 2020 年加入</text>
-<text class="body" x="269" y="160" font-size="29" font-weight="700">我做动画，也给创作者写工具。</text>
-<rect class="pill violet" x="269" y="177" width="177" height="29" rx="7"/><g class="glyph violet" aria-hidden="true" transform="translate(278 181) scale(0.88)"><path d="M3 4h18v16H3zM7 4v16m10-16v16M3 9h4m-4 6h4m10-6h4m-4 6h4"/></g><text class="pill-text violet" x="306" y="197">After Effects 扩展</text>
-<rect class="pill blue" x="460" y="177" width="184" height="29" rx="7"/><g class="glyph blue" aria-hidden="true" transform="translate(469 181) scale(0.88)"><path d="M3 5h18v14H3zM7 9l3 3-3 3m6 0h4"/></g><text class="pill-text blue" x="497" y="197">桌面效率工具</text>
-<rect class="pill amber" x="656" y="177" width="153" height="29" rx="7"/><g class="glyph amber" aria-hidden="true" transform="translate(665 181) scale(0.88)"><path d="M12 3c0 5-4 9-9 9 5 0 9 4 9 9 0-5 4-9 9-9-5 0-9-4-9-9z"/></g><text class="pill-text amber" x="693" y="197">Agent Skills</text>
+<text class="ink" x="38" y="80" font-size="61" font-weight="850">烟囱鸭</text>
+<text class="handle" x="40" y="115">@yancongya · 2020 年加入</text>
+<text class="body" x="40" y="160" font-size="29" font-weight="700">我做动画，也给创作者写工具。</text>
+<rect class="pill violet" x="40" y="177" width="177" height="29" rx="7"/><g class="glyph violet" aria-hidden="true" transform="translate(49 181) scale(0.88)"><path d="M3 4h18v16H3zM7 4v16m10-16v16M3 9h4m-4 6h4m10-6h4m-4 6h4"/></g><text class="pill-text violet" x="77" y="197">After Effects 扩展</text>
+<rect class="pill blue" x="231" y="177" width="184" height="29" rx="7"/><g class="glyph blue" aria-hidden="true" transform="translate(240 181) scale(0.88)"><path d="M3 5h18v14H3zM7 9l3 3-3 3m6 0h4"/></g><text class="pill-text blue" x="268" y="197">桌面效率工具</text>
+<rect class="pill amber" x="427" y="177" width="153" height="29" rx="7"/><g class="glyph amber" aria-hidden="true" transform="translate(436 181) scale(0.88)"><path d="M12 3c0 5-4 9-9 9 5 0 9 4 9 9 0-5 4-9 9-9-5 0-9-4-9-9z"/></g><text class="pill-text amber" x="464" y="197">Agent Skills</text>
 
 <path class="divider" d="M40 216H920"/>
 <g class="glyph violet" aria-hidden="true" transform="translate(40 223) scale(0.85)"><path d="M5 3h14v15H7a2 2 0 0 0-2 2V3zm0 16a2 2 0 0 0 2 2h12M9 7h6"/></g><text class="num" id="metric-public_repos" x="69" y="241">88</text><text class="stats-label" x="115" y="241">公开仓库</text>

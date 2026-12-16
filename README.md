@@ -59,26 +59,23 @@
 
 ## 联系
 
-<p>
-  <a href="https://space.bilibili.com/100881808/"><picture>
-    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/bilibili-dark.png" />
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/bilibili-light.png" />
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contact/bilibili-dark.webp" />
-    <img src="assets/contact/bilibili-light.webp" width="116" height="48" alt="B 站" />
-  </picture></a>
-  <a href="https://xhslink.com/m/9v4RK5HQzsc"><picture>
-    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/rednote-dark.png" />
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/rednote-light.png" />
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contact/rednote-dark.webp" />
-    <img src="assets/contact/rednote-light.webp" width="116" height="48" alt="小红书" />
-  </picture></a>
-  <a href="mailto:2655283737@qq.com"><picture>
-    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/email-dark.png" />
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/email-light.png" />
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contact/email-dark.webp" />
-    <img src="assets/contact/email-light.webp" width="116" height="48" alt="邮件" />
-  </picture></a>
-</p>
+> <a href="https://space.bilibili.com/100881808/"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/bilibili-dark.png" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/bilibili-light.png" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/bilibili-dark.webp" /><img src="assets/contact/bilibili-light.webp" width="116" height="48" alt="B 站" align="middle" /></picture></a>　**[烟囱鸭 · B 站](https://space.bilibili.com/100881808/)**　<sub>UID 100881808</sub>
+
+> <a href="https://xhslink.com/m/9v4RK5HQzsc"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/rednote-dark.png" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/rednote-light.png" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/rednote-dark.webp" /><img src="assets/contact/rednote-light.webp" width="116" height="48" alt="小红书" align="middle" /></picture></a>　**[烟囱鸭 · 小红书](https://xhslink.com/m/9v4RK5HQzsc)**　<sub>小红书号 412919574</sub>
+
+邮箱地址可用右侧的复制按钮单独复制。
+
+> **站点邮箱**
+>
+> ```
+> admin@itycon.cn
+> ```
+
+> **QQ 邮箱**
+>
+> ```
+> 2655283737@qq.com
+> ```
 
 ## 支持开发
 
