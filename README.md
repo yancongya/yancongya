@@ -59,23 +59,14 @@
 
 ## 联系
 
-> <a href="https://space.bilibili.com/100881808/"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/bilibili-dark.png" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/bilibili-light.png" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/bilibili-dark.webp" /><img src="assets/contact/bilibili-light.webp" width="116" height="48" alt="B 站" align="middle" /></picture></a>　**[烟囱鸭 · B 站](https://space.bilibili.com/100881808/)**　<sub>UID 100881808</sub>
-
-> <a href="https://xhslink.com/m/9v4RK5HQzsc"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/contact/rednote-dark.png" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/rednote-light.png" /><source media="(prefers-color-scheme: dark)" srcset="assets/contact/rednote-dark.webp" /><img src="assets/contact/rednote-light.webp" width="116" height="48" alt="小红书" align="middle" /></picture></a>　**[烟囱鸭 · 小红书](https://xhslink.com/m/9v4RK5HQzsc)**　<sub>小红书号 412919574</sub>
-
-邮箱地址可用右侧的复制按钮单独复制。
-
-> **站点邮箱**
->
-> ```
-> admin@itycon.cn
-> ```
-
-> **QQ 邮箱**
->
-> ```
-> 2655283737@qq.com
-> ```
+<table>
+<tbody>
+<tr><th scope="row">B 站</th><td><a href="https://space.bilibili.com/100881808/">烟囱鸭</a> · UID 100881808</td></tr>
+<tr><th scope="row">小红书</th><td><a href="https://xhslink.com/m/9v4RK5HQzsc">烟囱鸭</a> · 412919574</td></tr>
+<tr><th scope="row">站点邮箱</th><td><pre><code>admin@itycon.cn</code></pre></td></tr>
+<tr><th scope="row">QQ 邮箱</th><td><pre><code>2655283737@qq.com</code></pre></td></tr>
+</tbody>
+</table>
 
 ## 支持开发
 

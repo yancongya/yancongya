@@ -184,7 +184,7 @@ def activity_card(recent, *, compact=False, still=False):
         '<style>.event-fork{stroke:#79c0ff}.event-create{fill:#d2a8ff}.event-other{fill:#8b949e}'
         '.row-line{stroke:#30363d}.event-kind{font-size:14px;font-weight:650}text{paint-order:stroke fill;stroke-linejoin:round}'
         '@media(prefers-color-scheme:light){.event-fork{stroke:#0969da}'
-        '.event-create{fill:#8250df}.row-line{stroke:#d8dee4}text{stroke:#fff;stroke-width:1px}}</style>',
+        '.event-create{fill:#8250df}.row-line{stroke:#d8dee4}text{stroke:#fff;stroke-width:3px}}</style>',
         text(pad, 36, "公开活动", "heading"),
         f'<g class="activity-mascot" transform="translate({duck_x} {duck_y}) scale({scale})" aria-hidden="true">{illustration}</g>',
     ]
