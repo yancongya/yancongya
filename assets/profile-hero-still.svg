@@ -154,7 +154,7 @@
 <rect class="pill violet" x="40" y="168" width="177" height="29" rx="8"/><g class="glyph violet" aria-hidden="true" transform="translate(49 172) scale(0.88)"><path d="M3 4h18v16H3zM7 4v16m10-16v16M3 9h4m-4 6h4m10-6h4m-4 6h4"/></g><text class="pill-text violet" x="77" y="187">After Effects 扩展</text><rect class="pill blue" x="231" y="168" width="184" height="29" rx="8"/><g class="glyph blue" aria-hidden="true" transform="translate(240 172) scale(0.88)"><path d="M3 5h18v14H3zM7 9l3 3-3 3m6 0h4"/></g><text class="pill-text blue" x="268" y="187">桌面效率工具</text><rect class="pill amber" x="427" y="168" width="153" height="29" rx="8"/><g class="glyph amber" aria-hidden="true" transform="translate(436 172) scale(0.88)"><path d="M12 3c0 5-4 9-9 9 5 0 9 4 9 9 0-5 4-9 9-9-5 0-9-4-9-9z"/></g><text class="pill-text amber" x="464" y="187">Agent Skills</text>
 <text class="soft" x="40" y="226" font-size="15">2020 加入</text>
 <text class="soft" x="116" y="226" font-size="15" opacity=".7">·</text>
-<text class="num" id="metric-public_repos" x="130" y="226">88</text>
+<text class="num" id="metric-public_repos" x="130" y="226">90</text>
 <text class="soft" x="162" y="226" font-size="15">公开仓库</text>
 <text class="soft" x="232" y="226" font-size="15" opacity=".7">·</text>
 <text class="num" id="metric-followers" x="242" y="226">5</text>
