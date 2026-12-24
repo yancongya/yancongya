@@ -209,7 +209,7 @@
 <rect class="pill amber" x="26" y="211" width="155" height="33" rx="8"/><g class="glyph amber" aria-hidden="true" transform="translate(35 217) scale(0.88)"><path d="M12 3c0 5-4 9-9 9 5 0 9 4 9 9 0-5 4-9 9-9-5 0-9-4-9-9z"/></g><text class="pill-text amber" x="63" y="234">Agent Skills</text>
 <text class="soft" x="26" y="286" font-size="18">2020 加入</text>
 <text class="soft" x="116" y="286" font-size="18" opacity=".7">·</text>
-<text class="num" id="metric-public_repos" x="132" y="286">91</text>
+<text class="num" id="metric-public_repos" x="132" y="286">92</text>
 <text class="soft" x="166" y="286" font-size="18">公开仓库</text>
 <text class="soft" x="246" y="286" font-size="18" opacity=".7">·</text>
 <text class="num" id="metric-followers" x="260" y="286">6</text>
