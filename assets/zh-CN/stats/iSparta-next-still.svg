@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="126" viewBox="0 0 392 126" role="img"><title>iSparta · 动图转换与压缩</title><defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#4936a4"/><stop offset=".37" stop-color="#c173ce"/><stop offset=".62" stop-color="#ff9873"/><stop offset="1" stop-color="#ffdc8b"/></linearGradient>
+<linearGradient id="lake" x2="0" y2="1"><stop stop-color="#ffae77"/><stop offset="1" stop-color="#9344bd"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#8065e1" stop-opacity=".39"/><stop offset="1" stop-color="#584d9a" stop-opacity="0"/></radialGradient>
+<clipPath id="photo"><rect width="400" height="272" rx="20"/></clipPath>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#a9b1db" opacity=".22"/></pattern>
+</defs><style>
+    .base{fill:#fafbf8;stroke:#cfd9d1}.copy text{fill:#17231f}.sub text{fill:#46554e}.track{fill:#508200}
+    @media(prefers-color-scheme:dark){.base{fill:#151b23;stroke:#303a46}.copy text{fill:#f5f8fa}.sub text{fill:#b7c3cf}.track{fill:#c8f542}}
+    .src{opacity:0}
+    @keyframes sweep{0%,22%{opacity:0;transform:translateX(0)}25%,63%{opacity:1}65%,100%{opacity:0;transform:translateX(400px)}}
+    @keyframes shrink{0%,22%,100%{transform:scaleX(1)}65%,88%{transform:scaleX(.38)}}
+    @keyframes src{0%,48%,97%,100%{opacity:1}55%,89%{opacity:0}}
+    @keyframes dest{0%,54%,97%,100%{opacity:0}61%,89%{opacity:1}}
+    @keyframes rise{0%,14%,100%{transform:translateY(39px)}64%,89%{transform:translateY(0)}}
+    @keyframes fan{0%,15%,100%{transform:translate(-12px,-6px)}48%,81%{transform:translate(14px,19px)}}
+    @media(prefers-reduced-motion:no-preference){
+    .scan,.track,.src,.dest,.sun,.rear,.mid{animation:5.5s ease-in-out infinite}
+    .scan{animation-name:sweep}.track{animation-name:shrink;transform-origin:241px 104px}
+    .src{animation-name:src}.dest{animation-name:dest}.sun{animation-name:rise}
+    .rear,.mid{animation-name:fan}.mid{animation-delay:-.12s}}
+    </style><rect class="base" x=".5" y=".5" width="391" height="125" rx="14"/><g transform="translate(15 16) scale(0.037109375)">
+  <!-- 无文字：圆形播放标放大并居中到画布（原图形圆心 y≈395.6，缩放后圆心落在 512,512） -->
+  <g transform="translate(512 512) scale(2.05) translate(-512 -395.636364)">
+    <path d="M512 395.636364m-232.727273 0a232.727273 232.727273 0 1 0 465.454546 0 232.727273 232.727273 0 1 0-465.454546 0Z" fill="#c8f542"/>
+    <g transform="translate(512 395.636364) scale(1.35) translate(-512 -395.636364)">
+      <path d="M453.806545 289.764848a7.214545 7.214545 0 0 1 8.168728-6.112969l77.548606 11.155394c1.881212 0.271515 3.580121 1.272242 4.728242 2.788848l70.943031 93.796849a7.214545 7.214545 0 0 1 0.100848 8.564363L544.267636 498.722909a7.214545 7.214545 0 0 1-4.871757 2.936243L461.459394 512.391758a7.214545 7.214545 0 0 1-6.997333-11.132122l67.285333-101.558303a7.214545 7.214545 0 0 0-0.077576-8.079515L455.00897 294.888727a7.214545 7.214545 0 0 1-1.202425-5.12z m-6.729697 37.783273a3.607273 3.607273 0 0 1 5.054061 0.702061l47.736243 63.146666a7.214545 7.214545 0 0 1 0.104727 8.556607L452.189091 466.540606a3.607273 3.607273 0 0 1-6.543515-2.102303V330.426182a3.607273 3.607273 0 0 1 1.435151-2.878061z" fill="#0c0f0e"/>
+    </g>
+  </g>
+</g><g class="copy"><text x="63" y="42" font-family="Segoe UI,Arial,Microsoft YaHei,sans-serif" font-weight="700" font-size="20" letter-spacing="0" fill="#fafbf6" xml:space="preserve">iSparta</text></g><g class="sub"><text x="18" y="77" font-family="Segoe UI,Arial,Microsoft YaHei,sans-serif" font-weight="400" font-size="14" letter-spacing="0" fill="#fafbf6" xml:space="preserve">动图转换与压缩</text><text x="18" y="107" font-family="Segoe UI,Arial,Microsoft YaHei,sans-serif" font-weight="600" font-size="13" letter-spacing="0" fill="#fafbf6" xml:space="preserve">★ 5</text><text id="release" x="72" y="107" font-family="Segoe UI,Arial,Microsoft YaHei,sans-serif" font-weight="400" font-size="13" letter-spacing="0" fill="#fafbf6" xml:space="preserve">v3.12.0</text></g><path d="M361 36l11-11m-11 0h11v11" stroke="#84928e" stroke-width="1.8" fill="none"/><g transform="translate(241 24) scale(0.236) rotate(3 200 136)"><g transform="rotate(-15 200 260)"><rect class="rear" width="400" height="272" rx="22" fill="#c8f542" stroke="#16162a" stroke-width="4"/></g><g transform="rotate(-7 200 260)"><rect class="mid" width="400" height="272" rx="22" fill="#9485ff" stroke="#16162a" stroke-width="4"/></g><g clip-path="url(#photo)">
+    <rect width="400" height="272" fill="url(#sky)"/>
+    <circle class="sun" cx="256" cy="122" r="61" fill="#fff39d"/>
+    <path fill="#fff" opacity=".52" d="M21 79h128l-79 4zm274-16h87l-62 4zM115 108h106l-55 3z"/>
+    <path fill="#ffceaa" d="M111 22l3 13 13 3-13 3-3 13-3-13-13-3 13-3zm222 58l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/>
+    <path fill="#a45197" d="M0 121l68-29 68 48 34-23 62 42 26-9 28 4 89-39 25 11v100H0"/>
+    <path fill="#603c92" d="M0 152l44-23 31 6 49 29 27-14 64 32 85-18 100-46v114H0"/>
+    <path fill="url(#lake)" d="M0 178h400v94H0z"/>
+    <path stroke="#ffe799" stroke-width="4" stroke-linecap="round" d="M213 183h70m-48 8h29m-51 9h54m-41 11h11m-28 9h39m-59 15h23"/>
+    <path fill="#332665" d="M0 105l58 42 29 7 92 41L0 211zm400 36l-34 9-38 30-47 16 119 10z"/>
+    <path fill="#161935" d="M0 151l64 42 63 15 64 43-56 21H0zm400 10l-46 28-38 12-96 50-85 21h265z"/>
+    <path fill="#11142e" d="M60 140l-18 54h36zm-27 11l-18 54h36zm312 25l-14 45h28zm22-29l-17 54h34z"/>
+    <path class="scan" d="M1 0v272" stroke="#efffbb" stroke-width="9" opacity="0"/>
+    </g><rect width="400" height="272" rx="20" fill="none" stroke="#ffffff" stroke-opacity=".32" stroke-width="3"/></g><rect x="241" y="102" width="54" height="4" rx="2" fill="#8893a1" opacity=".3"/><rect class="track" x="241" y="102" width="54" height="4" rx="2"/><g class="src sub"><text x="303" y="108" font-family="Consolas,monospace" font-weight="600" font-size="12" letter-spacing="0" fill="#fafbf6" xml:space="preserve">GIF</text></g><g class="dest sub"><text x="303" y="108" font-family="Consolas,monospace" font-weight="600" font-size="12" letter-spacing="0" fill="#fafbf6" xml:space="preserve">WebP</text></g><style>*{animation:none!important}</style></svg>

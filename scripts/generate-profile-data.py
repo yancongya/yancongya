@@ -11,6 +11,11 @@ from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from xml.sax.saxutils import escape
 
+if __name__ == "__main__":
+    from brandkit.isparta import build as isparta
+else:
+    from scripts.brandkit.isparta import build as isparta
+
 OWNER = "yancongya"
 PROJECTS = ("iSparta-next", "wechat-mcp-macos", "mac-dev-cleanup", "skilldo",
             "bitwardenagents", "QuickLook.Plugin.PluginManager", "swarm-builder", "duik-zh")
@@ -333,7 +338,14 @@ def render(count, projects, daily, recent, today):
             result[f"github-public-activity{suffix}.svg"] = activity_card(recent, compact=compact, still=still)
     for name, stars, pushed in projects:
         info = f"★ {stars if stars is not None else '—'}　·　Updated {pushed or '—'}"
-        result[f"stats/{name}.svg"] = repo_card(name, info)
+        if name == "iSparta-next":
+            for still in (False, True):
+                suffix = "-still" if still else ""
+                result[f"stats/{name}{suffix}.svg"] = isparta.card(
+                    False, still, stars=stars if stars is not None else "—", version="—"
+                )
+        else:
+            result[f"stats/{name}.svg"] = repo_card(name, info)
     return result
 
 

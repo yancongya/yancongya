@@ -9,24 +9,6 @@
   </picture></a>
 </p>
 
-## [我的项目 ↗](https://github.com/yancongya/yancongya/blob/main/PROJECTS.zh-CN.md)
-
-<p align="center">
-  <a href="https://yancongya.github.io/iSparta-next/"><img src="assets/zh-CN/stats/iSparta-next.svg" width="392" alt="iSparta · 批量转换与压缩动图"></a>&nbsp;&nbsp;<a href="https://yancongya.github.io/QuickLook.Plugin.PluginManager/"><img src="assets/zh-CN/stats/QuickLook.Plugin.PluginManager.svg" width="392" alt="QuickLook 插件管理器 · 管理 Windows 上的 PAG、SVGA 和视频预览插件"></a>
-</p>
-
-<p align="center">
-  <a href="https://yancongya.github.io/skilldo/"><img src="assets/zh-CN/stats/skilldo.svg" width="392" alt="SkillDo · 在多个编程工具间同步 AI Agent Skills"></a>&nbsp;&nbsp;<a href="https://github.com/yancongya/wechat-mcp-macos"><img src="assets/zh-CN/stats/wechat-mcp-macos.svg" width="392" alt="WeChat MCP · 在 Mac 上搜索微信记录、整理群聊摘要"></a>
-</p>
-
-<p align="center">
-  <a href="https://yancongya.github.io/mac-dev-cleanup/"><img src="assets/zh-CN/stats/mac-dev-cleanup.svg" width="392" alt="mac-dev-cleanup · 清理 macOS 开发缓存"></a>&nbsp;&nbsp;<a href="https://bitwardenagents.itycon.cn/"><img src="assets/zh-CN/stats/bitwardenagents.svg" width="392" alt="Bitwarden Agents · 用 AI 助手管理 Bitwarden 密码库"></a>
-</p>
-
-<p align="center">
-  <a href="https://yancongya.github.io/swarm-builder/"><img src="assets/zh-CN/stats/swarm-builder.svg" width="392" alt="swarm-builder · 用一群光标逐步重建网页"></a>&nbsp;&nbsp;<a href="https://yancongya.github.io/duik-zh/"><img src="assets/zh-CN/stats/duik-zh.svg" width="392" alt="Duik 中文文档 · After Effects 角色绑定与动画指南"></a>
-</p>
-
 <p align="center">
   <img src="assets/contribution-farm.svg" width="960" alt="贡献农场" />
 </p>
@@ -42,6 +24,24 @@
       <img src="assets/zh-CN/github-public-activity.svg?v=act-v2" width="960" alt="近期 GitHub 动态" />
     </picture>
   </a>
+</p>
+
+## [我的项目 ↗](https://github.com/yancongya/yancongya/blob/main/PROJECTS.zh-CN.md)
+
+<p align="center">
+  <a href="https://yancongya.github.io/iSparta-next/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/zh-CN/stats/iSparta-next-still.svg" /><img src="assets/zh-CN/stats/iSparta-next.svg" width="392" alt="iSparta · 批量转换与压缩动图"></picture></a>&nbsp;&nbsp;<a href="https://yancongya.github.io/QuickLook.Plugin.PluginManager/"><img src="assets/zh-CN/stats/QuickLook.Plugin.PluginManager.svg" width="392" alt="QuickLook 插件管理器 · 管理 Windows 上的 PAG、SVGA 和视频预览插件"></a>
+</p>
+
+<p align="center">
+  <a href="https://yancongya.github.io/skilldo/"><img src="assets/zh-CN/stats/skilldo.svg" width="392" alt="SkillDo · 在多个编程工具间同步 AI Agent Skills"></a>&nbsp;&nbsp;<a href="https://github.com/yancongya/wechat-mcp-macos"><img src="assets/zh-CN/stats/wechat-mcp-macos.svg" width="392" alt="WeChat MCP · 在 Mac 上搜索微信记录、整理群聊摘要"></a>
+</p>
+
+<p align="center">
+  <a href="https://yancongya.github.io/mac-dev-cleanup/"><img src="assets/zh-CN/stats/mac-dev-cleanup.svg" width="392" alt="mac-dev-cleanup · 清理 macOS 开发缓存"></a>&nbsp;&nbsp;<a href="https://bitwardenagents.itycon.cn/"><img src="assets/zh-CN/stats/bitwardenagents.svg" width="392" alt="Bitwarden Agents · 用 AI 助手管理 Bitwarden 密码库"></a>
+</p>
+
+<p align="center">
+  <a href="https://yancongya.github.io/swarm-builder/"><img src="assets/zh-CN/stats/swarm-builder.svg" width="392" alt="swarm-builder · 用一群光标逐步重建网页"></a>&nbsp;&nbsp;<a href="https://yancongya.github.io/duik-zh/"><img src="assets/zh-CN/stats/duik-zh.svg" width="392" alt="Duik 中文文档 · After Effects 角色绑定与动画指南"></a>
 </p>
 
 ## 技术栈

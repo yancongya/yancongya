@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>iSparta · 品牌预览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d1117;color:#e6edf3;font:14px/1.6 system-ui,"Microsoft YaHei";color-scheme:dark}
+main{max-width:1220px;margin:auto;padding:32px 4vw}header,section>div,.tools{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding-bottom:20px;border-bottom:1px solid #303741}h1,h2,p{margin:0}h1{font-size:22px}h2{font-size:16px}small,span,a{font:13px/1.6 Consolas,monospace;color:#9baabc}a{color:#bdeb6c;text-decoration:none}a:hover{text-decoration:underline}strong{color:#c8f542;font:14px Consolas;margin-right:12px}article{display:grid;grid-template-columns:392px minmax(0,1fr);gap:34px;margin-top:28px}section{min-width:0}img{display:block;width:100%}section>a img{margin:14px 0;border-radius:10px;outline:1px solid #ffffff14}p{color:#9eaabe;font-size:13px}button{font:inherit;background:none;border:1px solid #39424e;color:inherit;padding:4px 11px;border-radius:7px;cursor:pointer}.tools{margin:14px 0 10px;justify-content:flex-start;flex-wrap:wrap}button:hover{border-color:#c8f542}#card{max-width:392px}.full{margin-top:26px;border-top:1px solid #303741;padding-top:24px}.full img{max-width:900px;margin:16px auto}.light{color-scheme:light}#release{max-width:900px;margin:auto}footer{margin-top:32px;text-align:center}body:has(#large:checked) article{display:block}body:has(#large:checked) article section+section{margin-top:30px}label{color:#b4beca}
+@media(max-width:900px){article{grid-template-columns:1fr}header{flex-wrap:wrap}main{padding:18px}section>div{flex-wrap:wrap}}
+</style><main>
+<header><h1>iSparta　<span>设计预览 / v1.0</span></h1><label><input type="checkbox" id="large"> 单列放大</label></header>
+<article><section><div><h2><strong>01</strong>个人主页 · Projects</h2><span>392 × 126</span></div>
+<a id="link" href="profile.svg"><picture><source id="still" media="(prefers-reduced-motion: reduce)" srcset="profile-still.svg"><img id="card" src="profile.svg" alt="iSparta 动态卡片"></picture></a>
+<div class="tools"><button id="lang">中文</button><button id="theme">浅色</button><button id="again">重播</button></div>
+<p>动图转码示意，循环 5.5 秒。进度条长度仅用于演示。</p>
+</section><section><div><h2><strong>02</strong>Release · 发布说明头图</h2><span>1280 × 432</span></div>
+<a href="release.png"><img src="release.png" alt="iSparta v3.12.0"></a>
+<p>放在版本说明正文开头。GitHub 信息流的外框由平台决定。</p>
+</section></article>
+<section class="full"><div><h2><strong>03</strong>Social Preview · 仓库分享封面</h2><span>1280 × 640</span></div>
+<a href="social.png"><img src="social.png" alt="iSparta 分享预览"></a></section>
+<footer><a href="GUIDE.md">查看 Agent 交接规范 ↗</a></footer></main>
+<script>
+let zh=false;const el=id=>document.getElementById(id);
+function load(){const file=zh?'profile-zh.svg':'profile.svg';el('still').srcset=file.replace('.svg','-still.svg');el('link').href=file;el('card').src=file+'?v='+Date.now()}
+el('lang').onclick=()=>{zh=!zh;el('lang').textContent=zh?'English':'中文';load()}
+el('theme').onclick=()=>{el('theme').textContent=el('card').classList.toggle('light')?'深色':'浅色'}
+el('again').onclick=load
+</script></html>

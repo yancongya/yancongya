@@ -11,6 +11,33 @@ data = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(data)
 
 
+class BrandKitTests(unittest.TestCase):
+    def test_profile_order_and_variants(self):
+        root = Path(__file__).resolve().parents[1]
+        for lang, prefix in [("", ""), (".zh-CN", "zh-CN/")]:
+            md = (root / f"README{lang}.md").read_text(encoding="utf8")
+            parts = ["profile-hero.svg", "contribution-farm.svg", "github-activity-grid.svg",
+                     "github-public-activity.svg", "stats/iSparta-next.svg"]
+            positions = [md.index(p) for p in parts]
+            self.assertEqual(positions, sorted(positions))
+            self.assertEqual(md.count("contribution-farm.svg"), 1)
+            for suffix in ("", "-still"):
+                path = f"assets/{prefix}stats/iSparta-next{suffix}.svg"
+                self.assertIn(path, md)
+                svg = ElementTree.parse(root / path)
+                self.assertEqual(bool(svg.findall(".//{*}animate")), not suffix)
+                self.assertNotIn(svg.find('.//*[@id="release"]').text, (None, "—"))
+
+    def test_live_card_data(self):
+        today = date(2026, 12, 12)
+        daily, recent = data.histogram([], True, today)
+        assets = data.render(0, [("iSparta-next", 123, None)], daily, recent, today)
+        for suffix in ("", "-still"):
+            svg = assets[f"stats/iSparta-next{suffix}.svg"]
+            self.assertIn("★ 123", svg)
+            self.assertEqual(svg.count('id="release"'), 1)
+
+
 def event(day, *, public=True, name="TEST/hello", identifier="one"):
     return {"public": public, "id": identifier, "created_at": f"2026-12-{day:02d}T11:00:00Z",
             "type": "PushEvent", "repo": {"name": name}, "payload": {"secret": "DO_NOT_REPORT"}}

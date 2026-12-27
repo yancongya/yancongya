@@ -41,11 +41,13 @@ if __name__ == "__main__":
     )
 
     for link in LINK.finditer(file.read_text(encoding="utf-8")):
-        card = file.parent / "assets" / "stats" / (link[2] + ".svg")
-        if card.exists():
+        for suffix in (".svg", "-still.svg"):
+            card = file.parent / "assets" / "stats" / (link[2] + suffix)
+            if not card.exists():
+                continue
             tag = link[0].split("]")[0][1:]
             svg = re.sub(
-                r'(id="release">)[^<]*',
+                r'(id="release"[^>]*>)[^<]*',
                 rf"\g<1>{tag}",
                 card.read_text(encoding="utf-8"),
             )

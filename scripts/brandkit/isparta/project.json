@@ -1,0 +1,9 @@
+{
+  "name":"iSparta", "repo":"iSparta-next", "owner":"yancongya",
+  "accent":"#c8f542", "version":"v3.12.0", "stars":5,
+  "card":"Convert & compress", "zh":"动图转换与压缩",
+  "tagline":["Convert and compress","animated images."],
+  "formats":"PNG sequence   /   APNG   /   GIF   /   WebP",
+  "release":["Native settings windows","for After Effects"],
+  "input":"GIF", "output":"WebP"
+}

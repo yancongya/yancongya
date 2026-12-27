@@ -7,6 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
 BASE = "https://github.com/yancongya/yancongya/blob/main/"
 COPY = {
+    "Convert &amp; compress": "\u52a8\u56fe\u8f6c\u6362\u4e0e\u538b\u7f29",
     "yancongya · Motion designer and developer": "烟囱鸭 · 动画设计与独立开发",
     "Projects ↗": "我的项目 ↗",
     "## Stack": "## 技术栈",

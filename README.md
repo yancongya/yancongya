@@ -9,24 +9,6 @@
   </picture></a>
 </p>
 
-## [Projects ↗](https://github.com/yancongya/yancongya/blob/main/PROJECTS.md)
-
-<p align="center">
-  <a href="https://yancongya.github.io/iSparta-next/"><img src="assets/stats/iSparta-next.svg" width="392" alt="iSparta · Batch convert and compress animated images"></a>&nbsp;&nbsp;<a href="https://yancongya.github.io/QuickLook.Plugin.PluginManager/"><img src="assets/stats/QuickLook.Plugin.PluginManager.svg" width="392" alt="QuickLook Plugin Manager · Manage Windows previews for PAG, SVGA &amp; video"></a>
-</p>
-
-<p align="center">
-  <a href="https://yancongya.github.io/skilldo/"><img src="assets/stats/skilldo.svg" width="392" alt="SkillDo · Sync AI Agent Skills across coding tools"></a>&nbsp;&nbsp;<a href="https://github.com/yancongya/wechat-mcp-macos"><img src="assets/stats/wechat-mcp-macos.svg" width="392" alt="WeChat MCP · Search and summarize WeChat chats on macOS"></a>
-</p>
-
-<p align="center">
-  <a href="https://yancongya.github.io/mac-dev-cleanup/"><img src="assets/stats/mac-dev-cleanup.svg" width="392" alt="mac-dev-cleanup · Clear development caches on macOS"></a>&nbsp;&nbsp;<a href="https://bitwardenagents.itycon.cn/"><img src="assets/stats/bitwardenagents.svg" width="392" alt="Bitwarden Agents · Manage Bitwarden vaults with AI agents"></a>
-</p>
-
-<p align="center">
-  <a href="https://yancongya.github.io/swarm-builder/"><img src="assets/stats/swarm-builder.svg" width="392" alt="swarm-builder · Rebuild web pages with a swarm of cursors"></a>&nbsp;&nbsp;<a href="https://yancongya.github.io/duik-zh/"><img src="assets/stats/duik-zh.svg" width="392" alt="Duik Docs · Chinese guide to rigging in After Effects"></a>
-</p>
-
 <p align="center">
   <img src="assets/contribution-farm.svg" width="960" alt="Contribution farm" />
 </p>
@@ -42,6 +24,24 @@
       <img src="assets/github-public-activity.svg?v=act-v2" width="960" alt="Recent GitHub activity" />
     </picture>
   </a>
+</p>
+
+## [Projects ↗](https://github.com/yancongya/yancongya/blob/main/PROJECTS.md)
+
+<p align="center">
+  <a href="https://yancongya.github.io/iSparta-next/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stats/iSparta-next-still.svg" /><img src="assets/stats/iSparta-next.svg" width="392" alt="iSparta · Batch convert and compress animated images"></picture></a>&nbsp;&nbsp;<a href="https://yancongya.github.io/QuickLook.Plugin.PluginManager/"><img src="assets/stats/QuickLook.Plugin.PluginManager.svg" width="392" alt="QuickLook Plugin Manager · Manage Windows previews for PAG, SVGA &amp; video"></a>
+</p>
+
+<p align="center">
+  <a href="https://yancongya.github.io/skilldo/"><img src="assets/stats/skilldo.svg" width="392" alt="SkillDo · Sync AI Agent Skills across coding tools"></a>&nbsp;&nbsp;<a href="https://github.com/yancongya/wechat-mcp-macos"><img src="assets/stats/wechat-mcp-macos.svg" width="392" alt="WeChat MCP · Search and summarize WeChat chats on macOS"></a>
+</p>
+
+<p align="center">
+  <a href="https://yancongya.github.io/mac-dev-cleanup/"><img src="assets/stats/mac-dev-cleanup.svg" width="392" alt="mac-dev-cleanup · Clear development caches on macOS"></a>&nbsp;&nbsp;<a href="https://bitwardenagents.itycon.cn/"><img src="assets/stats/bitwardenagents.svg" width="392" alt="Bitwarden Agents · Manage Bitwarden vaults with AI agents"></a>
+</p>
+
+<p align="center">
+  <a href="https://yancongya.github.io/swarm-builder/"><img src="assets/stats/swarm-builder.svg" width="392" alt="swarm-builder · Rebuild web pages with a swarm of cursors"></a>&nbsp;&nbsp;<a href="https://yancongya.github.io/duik-zh/"><img src="assets/stats/duik-zh.svg" width="392" alt="Duik Docs · Chinese guide to rigging in After Effects"></a>
 </p>
 
 ## Stack
