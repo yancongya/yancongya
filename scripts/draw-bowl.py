@@ -1,126 +1,119 @@
+"""Draw both sides of the transparent support strip using the profile mascot."""
+
 from pathlib import Path
-import re, random
+import random
+import re
 
 target = Path("assets/support/beg-bowl.svg")
-letters = re.findall(
-    r'<g class="c c\d"><path d="([^"]+)"', target.read_text(encoding="utf8")
-)
-assert len(letters) == 4
-ink = "#20372f"
-paper = "#fff9e9"
-skin = "#ffdaae"
-shadow = "#eea475"
-
-
-def path(d, fill="none", w=3, color=ink):
-    return f'<path d="{d}" fill="{fill}" stroke="{color}" stroke-width="{w}"/>'
-
-
-def group(t, body):
-    return f'<g transform="{t}">{body}</g>'
-
-
-def use(name, x=0, y=0):
-    return f'<use xlink:href="#{name}" x="{x}" y="{y}"/>'
-
-
-def define(name, body):
-    return f'<g id="{name}">{body}</g>'
-
-
-defs = ""
+# Based on the original yancongya_IP 羡慕 and 来了来了 animation cels.
+defs = """<linearGradient id="leek" x1="0" y1="125" x2="0" y2="291" gradientUnits="userSpaceOnUse">
+<stop stop-color="#d7ef5d"/><stop offset=".48" stop-color="#e5f58a"/><stop offset="1" stop-color="#fff"/>
+</linearGradient>
+<g id="duck" stroke-width="8">
+<path d="M316 122L396 92Q430 123 433 150Q390 178 328 243Z" fill="#b4d441"/>
+<path d="M138 394 Q144 347 164 283 C178 251 143 138 126 62 Q152 33 221 35 L223 107 Q239 50 257 16 Q347 2 429 79 C394 131 325 227 326 287 Q327 326 349 395 Q368 457 314 472 Q237 491 171 467 Q125 452 138 394Z" fill="url(#leek)"/>
+<path d="M195 40 L217 39 L219 109 L204 162Z" fill="#b5d342" stroke="none"/>
+<path d="M224 101 Q205 170 204 236" fill="none"/>
+<g fill="#ff98ba" stroke="none"><ellipse cx="158" cy="309" rx="15" ry="10"/><ellipse cx="295" cy="309" rx="15" ry="10"/></g>
+<g fill="#ffea70" stroke-width="6">
+<path d="M202 336 C195 365 256 361 248 337Z"/>
+<path d="M263 342 C265 331 261 316 270 314 C246 285 194 290 180 319 C171 338 191 345 211 341 Q225 339 235 343"/>
+<path d="M272 307 Q251 333 273 354" fill="none"/>
+</g></g>
+<g id="sit" stroke-width="4">
+<path d="M8 208 Q107 230 306 304" stroke="#99968c" stroke-width="2.5" fill="none"/>
+<path fill="#ffae00" d="M106 244 Q96 246 91 260 L81 258 Q66 257 67 268 Q84 279 109 273 L126 253 M149 251 L142 270 Q121 264 118 280 Q144 292 162 280 L170 252Z"/>
+<path fill="#777873" d="M193 244 Q186 192 222 183 L243 191 L263 181 L285 201 Q290 243 270 277 Q251 300 216 280 Q197 270 193 244Z"/>
+<path fill="#525450" stroke="none" d="M200 220 Q211 266 267 271 Q241 302 206 271 Q191 251 200 220"/>
+<path d="M238 208 L273 222 L265 245 L229 232Z" fill="#f1ebd9" stroke-width="3"/>
+<path d="M241 205 l-3 10 M256 210 l-4 10 M268 217 l-4 10 M225 222 l11 4 M238 230 l-3 10 M253 235 l-4 10 M265 234 l9 3 M219 190 l11 10 M263 185 l-6 12" fill="none" stroke-width="2.8"/>
+</g>
+<g id="cup" stroke-width="3.6">
+<path d="M-4 259 Q0 279 8 287 Q30 293 47 285 L54 258" fill="#fcf9ee"/>
+<ellipse cx="25" cy="258" rx="29" ry="7.8" fill="#fffdf8"/>
+<path d="M2 258 Q13 253 30 255 M38 281 l6 -9 M34 282 l5 -7" stroke-width="1.7" fill="none"/>
+</g>"""
 for j in range(3):
     rng = random.Random(j)
 
-    def draw(d, *args):
-        return path(
-            re.sub(
-                r"-?\d+",
-                lambda m: str(round(int(m[0]) + rng.uniform(-0.72, 0.72), 1)),
-                d,
-            ),
-            *args,
+    def ink(d, w=2, fill="none", opacity=1):
+        d = re.sub(
+            r"-?\d+", lambda m: str(round(int(m[0]) + rng.uniform(-0.45, 0.45), 1)), d
+        )
+        return f'<path d="{d}" fill="{fill}" stroke-width="{w}" opacity="{opacity}"/>'
+
+    def hatch(x, y, dx, dy, n, step, weight=0.75):
+        return "".join(
+            ink(
+                f"M{x + i * step} {y + round(i * dy / n)} l{dx} {dy}",
+                weight,
+                "none",
+                rng.choice([0.38, 0.59, 0.8]),
+            )
+            for i in range(n)
         )
 
-    # Far side of the grip, behind the porcelain
-    grip = draw(
-        "M94 119 Q124 98 139 90 L167 68 Q180 59 183 69 L177 89 L256 91 Q270 80 282 69 C294 57 301 64 296 76 Q308 72 304 84 L282 115 L199 137 L152 151 L105 166Z",
-        shadow,
-        3.5,
+    art = ink(
+        "M-32 111 L27 84 Q23 70 34 59 L49 46 Q56 40 63 44 L77 62 L97 89 Q86 88 75 94 Q66 104 45 98 L-31 154",
+        2.2,
+        "white",
     )
-    bowl = draw("M181 95 L177 109 Q213 120 252 108 L249 95Z", paper, 3.5)
-    bowl += draw("M110 44 C119 94 155 105 209 106 C270 107 301 85 313 43Z", paper, 4)
-    bowl += draw("M226 102 Q282 89 294 56 L309 50 Q293 96 226 102Z", "#c8dbcb", 0)
-    bowl += draw("M117 58 Q197 86 307 57", "none", 3, "#cd4936")
-    bowl += draw("M109 44 C107 16 314 18 314 43 C314 71 111 71 109 44Z", "#d74b32", 3.4)
-    bowl += draw("M116 43 C124 25 289 24 307 43 C295 63 130 63 116 43Z", paper, 1.6)
-    bowl += draw(
-        "M130 44 Q165 32 224 36 M267 83 L278 75 M275 84 L281 79", "none", 1.8, "#829b90"
+    art += ink("M-8 133 L43 95 Q62 101 73 86 L82 90 Q67 104 44 98Z", 0.6, "#777")
+    for k in range(26):
+        art += ink(f"M{k * 2 - 7} {128 - round(k * 1.42)} l-4 -5", 0.85, "none", 0.68)
+    art += ink("M88 86 L93 98 Q99 104 124 96 Q143 90 140 78Z", 2.3, "white")
+    art += ink("M94 93 Q120 97 139 81 L137 86 Q115 99 94 97Z", 1, "#555")
+    art += ink("M53 57 Q57 83 87 90 C115 94 160 81 161 38Z", 2.4, "white")
+    art += ink("M55 60 Q61 88 100 90 Q69 82 74 57Z", 0, "#aaa")
+    art += ink("M55 59 Q59 79 86 88 L69 78 L64 59Z", 0.9, "#222")
+    art += ink("M84 88 Q132 92 154 61 M116 86 Q145 78 156 57", 0.9)
+    for k in range(12):
+        art += ink(
+            f"M{161 - round(k * 0.24 + k * k * 0.08)} {39 + k * 3} l{-6 - k % 5} {3 + k % 3}",
+            1.1,
+            "none",
+            0.85,
+        )
+    art += hatch(56, 61, 15, 11, 9, 2) + hatch(60, 76, 16, -9, 6, 2)
+    art += ink("M50 47 C77 26 139 13 158 32 C173 46 85 67 55 57Z", 2.4, "white")
+    art += ink("M54 45 L73 59 L84 57 L64 39Z", 0, "#ccc")
+    art += hatch(65, 38, 10, 9, 10, 3, 0.56)
+    art += ink("M68 59 Q129 56 156 41 M96 28 Q124 19 147 26", 0.95)
+    # A single curled grip. The rim disappears behind the thumb.
+    art += ink(
+        "M27 83 Q24 69 36 57 L48 46 Q54 41 59 46 L67 54 Q67 58 59 58 L54 55 Q59 64 55 71 Q54 77 46 80 Q54 81 60 78 L76 91 Q69 104 46 98",
+        2.1,
+        "white",
     )
-    bowl += draw(
-        "M204 81 C204 73 214 74 215 80 C223 69 235 79 215 94 Q205 87 204 81Z",
-        "#df5537",
-        2,
+    art += ink(
+        "M47 80 Q59 76 52 57 Q59 65 62 74 L77 88 L66 91 Q63 82 47 80Z", 1, "#333"
     )
-    # Palm silhouette runs continuously from wrist to thumb, fingertips and back.
-    hand = draw(
-        "M69 137 Q102 119 123 98 Q137 83 152 80 C166 76 173 65 182 65 C191 65 192 74 184 82 Q175 92 154 100 Q164 109 189 111 Q209 115 231 112 L256 108 Q270 104 281 94 C294 81 301 89 294 98 L281 113 Q285 118 272 126 L255 136 Q244 143 227 145 L193 151 Q176 155 151 150 Q138 148 120 161 L91 181Z",
-        skin,
-        3.6,
+    art += ink("M44 81 Q53 80 51 70 M48 59 L54 54 M56 48 L61 53 M29 85 L32 87", 1.25)
+    art += (
+        hatch(42, 78, 9, -6, 7, 2)
+        + hatch(50, 59, 6, 6, 6, 1)
+        + hatch(45, 92, 6, 4, 11, 2)
     )
-    hand += draw(
-        "M100 158 L142 137 Q161 138 181 144 L228 139 L272 122 Q247 142 219 143 Q172 155 153 147 Q139 146 109 170Z",
-        shadow,
-        0,
-    )
-    hand += draw(
-        "M152 99 Q141 102 134 114 Q144 105 159 104 L178 113 Q158 110 152 99Z", shadow, 0
-    )
-    hand += draw("M173 70 Q181 64 187 69 Q185 75 178 78Z", "#fff2d4", 1.45)
-    hand += draw(
-        "M153 100 Q142 103 136 111 M158 83 Q163 84 165 89 M186 114 Q179 119 171 119 M281 113 Q269 118 258 121 L230 125 M257 130 Q241 135 220 136 M275 101 L278 105 M250 112 L252 117 M215 121 L211 116 M120 132 L129 131 M126 136 L133 135",
-        "none",
-        1.9,
-    )
-    hand += draw(
-        "M-48 133 Q40 124 83 108 L104 115 Q122 130 127 158 L99 189 L-48 196Z",
-        "#36786e",
-        4,
-    )
-    hand += draw(
-        "M79 110 L101 102 Q129 117 136 158 L109 172 Q106 137 79 110Z", "#faf2d8", 3.6
-    )
-    hand += draw(
-        "M93 113 Q111 129 118 159 M30 147 L77 126 M60 142 L81 132 M88 159 L95 153",
-        "none",
-        2,
-    )
-    defs += define("grip" + str(j), grip + bowl + hand)
-for i, d in enumerate(letters):
-    defs += (
-        f'<g id="letter{i}"><g class="c c{i}"><path d="{d}" fill="{ink}" stroke="{paper}" stroke-width="9" paint-order="stroke"/></g>'
-        + path(d, ink, 1.5)
-        + "</g>"
-    )
+    defs += f'<g id="grip{j}" stroke="#111">{art}</g>'
 poses = [
     (0, 0, 0),
     (0, 0, 0),
-    (-3, 2, 1),
-    (-8, 5, 2),
-    (-12, 6, 2),
-    (1, -2, -1),
-    (14, -5, -3),
-    (19, -7, -3),
-    (16, -5, -2),
-    (12, 1, 1),
-    (11, 3, 2),
-    (12, 1, 1),
-    (14, -4, -2),
-    (18, -7, -3),
-    (16, -4, -2),
-    (10, 1, 1),
-    (6, 3, 2),
-    (3, 2, 1),
+    (0, 0, 0),
+    (-2, 2, 1),
+    (-4, 3, 1),
+    (1, -1, -1),
+    (5, -3, -3),
+    (7, -4, -3),
+    (6, -3, -2),
+    (4, 1, 1),
+    (4, 2, 2),
+    (4, 1, 1),
+    (6, -2, -2),
+    (7, -3, -3),
+    (5, -1, -1),
+    (3, 1, 1),
+    (1, 1, 1),
+    (0, 0, 0),
     (0, 0, 0),
     (0, 0, 0),
 ]
@@ -128,24 +121,27 @@ poses = [
 
 def frame(i):
     x, y, a = poses[i]
-    s = group(f"translate({x} {y}) rotate({a} 111 131)", use("grip" + str(i % 3)))
-    if i in (6, 7, 8, 12, 13, 14):
-        s += group(
-            f"translate({i % 3 * 2} {i % 3})",
-            path(
-                "M330 16 l7 -10 M337 28 l13 -6 M338 40 l10 1 M98 47 l-12 -6 M100 35 l-6 -8",
-                "none",
-                4,
-                "#e88735",
-            ),
-        )
-    for k in range(4):
-        lift = [0, -5, -10, -4, 0][max(0, min(4, i - 4 - k * 2))]
-        s += group(
-            f"translate({360 + k * 60} {108 + lift}) rotate({[-5, 4, -3, 5][k] + i % 3 - 1} 30 -18)",
-            use("letter" + str(k)),
-        )
-    return s
+    j = i % 3 if 3 <= i <= 16 else 0
+    blink = i in (8, 9)
+    reach = [0, 0, 0, 1, 3, 6, 10, 12, 12, 11, 10, 8, 5, 3, 1, 0, 0, 0, 0, 0][i]
+    gaze = -5 if 3 <= i <= 14 else 0
+    eyes = '<path d="M177 279 q12 5 25 0 M249 279 q15 4 27 -3" fill="none" stroke-width="5"/>'
+    for cx in (187, 265):
+        if blink:
+            eyes += (
+                f'<path d="M{cx - 10} 290 q9 4 20 -2" fill="none" stroke-width="5"/>'
+            )
+        else:
+            eyes += f'<ellipse cx="{cx + gaze}" cy="290" rx="11" ry="6.5" fill="#080808" stroke="none" transform="rotate({-18 if cx == 187 else 18} {cx} 290)"/>'
+    return f"""<g transform="translate(0 11)"><use xlink:href="#grip{j}" transform="translate({x} {y}) rotate({a} 26 83)"/></g>
+    <g transform="translate(677 0) scale(.55)" stroke="#080808" stroke-width="4">
+    <use xlink:href="#sit"/>
+    <g transform="translate({-reach * 0.48} {reach * 0.48}) rotate({-3 - reach * 0.3} 144 248) scale(.56)">
+    <use xlink:href="#duck"/>{eyes}
+    <path d="M149 358 Q117 391 {104 - reach * 2} {425 + reach} Q{89 - reach * 2} {454 + reach} {123 - reach * 2} {451 + reach} Q158 446 179 402 M288 374 Q234 384 206 433 Q192 458 222 455 Q269 447 302 422" fill="white" stroke-width="8"/>
+    </g>
+    <use xlink:href="#cup"/>
+    </g>"""
 
 
 style = ".pose{visibility:hidden}#p0{visibility:visible}@media (prefers-reduced-motion:no-preference){"
@@ -156,10 +152,10 @@ for i in range(len(poses)):
     if i:
         style += "0%{visibility:hidden}"
     style += f"{lo:.4f}%{{visibility:visible}}{hi:.4f}%{{visibility:hidden}}}}"
-header = '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="180" viewBox="0 0 640 180" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="行行好吧，手捧搪瓷碗">'
+header = '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="846" height="168" viewBox="0 0 846 168" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="手捧碗与坐在补丁袋旁的烟囱鸭">'
 target.write_text(
     header
-    + "<title>行行好吧</title><style>"
+    + "<title>烟囱鸭</title><style>"
     + style
     + "}</style><defs>"
     + defs

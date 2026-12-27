@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="256" viewBox="0 0 960 256" role="img" aria-labelledby="title desc">
+<title id="title">yancongya · @yancongya</title>
+<desc id="desc">Motion design, desktop tools and agent skills.</desc>
+<style>
+.bg{fill:#fafaf6;stroke:#dce4da}
+.ink,.num{fill:#193025}
+.body{fill:#253d30}
+.handle{fill:#4b6557}
+.soft{fill:#5b7a6a}
+.pill{fill:rgba(25,48,37,.035);stroke:rgba(25,48,37,.38);stroke-width:1.5}
+.pill-text{fill:#193025;font-weight:650}
+.handle{font-size:18px;font-weight:550}
+.num{font-size:16px;font-weight:750}
+.soft{font-weight:550}
+.violet{--ink:#5f3b8e} .blue{--ink:#225a81} .amber{--ink:#87520c}
+.glyph{stroke:var(--ink);fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.pill-text{font-size:15px}
+@media(prefers-color-scheme:dark){
+  .bg{fill:#151e19;stroke:#34443c}
+  .ink,.num{fill:#edf5e9} .body{fill:#deece1} .handle{fill:#b1cdbb} .soft{fill:#8fb3a1}
+  .pill{fill:rgba(237,245,233,.05);stroke:rgba(237,245,233,.30)}
+  .pill-text{fill:#edf5e9}
+  .violet{--ink:#cfbcff} .blue{--ink:#a0d4f2} .amber{--ink:#ffcb80}
+}
+</style>
+<style>
+.film,.hl,.underline,.caret{animation-duration:3.6s;animation-timing-function:steps(1,end);animation-iteration-count:infinite}
+.film{animation-name:film-bob}
+.hl1{animation-name:hl1-cel}.hl2{animation-name:hl2-cel}.hl3{animation-name:hl3-cel}
+.underline{animation-name:line-draw;stroke-dasharray:175;stroke-dashoffset:0}
+.caret{animation-name:caret-blink}
+@keyframes film-bob{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}50%{transform:translateX(0)}75%{transform:translateX(4px)}}
+@keyframes hl1-cel{0%,32%{opacity:1}33%,99%{opacity:.12}100%{opacity:1}}
+@keyframes hl2-cel{0%,32%{opacity:.12}33%,65%{opacity:1}66%,100%{opacity:.12}}
+@keyframes hl3-cel{0%,65%{opacity:.12}66%,99%{opacity:1}100%{opacity:.12}}
+@keyframes line-draw{0%,6%{stroke-dashoffset:175}14%{stroke-dashoffset:140}22%{stroke-dashoffset:105}30%{stroke-dashoffset:70}38%{stroke-dashoffset:35}46%,100%{stroke-dashoffset:0}}
+@keyframes caret-blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.film,.hl,.underline,.caret{animation:none}}
+</style>
+<rect class="bg" x=".5" y=".5" width="959" height="255" rx="18"/>
+<!-- Original illustration: scroll-casebook/landing/src/assets/study-scout.svg -->
+<g aria-hidden="true" transform="translate(710 3) scale(0.78)">
+
+
+  <style>
+    .actor,.work,.flick,.tick,.selected-frame,.thought {
+      animation-duration: 3.6s;
+      animation-timing-function: steps(1, end);
+      animation-iteration-count: infinite;
+    }
+    .actor { animation-name: duck-think-cel; transform-origin: 140px 218px; }
+    .work { animation-name: stylus-write-cel; transform-origin: 214px 206px; }
+    .flick { animation-name: ink-flick-cel; }
+    .tick { animation-name: note-check-cel; }
+    .selected-frame { animation-name: film-step-cel; }
+    .thought { animation-name: bubble-idea-cel; transform-origin: 216px 68px; }
+    @keyframes duck-think-cel {
+      0%,100% { transform: none; }
+      18%,66% { transform: translateY(2px) rotate(-2.5deg); }
+      36%,84% { transform: translateY(-2.5px) rotate(1.8deg); }
+      52% { transform: translateY(0) rotate(-1deg); }
+    }
+    @keyframes stylus-write-cel {
+      0%,27%,100% { transform: none; }
+      28%,48% { transform: translate(-4px, -7px) rotate(-12deg); }
+      52%,74% { transform: translate(3px, 2px) rotate(6deg); }
+      76%,94% { transform: translate(-2px, -4px) rotate(-5deg); }
+    }
+    @keyframes ink-flick-cel {
+      0%,32%,62%,90% { opacity: .18; }
+      15%,78%,100% { opacity: 1; }
+      48% { opacity: .58; }
+    }
+    @keyframes note-check-cel {
+      0%,48% { opacity: 0; }
+      60%,92% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    @keyframes film-step-cel {
+      0%,100% { transform: none; opacity: 1; }
+      26%,48% { transform: translateY(-42px); opacity: 1; }
+      70%,90% { transform: translateY(0); opacity: .28; }
+    }
+    @keyframes bubble-idea-cel {
+      0%,18% { transform: scale(.88) rotate(-5deg); opacity: .72; }
+      34%,60% { transform: scale(1.06) rotate(4deg); opacity: 1; }
+      76%,94% { transform: scale(.96) rotate(-2deg); opacity: .94; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .actor,.work,.flick,.tick,.selected-frame,.thought { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="modal-study-leek" x1="142" y1="24" x2="142" y2="218" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ceec51" />
+      <stop offset="54%" stop-color="#bfe549" />
+      <stop offset="78%" stop-color="#edf9bf" />
+      <stop offset="100%" stop-color="#fffdf8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Left background video filmstrip -->
+  <g stroke="#1c1b18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-11 46 142)">
+      <path d="M18 84l54 0 1 110-56 0z" fill="#4f493f" />
+      <path d="M27 94l35 0 0 34-35-1zm0 43 35 0v34l-35-1z" fill="#d8dcc7" stroke="#efe2c8" stroke-width="1.2" />
+      <path d="M39 103l13 8-13 8z" fill="#fff5da" stroke="#235789" stroke-width="1.8" />
+      <path d="M31 158l5-2 4 5 4-13 5 14 4-8 4 3" fill="none" stroke="#235789" stroke-width="1.8" />
+      <path class="selected-frame" d="M24 135l40 1 0 38-41-2z" fill="none" stroke="#ffe05b" stroke-width="2.6" />
+      <path d="M21 94v90m46-90v90" fill="none" stroke="#fff8e0" stroke-width="2.6" stroke-dasharray="3 5" />
+    </g>
+  </g>
+
+  <!-- Exact Scallion Duck IP Hero (NO scarf, chunky 2-prong green-to-white leek bulb, 🤔 thinking pose) -->
+  <g class="actor" stroke="#1c1b18" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-4 142 150)">
+      <!-- Small 3rd back leaf behind right side -->
+      <path d="M192 94l27 14-21 52z" fill="#a4d140" stroke-width="4.2" />
+
+      <!-- Iconic chunky wide two-pronged green-to-white Scallion Duck silhouette (chubby white bulb base, NO scarf!) -->
+      <path
+        d="M84 188c-3-42-10-91-18-127l43-13c6 30 10 57 12 82 6-37 13-76 25-110l77 13c-9 42-17 83-21 124 8 24 10 47 4 65-9 17-33 25-64 25-33 0-54-9-60-26-4-11-1-22 2-33z"
+        fill="url(#modal-study-leek)"
+        stroke-width="4.8"
+      />
+
+      <!-- Inner olive fold shadow strip inside left prong -->
+      <path
+        d="M75 60l12-3.5c5 25 9 49 11 72l-12 2c-3-24-6-47-11-70.5z"
+        fill="#80a82e"
+        opacity=".34"
+        stroke="none"
+      />
+
+      <!-- Subtle paper shading along bottom right curve -->
+      <path d="M189 194c3 17-2 32-16 40 12-4 21-18 19-39z" fill="#ece5d3" stroke="none" />
+
+      <!-- Signature pastel pink oval cheeks -->
+      <ellipse cx="97" cy="184" rx="11.5" ry="6.2" fill="#ff89aa" stroke="none" opacity=".92" />
+      <ellipse cx="182" cy="184" rx="11.5" ry="6.2" fill="#ff89aa" stroke="none" opacity=".92" />
+
+      <!-- 🤔 Asymmetric quizzical brows (left slanted down in thought, right arched high!) -->
+      <path d="M107 154l18 6" fill="none" stroke-width="4.4" />
+      <path d="M150 151c7-8 16-8 23-2" fill="none" stroke-width="4.4" />
+
+      <!-- Pure solid black tilted oval eyes glancing upward-right in thought (matching sticker!) -->
+      <ellipse cx="118" cy="168" rx="8.2" ry="5.3" transform="rotate(-14 118 168)" fill="#1c1b18" stroke="none" />
+      <ellipse cx="163" cy="167" rx="8.2" ry="5.3" transform="rotate(11 163 167)" fill="#1c1b18" stroke="none" />
+
+      <!-- Plump yellow dome bill + right cheek-pouch crease -->
+      <path d="M119 190c2-19 42-19 43 0 0 9-43 9-43 0z" fill="#ffe05b" stroke-width="4.2" />
+      <path d="M164 176c9 4 10 14 2 19" fill="none" stroke-width="3.6" />
+
+      <!-- ICONIC 🤔 POSE: Plump white duck wing bent cleanly from left side to cup directly under the yellow bill/chin -->
+      <path
+        d="M84 226c-12-10-12-26 3-31 11-4 26 2 44 2 9 0 14 6 11 12-4 7-15 8-28 5-8-2-15 0-16 8"
+        fill="#fffdf8"
+        stroke-width="4.4"
+      />
+      <path d="M124 202c6-1 10 1 12 4" fill="none" stroke-width="3" />
+    </g>
+  </g>
+
+  <!-- Thought cloud & "?" spark above thinking Scallion Duck -->
+  <g class="thought" stroke="#1c1b18" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="196" cy="108" r="4.5" fill="#fffdf8" stroke-width="2.6" />
+    <circle cx="207" cy="92" r="7" fill="#fffdf8" stroke-width="2.8" />
+    <path
+      d="M210 73c-11 0-17-12-9-21 5-11 22-12 31-3 12-5 24 7 18 19 7 10-5 22-17 18-8 5-19 1-23-13z"
+      fill="#fff8e3"
+      stroke-width="3"
+    />
+    <path d="M224 55c0-6 9-7 10-1 1 4-4 7-5 11" fill="none" stroke="#d94322" stroke-width="3.4" />
+    <circle cx="229" cy="73" r="2.1" fill="#d94322" stroke="none" />
+  </g>
+
+  <!-- Compact spiral study notebook on bottom right -->
+  <g stroke="#1c1b18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(8 228 214)">
+      <path d="M194 186l64 1 2 62-66 2z" fill="#628b9b" stroke="none" transform="translate(3 4)" />
+      <path d="M193 184l66 2 1 62-66 1z" fill="#fff6df" />
+      <path d="M203 197l-1 43m7-39 28 0m-28 16 30-1m-30 9 32-1" fill="none" stroke="#235789" stroke-width="1.8" />
+      <path d="M202 184v8m13-8v8m13-8v8m13-8v8" fill="none" stroke-width="2.6" />
+      <path class="tick" d="M234 205l5 5 10-11" fill="none" stroke="#d94322" stroke-width="3" />
+    </g>
+  </g>
+
+  <!-- Animated yellow study pencil tapping notes (.work keeps 0%..27% still for check_plugin_art timing) -->
+  <g class="work" stroke="#1c1b18" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M188 212l31-18 4 6-30 19-9 2z" fill="#ffe05b" stroke-width="2.4" />
+    <path d="M184 221l5-7 4 5z" fill="#235789" stroke-width="1.8" />
+  </g>
+
+  <!-- Cobalt motion flicks & yellow star accent -->
+  <g class="flick" fill="none" stroke="#235789" stroke-linecap="round">
+    <path d="M248 134l11-8m-1 17 14-1m-32-14 2-11" stroke-width="2.6" />
+  </g>
+  <path d="M44 48l4 8 8 3-8 3-4 8-3-8-8-3 8-3z" fill="#ffe05b" stroke="#1c1b18" stroke-width="2" stroke-linejoin="round" />
+
+</g>
+
+<g class="film" aria-hidden="true"><g transform="rotate(-7 592 112)">
+<rect x="470" y="78" width="248" height="68" rx="6" fill="#4f493f" stroke="#1c1b18" stroke-width="2.4"/>
+<g fill="#f6efdc" opacity=".92"><rect x="478" y="82" width="9" height="5" rx="1.5"/><rect x="494" y="82" width="9" height="5" rx="1.5"/><rect x="510" y="82" width="9" height="5" rx="1.5"/><rect x="526" y="82" width="9" height="5" rx="1.5"/><rect x="542" y="82" width="9" height="5" rx="1.5"/><rect x="558" y="82" width="9" height="5" rx="1.5"/><rect x="574" y="82" width="9" height="5" rx="1.5"/><rect x="590" y="82" width="9" height="5" rx="1.5"/><rect x="606" y="82" width="9" height="5" rx="1.5"/><rect x="622" y="82" width="9" height="5" rx="1.5"/><rect x="638" y="82" width="9" height="5" rx="1.5"/><rect x="654" y="82" width="9" height="5" rx="1.5"/><rect x="670" y="82" width="9" height="5" rx="1.5"/><rect x="686" y="82" width="9" height="5" rx="1.5"/><rect x="702" y="82" width="9" height="5" rx="1.5"/><rect x="478" y="137" width="9" height="5" rx="1.5"/><rect x="494" y="137" width="9" height="5" rx="1.5"/><rect x="510" y="137" width="9" height="5" rx="1.5"/><rect x="526" y="137" width="9" height="5" rx="1.5"/><rect x="542" y="137" width="9" height="5" rx="1.5"/><rect x="558" y="137" width="9" height="5" rx="1.5"/><rect x="574" y="137" width="9" height="5" rx="1.5"/><rect x="590" y="137" width="9" height="5" rx="1.5"/><rect x="606" y="137" width="9" height="5" rx="1.5"/><rect x="622" y="137" width="9" height="5" rx="1.5"/><rect x="638" y="137" width="9" height="5" rx="1.5"/><rect x="654" y="137" width="9" height="5" rx="1.5"/><rect x="670" y="137" width="9" height="5" rx="1.5"/><rect x="686" y="137" width="9" height="5" rx="1.5"/><rect x="702" y="137" width="9" height="5" rx="1.5"/></g>
+<rect x="487" y="90" width="64" height="42" rx="2" fill="#d8dcc7"/><path d="M505 101l16 10-16 10z" fill="#fff5da" stroke="#235789" stroke-width="1.8"/><path d="M495 124l5-2 4 5 4-13 5 14 4-8 4 3" fill="none" stroke="#235789" stroke-width="1.8" stroke-linejoin="round"/><rect x="557" y="90" width="64" height="42" rx="2" fill="#d8dcc7"/><path d="M573 102l9 9-9 9M590 121h13" fill="none" stroke="#235789" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="627" y="90" width="64" height="42" rx="2" fill="#d8dcc7"/><path d="M659 97l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#ffe05b" stroke="#1c1b18" stroke-width="1.6" stroke-linejoin="round"/>
+<rect class="hl hl1" x="484" y="87" width="70" height="48" rx="4" fill="none" stroke="#ffe05b" stroke-width="2.6"/><rect class="hl hl2" x="554" y="87" width="70" height="48" rx="4" fill="none" stroke="#ffe05b" stroke-width="2.6"/><rect class="hl hl3" x="624" y="87" width="70" height="48" rx="4" fill="none" stroke="#ffe05b" stroke-width="2.6"/>
+</g></g>
+<g font-family="system-ui,'Microsoft YaHei UI','PingFang SC','Noto Sans CJK SC',sans-serif">
+<text class="ink" x="40" y="74" font-size="58" font-weight="850">烟囱鸭</text>
+<path class="underline" d="M42 88c9-6 18 6 27 0s18-6 27 0 18 6 27 0 18-6 27 0 18 6 27 0" fill="none" stroke="#ffd23f" stroke-width="4" stroke-linecap="round"/>
+<text class="handle" x="40" y="112">动画设计师 · 独立开发者</text>
+<text class="body" x="40" y="154" font-size="25" font-weight="700">给做动画的人写工具。</text>
+<rect class="caret" x="382" y="133" width="3" height="24" rx="1.5" fill="#193025"/>
+<rect class="pill violet" x="40" y="168" width="177" height="29" rx="8"/><g class="glyph violet" aria-hidden="true" transform="translate(49 172) scale(0.88)"><path d="M3 4h18v16H3zM7 4v16m10-16v16M3 9h4m-4 6h4m10-6h4m-4 6h4"/></g><text class="pill-text violet" x="77" y="187">After Effects</text><rect class="pill blue" x="231" y="168" width="184" height="29" rx="8"/><g class="glyph blue" aria-hidden="true" transform="translate(240 172) scale(0.88)"><path d="M3 5h18v14H3zM7 9l3 3-3 3m6 0h4"/></g><text class="pill-text blue" x="268" y="187">桌面工具</text><rect class="pill amber" x="427" y="168" width="153" height="29" rx="8"/><g class="glyph amber" aria-hidden="true" transform="translate(436 172) scale(0.88)"><path d="M12 3c0 5-4 9-9 9 5 0 9 4 9 9 0-5 4-9 9-9-5 0-9-4-9-9z"/></g><text class="pill-text amber" x="464" y="187">Agent Skills</text>
+<text class="soft" x="40" y="226" font-size="15">2020 加入</text>
+<text class="soft" x="116" y="226" font-size="15" opacity=".7">·</text>
+<text class="num" id="metric-public_repos" x="130" y="226">94</text>
+<text class="soft" x="162" y="226" font-size="15">仓库</text>
+<text class="soft" x="232" y="226" font-size="15" opacity=".7">·</text>
+<text class="num" id="metric-followers" x="242" y="226">6</text>
+<text class="soft" x="262" y="226" font-size="15">粉丝</text>
+<text class="soft" x="343" y="226" font-size="15" opacity=".7">·</text>
+<text class="num" id="metric-following" x="356" y="226">2</text>
+<text class="soft" x="378" y="226" font-size="15">关注</text>
+</g>
+</svg>

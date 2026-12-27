@@ -1,0 +1,29 @@
+name: Update contribution farm
+
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-public-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'yancongya/yancongya' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 -B -m unittest discover -s tests -p test_farm.py
+      - run: python3 scripts/generate_farm.py
+      - name: Publish contribution farm
+        run: |
+          git add -- assets/contribution-farm.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore: update contribution farm'
+          git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"

@@ -35,7 +35,18 @@ def latest(name):
 
 
 if __name__ == "__main__":
-    file = Path(__file__).resolve().parents[1] / "README.md"
+    file = Path(__file__).resolve().parents[1] / "PROJECTS.md"
     file.write_text(
         update(file.read_text(encoding="utf-8"), latest), encoding="utf-8", newline="\n"
     )
+
+    for link in LINK.finditer(file.read_text(encoding="utf-8")):
+        card = file.parent / "assets" / "stats" / (link[2] + ".svg")
+        if card.exists():
+            tag = link[0].split("]")[0][1:]
+            svg = re.sub(
+                r'(id="release">)[^<]*',
+                rf"\g<1>{tag}",
+                card.read_text(encoding="utf-8"),
+            )
+            card.write_text(svg, encoding="utf-8", newline="\n")

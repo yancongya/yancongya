@@ -1,18 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 94" width="186" height="94" role="img" aria-label="skilldo · AI Agent Skills · ★ 2　·　推送 2026-12-27">
-<title>skilldo · AI Agent Skills · ★ 2　·　推送 2026-12-27</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="126" viewBox="0 0 392 126" role="img" aria-label="SkillDo · Sync AI Agent Skills across coding tools · ★ 2　·　Updated 2026-12-27">
+<title>SkillDo · Sync AI Agent Skills across coding tools · ★ 2　·　Updated 2026-12-27</title>
 <style>
-  .panel{fill:#f8faf7;stroke:#d3ded8}text{fill:#1c2923;font-family:system-ui,"Microsoft YaHei UI","PingFang SC",sans-serif}
-  .name{font-size:19px;font-weight:750}.tag{fill:#584099;font-size:12px;font-weight:650}
-  .meta{fill:#53655c;font:11.5px system-ui,sans-serif}.edge{stroke:#dce6e0}.arrow{stroke:#584099;fill:none}
-  @media(prefers-color-scheme:dark){
-    .panel{fill:#16221c;stroke:#3a4f44}text{fill:#eef6ee}.tag{fill:#c9adff}
-    .meta{fill:#b9cbbf}.edge{stroke:#364b40}.arrow{stroke:#c9adff}
-  }
+text{font-family:system-ui,"Microsoft YaHei UI","PingFang SC",sans-serif;fill:#1c2923}
+.card{fill:#f8faf7;stroke:#d1dbd4}.desc{fill:#394941}.meta{fill:#56665e}
+@media(prefers-color-scheme:dark){
+.card{fill:#151b23;stroke:#303a46}text{fill:#f0f4f8}.desc{fill:#cbd4de}.meta{fill:#a0acba}
+}
 </style>
-<rect class="panel" x=".5" y=".5" width="185" height="93" rx="9"/>
-<text x="12" y="20" class="tag">AI Agent Skills</text>
-<path class="arrow" d="M160 17h12m-5-4 5 4-5 4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="12" y="47" class="name">skilldo</text>
-<path class="edge" d="M12 59h162"/>
-<text x="12" y="77" class="meta">★ 2　·　推送 2026-12-27</text>
+<rect class="card" x=".5" y=".5" width="391" height="125" rx="14"/>
+<g transform="translate(17 17)" stroke-linejoin="round" stroke-linecap="round">
+<rect width="36" height="36" rx="10" fill="#79f0ca"/>
+<path d="M4 14V7Q4 3 8 3h6 M11 8h6q4 0 4 4v5q0 4-4 4h-6q-4 0-4-4v-5q0-4 4-4z" transform="translate(6 6)" stroke="#15211d" stroke-width="1.85" fill="none"/>
+</g>
+<text x="65" y="42" font-size="19" font-weight="700">SkillDo</text>
+<path d="M361 36l11-11m-11 0h11v11" stroke="#84928e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text class="desc" x="18" y="77" font-size="14">Sync AI Agent Skills across coding tools</text>
+<g class="meta" font-size="13"><text class="meta" x="18" y="107">★ 2</text><text class="meta" x="90" y="107" id="release">v0.7.24</text>
+<text class="meta" x="374" y="107" text-anchor="end">Updated 2026-12-27</text></g>
 </svg>

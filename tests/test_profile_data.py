@@ -33,13 +33,13 @@ class ProfileDataTests(unittest.TestCase):
         self.assertEqual(dict(daily)[date(2026, 12, 12)], 1)
         self.assertEqual(dict(daily)[date(2026, 12, 13)], 0)
         self.assertEqual(len(daily), 29)
-        self.assertEqual(activity, [(date(2026, 12, 12), "推送", "TEST/hello")])
+        self.assertEqual(activity, [(date(2026, 12, 12), "Push", "TEST/hello")])
         assets = data.render(0, [("skilldo", None, None)], daily, activity, today)
         for file in assets.values():
             ElementTree.fromstring(file)
             self.assertNotIn("DO_NOT_REPORT", file)
             self.assertNotIn("PRIVATE/repo", file)
-        self.assertIn("推送 未确认", assets["stats/skilldo.svg"])
+        self.assertIn("Updated —", assets["stats/skilldo.svg"])
         self.assertIn("AI Agent Skills", assets["stats/skilldo.svg"])
         self.assertNotIn("QuickLook", data.PROJECTS)
         self.assertIn("peek-pop-cel", assets["github-public-activity.svg"])
@@ -57,10 +57,10 @@ class ProfileDataTests(unittest.TestCase):
                 ))]
         _, recent = data.histogram(rows, True, today)
         self.assertEqual([kind for _, kind, _ in recent],
-                         ["标星", "Fork", "创建仓库", "创建分支", "创建标签"])
+                         ["Star", "Fork", "Create repo", "Create branch", "Create tag"])
         markup = data.activity_card(recent, compact=True, still=True)
         ElementTree.fromstring(markup)
-        for label in ("标星", "Fork", "创建仓库", "创建分支", "创建标签"):
+        for label in ("Star", "Fork", "Create repo", "Create branch", "Create tag"):
             self.assertIn(label, markup)
 
     def test_activity_limited_history_is_unknown_not_zero(self):

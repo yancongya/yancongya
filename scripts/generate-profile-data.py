@@ -15,10 +15,10 @@ OWNER = "yancongya"
 PROJECTS = ("iSparta-next", "wechat-mcp-macos", "mac-dev-cleanup", "skilldo",
             "bitwardenagents", "QuickLook.Plugin.PluginManager", "swarm-builder", "duik-zh")
 EVENT_LABELS = {
-    "PushEvent": "推送", "PullRequestEvent": "拉取请求", "IssuesEvent": "议题",
-    "IssueCommentEvent": "议题评论", "PullRequestReviewEvent": "拉取请求审阅",
-    "PullRequestReviewCommentEvent": "审阅评论", "CreateEvent": "创建引用",
-    "DeleteEvent": "删除引用", "ReleaseEvent": "发布", "ForkEvent": "Fork", "WatchEvent": "标星",
+    "PushEvent": "Push", "PullRequestEvent": "PR", "IssuesEvent": "Issue",
+    "IssueCommentEvent": "Comment", "PullRequestReviewEvent": "Review",
+    "PullRequestReviewCommentEvent": "Review", "CreateEvent": "Create ref",
+    "DeleteEvent": "Delete", "ReleaseEvent": "Release", "ForkEvent": "Fork", "WatchEvent": "Star",
 }
 REPO_NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]*/[A-Za-z0-9_.-]+")
 
@@ -89,12 +89,12 @@ def histogram(rows, exhaustive, today):
         counts[day] += 1
         dates.append(day)
         kind = row.get("type")
-        label = EVENT_LABELS.get(kind, "其他公开事件") if isinstance(kind, str) else "其他公开事件"
+        label = EVENT_LABELS.get(kind, "Other") if isinstance(kind, str) else "Other"
         payload = row.get("payload")
         if kind == "CreateEvent" and isinstance(payload, dict):
             ref_type = payload.get("ref_type")
             if isinstance(ref_type, str):
-                label = {"repository": "创建仓库", "branch": "创建分支", "tag": "创建标签"}.get(ref_type, label)
+                label = {"repository": "Create repo", "branch": "Create branch", "tag": "Create tag"}.get(ref_type, label)
         recent.append((day, label, name))
     oldest = min(dates, default=None)
     # The endpoint only retains a bounded timeline. Even with all pages, the UTC
@@ -122,55 +122,54 @@ def svg(label, height, body, width=740):
 '''
 
 
+# Title, purpose, accent, icon
 REPO_CARDS = {
-    "QuickLook.Plugin.PluginManager": ("插件管理器", "QuickLook 扩展", "#26754e", "#91d1ac"),
-    "skilldo": ("skilldo", "AI Agent Skills", "#584099", "#c9adff"),
-    "iSparta-next": ("iSparta-next", "动图转换", "#26754e", "#91d1ac"),
-    "Eagle2Ae": ("Eagle2Ae", "AE 素材工作流", "#805618", "#edc681"),
-    "scroll-casebook": ("刷案簿", "日报与视频研读", "#584099", "#c9adff"),
-    "compressO": ("compressO", "媒体压缩 · fork", "#53606b", "#b2c0cb"),
-    "RustWTM": ("RustWTM", "Windows 系统 · fork", "#53606b", "#b2c0cb"),
-    "AppMarket": ("AppMarket", "安卓应用源 · fork", "#53606b", "#b2c0cb"),
-    "wechat-mcp-macos": ("WeChat MCP", "微信本地数据", "#26754e", "#91d1ac"),
-    "mac-dev-cleanup": ("mac-dev-cleanup", "Mac 缓存清理", "#805618", "#edc681"),
-    "bitwardenagents": ("Bitwarden", "Agent 密码库管理", "#1f5fbf", "#7cc4f5"),
-    "swarm-builder": ("swarm-builder", "页面重建库", "#584099", "#c9adff"),
-    "duik-zh": ("duik-zh", "Duik 中文文档", "#805618", "#edc681"),
+    "iSparta-next": ("iSparta", "Batch convert and compress animated images", "#c6ef50", "M6 4h6l6 8-6 8H6l6-8Z"),
+    "QuickLook.Plugin.PluginManager": ("QuickLook Plugin Manager", "Manage Windows previews for PAG, SVGA & video", "#a6d5af", "M3 4h7v7H3z M3 14h7v7H3z M13 14h7v7h-7z M15 2l7 2-2 7-7-2z"),
+    "skilldo": ("SkillDo", "Sync AI Agent Skills across coding tools", "#79f0ca", "M4 14V7Q4 3 8 3h6 M11 8h6q4 0 4 4v5q0 4-4 4h-6q-4 0-4-4v-5q0-4 4-4z"),
+    "wechat-mcp-macos": ("WeChat MCP", "Search and summarize WeChat chats on macOS", "#77dca2", "M19 10c0-5-4-7-8-7s-9 3-9 7q0 3 3 5l-1 4 5-2 M22 15a6 5 0 1 0-3 4l2 2-1-3q2-1 2-3 M7 9h.2 M12 9h.2"),
+    "mac-dev-cleanup": ("mac-dev-cleanup", "Clear development caches on macOS", "#ffc47e", "M5 13l6-6 6 6-6 7H4l-2-3z M14 10l7-7 M6 20l3-4 M18 17v5 M15.5 19.5h5"),
+    "bitwardenagents": ("Bitwarden Agents", "Manage Bitwarden vaults with AI agents", "#8ec5ff", "M12 2l9 3v6q0 7-9 11Q3 18 3 11V5z M12 14v2 M14 11a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"),
+    "swarm-builder": ("swarm-builder", "Rebuild web pages with a swarm of cursors", "#c5acff", "M3 3l6 17 3-7 8-3z M17 2v3 M21 15l-3-1 M13 17l5 5"),
+    "duik-zh": ("Duik Docs", "Chinese guide to rigging in After Effects", "#ffd479", "M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"),
 }
 
 
 def repo_card(name, info):
-    title, tag, light, dark = REPO_CARDS[name]
-    label = f"{title} · {tag} · {info}"
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 94" width="186" height="94" role="img" aria-label="{escape(label)}">
-<title>{escape(label)}</title>
+    title, description, color, icon = REPO_CARDS[name]
+    label = escape(f"{title} · {description} · {info}")
+    stars, pushed = info.split("　·　")
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="392" height="126" viewBox="0 0 392 126" role="img" aria-label="{label}">
+<title>{label}</title>
 <style>
-  .panel{{fill:#f8faf7;stroke:#d3ded8}}text{{fill:#1c2923;font-family:system-ui,"Microsoft YaHei UI","PingFang SC",sans-serif}}
-  .name{{font-size:19px;font-weight:750}}.tag{{fill:{light};font-size:12px;font-weight:650}}
-  .meta{{fill:#53655c;font:11.5px system-ui,sans-serif}}.edge{{stroke:#dce6e0}}.arrow{{stroke:{light};fill:none}}
-  @media(prefers-color-scheme:dark){{
-    .panel{{fill:#16221c;stroke:#3a4f44}}text{{fill:#eef6ee}}.tag{{fill:{dark}}}
-    .meta{{fill:#b9cbbf}}.edge{{stroke:#364b40}}.arrow{{stroke:{dark}}}
-  }}
+text{{font-family:system-ui,"Microsoft YaHei UI","PingFang SC",sans-serif;fill:#1c2923}}
+.card{{fill:#f8faf7;stroke:#d1dbd4}}.desc{{fill:#394941}}.meta{{fill:#56665e}}
+@media(prefers-color-scheme:dark){{
+.card{{fill:#151b23;stroke:#303a46}}text{{fill:#f0f4f8}}.desc{{fill:#cbd4de}}.meta{{fill:#a0acba}}
+}}
 </style>
-<rect class="panel" x=".5" y=".5" width="185" height="93" rx="9"/>
-<text x="12" y="20" class="tag">{escape(tag)}</text>
-<path class="arrow" d="M160 17h12m-5-4 5 4-5 4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="12" y="47" class="name">{escape(title)}</text>
-<path class="edge" d="M12 59h162"/>
-<text x="12" y="77" class="meta">{escape(info)}</text>
+<rect class="card" x=".5" y=".5" width="391" height="125" rx="14"/>
+<g transform="translate(17 17)" stroke-linejoin="round" stroke-linecap="round">
+<rect width="36" height="36" rx="10" fill="{color}"/>
+<path d="{icon}" transform="translate(6 6)" stroke="#15211d" stroke-width="1.85" fill="{'#15211d' if name=='iSparta-next' else 'none'}"/>
+</g>
+<text x="65" y="42" font-size="19" font-weight="700">{escape(title)}</text>
+<path d="M361 36l11-11m-11 0h11v11" stroke="#84928e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text class="desc" x="18" y="77" font-size="14">{escape(description)}</text>
+<g class="meta" font-size="13"><text class="meta" x="18" y="107">{escape(stars)}</text><text class="meta" x="90" y="107" id="release"></text>
+<text class="meta" x="374" y="107" text-anchor="end">{escape(pushed)}</text></g>
 </svg>
 """
 
 
 def event_kind(label):
-    if label == "标星":
+    if label == "Star":
         return "star"
     if label == "Fork":
         return "fork"
-    if label.startswith("创建"):
+    if label.startswith("Create"):
         return "create"
-    if label == "推送":
+    if label == "Push":
         return "push"
     return "other"
 
@@ -204,12 +203,12 @@ def activity_card(recent, *, compact=False, still=False):
     if compact:
         row_top, row_h, chip, chip_pad, icon_pad = 54, 34, 24, 5, 4
         title_y, meta_y = 34, 32
-        kind_x, repo_x = pad + 34, pad + 96
+        kind_x, repo_x = pad + 34, pad + 132
         wm_x, wm_y, wm_scale = 406, 132, .36
     else:
         row_top, row_h, chip, chip_pad, icon_pad = 62, 38, 28, 5, 6
         title_y, meta_y = 40, 38
-        kind_x, repo_x = pad + 38, pad + 114
+        kind_x, repo_x = pad + 38, pad + 146
         wm_x, wm_y, wm_scale = 666, 128, .6
     rows = max(1, len(recent))
     height = row_top + rows * row_h + (12 if compact else 14)
@@ -271,12 +270,12 @@ def activity_card(recent, *, compact=False, still=False):
         f'<circle cx="{width}" cy="{height}" r="{int(wm_size * 1.15)}" fill="url(#act-glow)"/>'
         f'<g class="mascot{" compact" if compact else ""}" mask="url(#act-mask)"><g transform="translate({wm_x} {wm_y}) scale({wm_scale})">{illustration}</g></g>'
         f'</g>',
-        text(pad, title_y, "公开活动", "heading").replace('class="heading"', f'class="heading"{heading_style}'),
+        text(pad, title_y, "Activity", "heading").replace('class="heading"', f'class="heading"{heading_style}'),
     ]
     if recent:
-        meta = f"最近 {len(recent)} 条"
+        meta = f"{len(recent)} events"
         if not compact:
-            meta += f" · 截至 {recent[0][0]:%m-%d}"
+            meta += f" · through {recent[0][0]:%m-%d}"
         parts.append(f'<text x="{width - pad}" y="{meta_y}" class="meta" text-anchor="end"{meta_size}>{meta}</text>')
 
     offset_x = (chip - 16) // 2
@@ -297,8 +296,8 @@ def activity_card(recent, *, compact=False, still=False):
             '</g>',
         ]
     if not recent:
-        parts.append(text(pad, row_top + row_h // 2 + 4, "没有可确认的近期公开事件", "muted"))
-    return svg("GitHub 公开活动 · 标星、Fork、创建和推送等近期事件", height, parts, width=width)
+        parts.append(text(pad, row_top + row_h // 2 + 4, "No recent public events", "muted"))
+    return svg("GitHub Activity · recent public events", height, parts, width=width)
 
 
 def activity_grid(daily):
@@ -306,11 +305,11 @@ def activity_grid(daily):
     cells = []
     for i, (day, count) in enumerate(daily):
         level = "unknown" if count is None else f"l{min(count, 4)}"
-        tip = f"{day.isoformat()} UTC · " + ("覆盖不足" if count is None else f"{count} 条")
+        tip = f"{day.isoformat()} UTC · " + ("No data" if count is None else f"{count} events")
         cells.append(f'<rect class="{level}" x="{pad+i*gap:g}" y="17" width="18" height="18" rx="3"><title>{tip}</title></rect>')
     first, last = daily[0][0], daily[-1][0]
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="近 29 个完整 UTC 日 · 公开活动热度">
-<title>近 29 个完整 UTC 日 · 公开活动热度</title>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Public activity over 29 days">
+<title>Public activity over 29 days</title>
 <style>
 text{{fill:#656d76;font:14px system-ui,sans-serif}}.l0{{fill:#ebedf0}}.l1{{fill:#9be9a8}}.l2{{fill:#40c463}}.l3{{fill:#30a14e}}.l4{{fill:#216e39}}.unknown{{fill:none;stroke:#8b949e;stroke-dasharray:2 2}}
 @media(prefers-color-scheme:dark){{text{{fill:#9198a1}}.l0{{fill:#21262d}}.l1{{fill:#0e4429}}.l2{{fill:#006d32}}.l3{{fill:#26a641}}.l4{{fill:#39d353}}}}
@@ -322,9 +321,9 @@ text{{fill:#656d76;font:14px system-ui,sans-serif}}.l0{{fill:#ebedf0}}.l1{{fill:
 
 
 def render(count, projects, daily, recent, today):
-    n_repos = str(count) if count is not None else "未确认"
-    summary = svg(f"公开仓库 {n_repos} · {today} UTC", 26,
-                  [text(10, 17, f"公开仓库 · {n_repos}", "muted")], width=113)
+    n_repos = str(count) if count is not None else "—"
+    summary = svg(f"Repos {n_repos} · {today} UTC", 26,
+                  [text(10, 17, f"Repos · {n_repos}", "muted")], width=113)
     result = {"github-profile-summary.svg": summary}
     if daily:
         result["github-activity-grid.svg"] = activity_grid(daily)
@@ -333,7 +332,7 @@ def render(count, projects, daily, recent, today):
             suffix = ("-compact" if compact else "") + ("-still" if still else "")
             result[f"github-public-activity{suffix}.svg"] = activity_card(recent, compact=compact, still=still)
     for name, stars, pushed in projects:
-        info = f"★ {stars if stars is not None else '未确认'}　·　推送 {pushed or '未确认'}"
+        info = f"★ {stars if stars is not None else '—'}　·　Updated {pushed or '—'}"
         result[f"stats/{name}.svg"] = repo_card(name, info)
     return result
 

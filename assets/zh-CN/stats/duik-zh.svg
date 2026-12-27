@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="126" viewBox="0 0 392 126" role="img" aria-label="Duik 中文文档 · After Effects 角色绑定与动画指南 · ★ 0　·　更新于 2026-12-22">
+<title>Duik 中文文档 · After Effects 角色绑定与动画指南 · ★ 0　·　更新于 2026-12-22</title>
+<style>
+text{font-family:system-ui,"Microsoft YaHei UI","PingFang SC",sans-serif;fill:#1c2923}
+.card{fill:#f8faf7;stroke:#d1dbd4}.desc{fill:#394941}.meta{fill:#56665e}
+@media(prefers-color-scheme:dark){
+.card{fill:#151b23;stroke:#303a46}text{fill:#f0f4f8}.desc{fill:#cbd4de}.meta{fill:#a0acba}
+}
+</style>
+<rect class="card" x=".5" y=".5" width="391" height="125" rx="14"/>
+<g transform="translate(17 17)" stroke-linejoin="round" stroke-linecap="round">
+<rect width="36" height="36" rx="10" fill="#ffd479"/>
+<path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15" transform="translate(6 6)" stroke="#15211d" stroke-width="1.85" fill="none"/>
+</g>
+<text x="65" y="42" font-size="19" font-weight="700">Duik 中文文档</text>
+<path d="M361 36l11-11m-11 0h11v11" stroke="#84928e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text class="desc" x="18" y="77" font-size="14">After Effects 角色绑定与动画指南</text>
+<g class="meta" font-size="13"><text class="meta" x="18" y="107">★ 0</text><text class="meta" x="90" y="107" id="release"></text>
+<text class="meta" x="374" y="107" text-anchor="end">更新于 2026-12-22</text></g>
+</svg>
