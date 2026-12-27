@@ -21,9 +21,10 @@ jobs:
       - uses: actions/checkout@v7
       - run: python3 -B -m unittest discover -s tests
       - run: python3 scripts/generate-profile-data.py
+      - run: python3 scripts/releases.py
       - name: Commit only generated profile assets
         run: |
-          git add -- assets/github-profile-summary.svg assets/github-activity-grid.svg 'assets/profile-hero*.svg' 'assets/github-public-activity*.svg' assets/stats/
+          git add -- README.md assets/github-profile-summary.svg assets/github-activity-grid.svg 'assets/profile-hero*.svg' 'assets/github-public-activity*.svg' assets/stats/
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore: refresh public GitHub profile data'
           git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"

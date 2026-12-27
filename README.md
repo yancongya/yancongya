@@ -9,13 +9,21 @@
 
 ## 我做的工具
 
-| 项目 | 能帮你做什么 | 获取 |
-| :--- | :--- | :--- |
-| [**iSparta**](https://yancongya.github.io/iSparta-next/) | 把 PNG 序列批量导出为 APNG、WebP 或 GIF，按交付要求限制文件大小。 | [下载桌面版](https://github.com/yancongya/iSparta-next/releases/latest) |
-| [**QuickLook 插件管理器**](https://yancongya.github.io/QuickLook.Plugin.PluginManager/) | 在 Windows 上安装、更新和备份 QuickLook 插件。 | [下载插件](https://github.com/yancongya/QuickLook.Plugin.PluginManager/releases/latest) |
-| [**skilldo**](https://yancongya.github.io/skilldo/) | 一次安装 Agent Skills，同步到多个 AI 编程工具。 | [下载最新版](https://github.com/yancongya/skilldo/releases/latest) |
+| 项目 | 能帮你做什么 | 演示 | 下载 |
+| :--- | :--- | :--- | :--- |
+| [**iSparta**](https://yancongya.github.io/iSparta-next/) | 批量转换 APNG、WebP、GIF 和 PNG 序列，控制导出大小。 | [宣传片](https://yancongya.github.io/iSparta-next/assets/isparta-promo.mp4) | [v3.12.0](https://github.com/yancongya/iSparta-next/releases/latest) |
+| [**QuickLook 插件管理器**](https://yancongya.github.io/QuickLook.Plugin.PluginManager/) | 在 Windows 上安装、更新和备份 QuickLook 插件。 | [操作视频](https://yancongya.github.io/QuickLook.Plugin.PluginManager/assets/showcase.mp4) | [v1.4.0](https://github.com/yancongya/QuickLook.Plugin.PluginManager/releases/latest) |
+| [**SkillDo**](https://yancongya.github.io/skilldo/) | 一次安装 Agent Skills，同步到多个 AI 编程工具。 | [官网演示](https://yancongya.github.io/skilldo/#modes) | [v0.7.24](https://github.com/yancongya/skilldo/releases/latest) |
 
-做动效的朋友，也可以用我的 QuickLook 插件直接预览 [透明视频](https://github.com/yancongya/QuickLook.Plugin.AlphaVideoViewer)、[PAG](https://github.com/yancongya/QuickLook.Plugin.PagViewer) 和 [SVGA](https://github.com/yancongya/QuickLook.Plugin.SvgaViewer)。
+### QuickLook 动效预览插件合集
+
+在 Windows 文件资源管理器中选中文件，按空格就能预览。用上面的插件管理器统一管理，也可以单独下载。
+
+| 插件 | 适合预览 | 下载 |
+| :--- | :--- | :--- |
+| [AlphaVideoViewer](https://yancongya.github.io/QuickLook.Plugin.AlphaVideoViewer/) | 透明视频，包括 AlphaPlayer、腾讯 VAP 和 YYEVA | [v1.1.1](https://github.com/yancongya/QuickLook.Plugin.AlphaVideoViewer/releases/latest) |
+| [PagViewer](https://yancongya.github.io/QuickLook.Plugin.PagViewer/) | PAG 动画 | [v1.3.4](https://github.com/yancongya/QuickLook.Plugin.PagViewer/releases/latest) |
+| [SvgaViewer](https://yancongya.github.io/QuickLook.Plugin.SvgaViewer/) | SVGA 1.x 和 2.x 动画 | [v1.1.2](https://github.com/yancongya/QuickLook.Plugin.SvgaViewer/releases/latest) |
 
 ## 项目动态
 
@@ -77,7 +85,7 @@
 <hr>
 
 <p>
-  <img src="assets/support/beg-bowl.svg?v=beg-v2" width="520" alt="行行好吧：手捧搪瓷碗" />
+  <img src="assets/support/beg-bowl.svg?v=beg-v3" width="520" alt="行行好吧：手捧搪瓷碗" />
 </p>
 
 <p align="center">
