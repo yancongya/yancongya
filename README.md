@@ -7,7 +7,17 @@
   </picture></a>
 </p>
 
-## 项目
+## 我做的工具
+
+| 项目 | 能帮你做什么 | 获取 |
+| :--- | :--- | :--- |
+| [**iSparta**](https://yancongya.github.io/iSparta-next/) | 把 PNG 序列批量导出为 APNG、WebP 或 GIF，按交付要求限制文件大小。 | [下载桌面版](https://github.com/yancongya/iSparta-next/releases/latest) |
+| [**QuickLook 插件管理器**](https://yancongya.github.io/QuickLook.Plugin.PluginManager/) | 在 Windows 上安装、更新和备份 QuickLook 插件。 | [下载插件](https://github.com/yancongya/QuickLook.Plugin.PluginManager/releases/latest) |
+| [**skilldo**](https://yancongya.github.io/skilldo/) | 一次安装 Agent Skills，同步到多个 AI 编程工具。 | [下载最新版](https://github.com/yancongya/skilldo/releases/latest) |
+
+做动效的朋友，也可以用我的 QuickLook 插件直接预览 [透明视频](https://github.com/yancongya/QuickLook.Plugin.AlphaVideoViewer)、[PAG](https://github.com/yancongya/QuickLook.Plugin.PagViewer) 和 [SVGA](https://github.com/yancongya/QuickLook.Plugin.SvgaViewer)。
+
+## 项目动态
 
 <p>
   <a href="https://yancongya.github.io/iSparta-next/"><img src="assets/stats/iSparta-next.svg" width="174" alt="iSparta-next · 动图转换" /></a>
@@ -30,6 +40,9 @@
   </picture>
 </p>
 
+<details>
+<summary>查看最近 29 天的 GitHub 公开活动</summary>
+
 <p><img src="assets/github-activity-grid.svg?v=grid-v2" width="960" alt="最近 29 个完整 UTC 日的公开活动格子条；空心格表示数据覆盖不足" /></p>
 
 <p>
@@ -42,6 +55,8 @@
     </picture>
   </a>
 </p>
+
+</details>
 
 ## 技术栈
 
