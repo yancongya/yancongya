@@ -5,7 +5,7 @@
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/profile-hero-compact-still.svg" />
     <source media="(max-width: 600px)" srcset="assets/profile-hero-compact.svg" />
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-hero-still.svg" />
-    <img src="assets/profile-hero.svg?v=hero-v2" width="960" alt="yancongya · Motion designer and developer" />
+    <img src="assets/profile-hero.svg?v=hero-v3" width="960" alt="yancongya · Motion designer and developer" />
   </picture></a>
 </p>
 

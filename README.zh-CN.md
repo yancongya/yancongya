@@ -5,7 +5,7 @@
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/zh-CN/profile-hero-compact-still.svg" />
     <source media="(max-width: 600px)" srcset="assets/zh-CN/profile-hero-compact.svg" />
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/zh-CN/profile-hero-still.svg" />
-    <img src="assets/zh-CN/profile-hero.svg?v=hero-v2" width="960" alt="烟囱鸭 · 动画设计与独立开发" />
+    <img src="assets/zh-CN/profile-hero.svg?v=hero-v3" width="960" alt="烟囱鸭 · 做动画，也写代码" />
   </picture></a>
 </p>
 

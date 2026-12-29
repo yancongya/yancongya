@@ -7,8 +7,9 @@ ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
 BASE = "https://github.com/yancongya/yancongya/blob/main/"
 COPY = {
+    "Motion design, desktop tools and agent skills.": "烟囱鸭的动画作品、桌面工具和 Agent Skills。",
     "Convert &amp; compress": "\u52a8\u56fe\u8f6c\u6362\u4e0e\u538b\u7f29",
-    "yancongya · Motion designer and developer": "烟囱鸭 · 动画设计与独立开发",
+    "yancongya · Motion designer and developer": "烟囱鸭 · 做动画，也写代码",
     "Projects ↗": "我的项目 ↗",
     "## Stack": "## 技术栈",
     "## Connect": "## 联系我",
@@ -28,8 +29,8 @@ COPY = {
     "Public activity over 29 days": "最近 29 天的公开活动",
     "Stack: ": "技术栈：",
     "Scallion Duck and a tip jar": "烟囱鸭和打赏碗",
-    "Motion designer &amp; developer": "动画设计师 · 独立开发者",
-    "I build tools for animators.": "给做动画的人写工具。",
+    "I animate and write code.": "做动画，也写代码。",
+    "I just wanted fewer clicks.": "本来只想少点几下鼠标。",
     "Est. 2020": "2020 加入",
     ">yancongya</text>": ">烟囱鸭</text>",
     ">Desktop<": ">桌面工具<",
