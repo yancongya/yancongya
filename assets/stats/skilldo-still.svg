@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="126" viewBox="0 0 392 126" role="img" aria-label="SkillDo · Sync AI Agent Skills across coding tools · ★ 2　·　Updated 2026-12-29">
+<title>SkillDo · Sync skills across AI tools</title>
+<style>
+text:where(:not([fill])){font-family:system-ui,"Microsoft YaHei UI","PingFang SC",sans-serif;fill:#1c2923}
+.card{fill:#f8faf7;stroke:#d1dbd4}.desc{fill:#394941}.meta{fill:#56665e}
+@media(prefers-color-scheme:dark){
+.card{fill:#151b23;stroke:#303a46}text:where(:not([fill])){fill:#f0f4f8}.desc{fill:#cbd4de}.meta{fill:#a0acba}
+}
+</style>
+<rect class="card" x=".5" y=".5" width="391" height="125" rx="14"/>
+<style></style><g transform="translate(10.0 10.0) scale(0.048828125)">
+  <title id="skilldo-title">SkillDo</title>
+  <desc id="skilldo-description">A terminal prompt on two stacked Skill cards</desc>
+  <style>
+    #mark { --front: #0B0D12; --prompt: #F4F7F6; --front-outline: transparent; }
+    @media (prefers-color-scheme: dark) {
+      #mark { --front: #161A22; --prompt: #FFFFFF; --front-outline: #F4F7F6; }
+    }
+    #light:target ~ #mark { --front: #0B0D12; --prompt: #F4F7F6; --front-outline: transparent; }
+    #dark:target ~ #mark { --front: #161A22; --prompt: #FFFFFF; --front-outline: #F4F7F6; }
+  </style>
+  <g id="light"/>
+  <g id="dark"/>
+  <g id="mark">
+    <rect x="142" y="126" width="660" height="660" rx="154" fill="#78F2C2"/>
+    <rect x="222" y="206" width="660" height="660" rx="154" fill="var(--front)" stroke="var(--front-outline)" stroke-width="18"/>
+    <path d="M405 393 548 536 405 679" fill="none" stroke="var(--prompt)" stroke-width="82" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M625 678h124" fill="none" stroke="var(--prompt)" stroke-width="82" stroke-linecap="round"/>
+  </g>
+</g><text x="63" y="42" font-size="19" font-weight="700">SkillDo</text><text class="desc" x="18" y="77" font-size="14">Sync skills across AI tools</text><text class="meta" x="18" y="107" font-size="13">★ 2</text><text class="meta" x="72" y="107" font-size="13" id="release">v0.7.24</text><path d="M361 36l11-11m-11 0h11v11" fill="none" stroke="#84928e" stroke-width="1.8"/><g stroke-linejoin="round" stroke-linecap="round" transform="translate(221 15)"><path d="M40 48H59V19H87" fill="none" stroke="#547b86" stroke-width="2"/><rect x="80" y="9" width="40" height="22" rx="6" fill="#455673"/><rect x="81" y="10" width="38" height="20" rx="5" fill="#1c2b40"/><path d="M86 16l4 4-4 4m6 0h5" fill="none" stroke="#f0f6ff" stroke-width="1.8"/><circle cx="111" cy="19" r="9" fill="#76edbc"/><path d="M107 19l3 3 5-6" fill="none" stroke="#141d2e" stroke-width="2.2"/><path d="M40 48H59V48H87" fill="none" stroke="#547b86" stroke-width="2"/><rect x="80" y="38" width="40" height="22" rx="6" fill="#455673"/><rect x="81" y="39" width="38" height="20" rx="5" fill="#1c2b40"/><path d="M86 45l4 4-4 4m6 0h5" fill="none" stroke="#f0f6ff" stroke-width="1.8"/><circle cx="111" cy="48" r="9" fill="#76edbc"/><path d="M107 48l3 3 5-6" fill="none" stroke="#141d2e" stroke-width="2.2"/><path d="M40 48H59V77H87" fill="none" stroke="#547b86" stroke-width="2"/><rect x="80" y="67" width="40" height="22" rx="6" fill="#455673"/><rect x="81" y="68" width="38" height="20" rx="5" fill="#1c2b40"/><path d="M86 74l4 4-4 4m6 0h5" fill="none" stroke="#f0f6ff" stroke-width="1.8"/><circle cx="111" cy="77" r="9" fill="#76edbc"/><path d="M107 77l3 3 5-6" fill="none" stroke="#141d2e" stroke-width="2.2"/><rect x="6" y="24" width="37" height="44" rx="6" fill="#3f8d85"/><rect x="11" y="29" width="37" height="44" rx="6" fill="#76edbc"/><path d="M20 42l8 8-8 8m11 0h8" fill="none" stroke="#141d2e" stroke-width="3.5"/></g></svg>

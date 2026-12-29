@@ -12,8 +12,10 @@ from urllib.request import Request, urlopen
 from xml.sax.saxutils import escape
 
 if __name__ == "__main__":
+    from brandkit import cards
     from brandkit.isparta import build as isparta
 else:
+    from scripts.brandkit import cards
     from scripts.brandkit.isparta import build as isparta
 
 OWNER = "yancongya"
@@ -345,7 +347,9 @@ def render(count, projects, daily, recent, today):
                     False, still, stars=stars if stars is not None else "—", version="—"
                 )
         else:
-            result[f"stats/{name}.svg"] = repo_card(name, info)
+            template = repo_card(name, info)
+            result[f"stats/{name}.svg"] = cards.render(name, template, False)
+            result[f"stats/{name}-still.svg"] = cards.render(name, template, True)
     return result
 
 

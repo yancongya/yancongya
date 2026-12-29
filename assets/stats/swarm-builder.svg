@@ -1,20 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="392" height="126" viewBox="0 0 392 126" role="img" aria-label="swarm-builder · Rebuild web pages with a swarm of cursors · ★ 0　·　Updated 2026-11-12">
-<title>swarm-builder · Rebuild web pages with a swarm of cursors · ★ 0　·　Updated 2026-11-12</title>
+<title>swarm-builder · Build pages with cursors</title>
 <style>
-text{font-family:system-ui,"Microsoft YaHei UI","PingFang SC",sans-serif;fill:#1c2923}
+text:where(:not([fill])){font-family:system-ui,"Microsoft YaHei UI","PingFang SC",sans-serif;fill:#1c2923}
 .card{fill:#f8faf7;stroke:#d1dbd4}.desc{fill:#394941}.meta{fill:#56665e}
 @media(prefers-color-scheme:dark){
-.card{fill:#151b23;stroke:#303a46}text{fill:#f0f4f8}.desc{fill:#cbd4de}.meta{fill:#a0acba}
+.card{fill:#151b23;stroke:#303a46}text:where(:not([fill])){fill:#f0f4f8}.desc{fill:#cbd4de}.meta{fill:#a0acba}
 }
 </style>
 <rect class="card" x=".5" y=".5" width="391" height="125" rx="14"/>
-<g transform="translate(17 17)" stroke-linejoin="round" stroke-linecap="round">
+<style>@keyframes anim0{0%,19%,100%{opacity:0;transform:scale(.65)}29%,83%{opacity:1;transform:scale(1)}} .anim0{transform-origin:94px 40px;animation:anim0 5.5s ease-in-out -4.0200000000000005s infinite}@keyframes anim1{0%,10%,100%{transform:translate(25px,-34px)}25%{transform:none}29%{transform:scale(.78)}34%,81%{transform:none}} .anim1{transform-origin:94px 40px;animation:anim1 5.5s ease-in-out -4.0200000000000005s infinite}@keyframes anim2{0%,34%,100%{opacity:0;transform:scale(.65)}44%,83%{opacity:1;transform:scale(1)}} .anim2{transform-origin:38px 68px;animation:anim2 5.5s ease-in-out -4.0200000000000005s infinite}@keyframes anim3{0%,10%,100%{transform:translate(-36px,-42px)}40%{transform:none}44%{transform:scale(.78)}49%,81%{transform:none}} .anim3{transform-origin:38px 68px;animation:anim3 5.5s ease-in-out -4.0200000000000005s infinite}@keyframes anim4{0%,49%,100%{opacity:0;transform:scale(.65)}59%,83%{opacity:1;transform:scale(1)}} .anim4{transform-origin:90px 67px;animation:anim4 5.5s ease-in-out -4.0200000000000005s infinite}@keyframes anim5{0%,10%,100%{transform:translate(23px,10px)}55%{transform:none}59%{transform:scale(.78)}64%,81%{transform:none}} .anim5{transform-origin:90px 67px;animation:anim5 5.5s ease-in-out -4.0200000000000005s infinite}</style><g transform="translate(17 17)" stroke-linejoin="round" stroke-linecap="round">
 <rect width="36" height="36" rx="10" fill="#c5acff"/>
 <path d="M3 3l6 17 3-7 8-3z M17 2v3 M21 15l-3-1 M13 17l5 5" transform="translate(6 6)" stroke="#15211d" stroke-width="1.85" fill="none"/>
-</g>
-<text x="65" y="42" font-size="19" font-weight="700">swarm-builder</text>
-<path d="M361 36l11-11m-11 0h11v11" stroke="#84928e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text class="desc" x="18" y="77" font-size="14">Rebuild web pages with a swarm of cursors</text>
-<g class="meta" font-size="13"><text class="meta" x="18" y="107">★ 0</text><text class="meta" x="90" y="107" id="release"></text>
-<text class="meta" x="374" y="107" text-anchor="end">Updated 2026-11-12</text></g>
-</svg>
+</g><text x="63" y="42" font-size="19" font-weight="700">swarm-builder</text><text class="desc" x="18" y="77" font-size="14">Build pages with cursors</text><text class="meta" x="18" y="107" font-size="13">★ 0</text><text class="meta" x="72" y="107" font-size="13" id="release">Updated 2026-11-12</text><path d="M361 36l11-11m-11 0h11v11" fill="none" stroke="#84928e" stroke-width="1.8"/><g stroke-linejoin="round" stroke-linecap="round" transform="translate(221 15)"><rect x="11" y="10" width="106" height="76" rx="8" fill="#475777"/><rect x="12" y="11" width="104" height="74" rx="7" fill="#23304a"/><circle cx="19" cy="17" r="1.6" fill="#fc9388"/><circle cx="25" cy="17" r="1.6" fill="#ffce71"/><circle cx="31" cy="17" r="1.6" fill="#76edbc"/><g class="anim0"><rect x="18" y="25" width="92" height="22" rx="4" fill="#bba7ff"/><rect x="24" y="31" width="41" height="4" rx="3" fill="#141d2e"/><rect x="24" y="39" width="26" height="2" rx="3" fill="#655486"/></g><g class="anim1"><path d="M94 40l5 19 4-8 9-3Z" fill="#beabff" stroke="#141d2e" stroke-width="1.5"/></g><g class="anim2"><rect x="18" y="52" width="42" height="27" rx="4" fill="#498590"/><circle cx="39" cy="65" r="8" fill="#76edbc"/></g><g class="anim3"><path d="M38 68l5 19 4-8 9-3Z" fill="#76edbc" stroke="#141d2e" stroke-width="1.5"/></g><g class="anim4"><rect x="65" y="52" width="45" height="27" rx="4" fill="#765998"/><rect x="71" y="59" width="31" height="4" rx="3" fill="#f0f6ff"/><rect x="71" y="68" width="23" height="3" rx="3" fill="#beabff"/></g><g class="anim5"><path d="M90 67l5 19 4-8 9-3Z" fill="#ffce71" stroke="#141d2e" stroke-width="1.5"/></g></g></svg>

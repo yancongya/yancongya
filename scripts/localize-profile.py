@@ -7,6 +7,13 @@ ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
 BASE = "https://github.com/yancongya/yancongya/blob/main/"
 COPY = {
+    "Preview PAG, SVGA &amp; video": "空格预览 PAG、SVGA 和视频",
+    "Sync skills across AI tools": "跨工具同步 AI 技能",
+    "Summarize chats on Mac": "搜索和整理微信聊天记录",
+    "Clear Mac dev caches": "清理 Mac 开发缓存",
+    "Vault access for AI agents": "让 AI 助手访问密码库",
+    "Build pages with cursors": "用一群光标搭建网页",
+    "Rigging in After Effects": "AE 角色绑定中文教程",
     "Motion design, desktop tools and agent skills.": "烟囱鸭的动画作品、桌面工具和 Agent Skills。",
     "Convert &amp; compress": "\u52a8\u56fe\u8f6c\u6362\u4e0e\u538b\u7f29",
     "yancongya · Motion designer and developer": "烟囱鸭 · 做动画，也写代码",

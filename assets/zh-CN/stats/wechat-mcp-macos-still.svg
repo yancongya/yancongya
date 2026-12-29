@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="126" viewBox="0 0 392 126" role="img" aria-label="WeChat MCP · 在 Mac 上搜索微信记录、整理群聊摘要 · ★ 10　·　更新于 2026-12-17">
+<title>WeChat MCP · 搜索和整理微信聊天记录</title>
+<style>
+text:where(:not([fill])){font-family:system-ui,"Microsoft YaHei UI","PingFang SC",sans-serif;fill:#1c2923}
+.card{fill:#f8faf7;stroke:#d1dbd4}.desc{fill:#394941}.meta{fill:#56665e}
+@media(prefers-color-scheme:dark){
+.card{fill:#151b23;stroke:#303a46}text:where(:not([fill])){fill:#f0f4f8}.desc{fill:#cbd4de}.meta{fill:#a0acba}
+}
+</style>
+<rect class="card" x=".5" y=".5" width="391" height="125" rx="14"/>
+<style></style><g transform="translate(17 17)" stroke-linejoin="round" stroke-linecap="round">
+<rect width="36" height="36" rx="10" fill="#77dca2"/>
+<path d="M19 10c0-5-4-7-8-7s-9 3-9 7q0 3 3 5l-1 4 5-2 M22 15a6 5 0 1 0-3 4l2 2-1-3q2-1 2-3 M7 9h.2 M12 9h.2" transform="translate(6 6)" stroke="#15211d" stroke-width="1.85" fill="none"/>
+</g><text x="63" y="42" font-size="19" font-weight="700">WeChat MCP</text><text class="desc" x="18" y="77" font-size="14">搜索和整理微信聊天记录</text><text class="meta" x="18" y="107" font-size="13">★ 10</text><text class="meta" x="72" y="107" font-size="13" id="release">更新于 2026-12-17</text><path d="M361 36l11-11m-11 0h11v11" fill="none" stroke="#84928e" stroke-width="1.8"/><g stroke-linejoin="round" stroke-linecap="round" transform="translate(221 15)"><rect x="28" y="10" width="72" height="76" rx="9" fill="#5fb886"/><rect x="24" y="6" width="72" height="76" rx="9" fill="#f0f6ff"/><rect x="34" y="17" width="32" height="5" rx="3" fill="#33485e"/><path d="M34 36l3 3 5-6" fill="none" stroke="#1c9664" stroke-width="2.1"/><rect x="48" y="35" width="40" height="3" rx="3" fill="#667c93"/><path d="M34 50l3 3 5-6" fill="none" stroke="#1c9664" stroke-width="2.1"/><rect x="48" y="49" width="35" height="3" rx="3" fill="#667c93"/><path d="M34 64l3 3 5-6" fill="none" stroke="#1c9664" stroke-width="2.1"/><rect x="48" y="63" width="30" height="3" rx="3" fill="#667c93"/><path d="M98 9q0 7 7 7-7 0-7 7 0-7-7-7 7 0 7-7" fill="#76edbc" stroke="none" stroke-width="2"/><path d="M109 21q0 7 7 7-7 0-7 7 0-7-7-7 7 0 7-7" fill="#ffce71" stroke="none" stroke-width="2"/></g></svg>

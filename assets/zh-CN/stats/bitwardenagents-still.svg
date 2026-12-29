@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="126" viewBox="0 0 392 126" role="img" aria-label="Bitwarden Agents · 用 AI 助手管理 Bitwarden 密码库 · ★ 2　·　更新于 2026-10-13">
+<title>Bitwarden Agents · 让 AI 助手访问密码库</title>
+<style>
+text:where(:not([fill])){font-family:system-ui,"Microsoft YaHei UI","PingFang SC",sans-serif;fill:#1c2923}
+.card{fill:#f8faf7;stroke:#d1dbd4}.desc{fill:#394941}.meta{fill:#56665e}
+@media(prefers-color-scheme:dark){
+.card{fill:#151b23;stroke:#303a46}text:where(:not([fill])){fill:#f0f4f8}.desc{fill:#cbd4de}.meta{fill:#a0acba}
+}
+</style>
+<rect class="card" x=".5" y=".5" width="391" height="125" rx="14"/>
+<style></style><g transform="translate(17 17)" stroke-linejoin="round" stroke-linecap="round">
+<rect width="36" height="36" rx="10" fill="#8ec5ff"/>
+<path d="M12 2l9 3v6q0 7-9 11Q3 18 3 11V5z M12 14v2 M14 11a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z" transform="translate(6 6)" stroke="#15211d" stroke-width="1.85" fill="none"/>
+</g><text x="63" y="42" font-size="17" font-weight="700">Bitwarden Agents</text><text class="desc" x="18" y="77" font-size="14">让 AI 助手访问密码库</text><text class="meta" x="18" y="107" font-size="13">★ 2</text><text class="meta" x="72" y="107" font-size="13" id="release">更新于 2026-10-13</text><path d="M361 36l11-11m-11 0h11v11" fill="none" stroke="#84928e" stroke-width="1.8"/><g stroke-linejoin="round" stroke-linecap="round" transform="translate(221 15)"><path d="M64 4L99 15V42Q99 75 64 91Q29 75 29 42V15Z" fill="#345fad" stroke="#8fc8ff" stroke-width="2.5"/><path d="M64 11L92 20V42Q92 68 64 83Z" fill="#274a8c" stroke="none" stroke-width="2"/><path d="M51 45V34a13 13 0 0 1 26 0v11" fill="none" stroke="#f0f6ff" stroke-width="6"/><rect x="43" y="39" width="42" height="29" rx="7" fill="#b8dbff"/><path d="M54 52l7 7 13-13" fill="none" stroke="#154781" stroke-width="4"/><path d="M104 18q0 7 7 7-7 0-7 7 0-7-7-7 7 0 7-7" fill="#ffce71" stroke="none" stroke-width="2"/><path d="M20 51q0 7 7 7-7 0-7 7 0-7-7-7 7 0 7-7" fill="#90cdfd" stroke="none" stroke-width="2"/></g></svg>

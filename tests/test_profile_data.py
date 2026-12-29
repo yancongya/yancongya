@@ -12,6 +12,21 @@ SPEC.loader.exec_module(data)
 
 
 class BrandKitTests(unittest.TestCase):
+    def test_project_cards(self):
+        root = Path(__file__).resolve().parents[1]
+        for lang, prefix in [("", ""), (".zh-CN", "zh-CN/")]:
+            md = (root / f"README{lang}.md").read_text(encoding="utf8")
+            for slug in data.PROJECTS:
+                for suffix in ("", "-still"):
+                    path = f"assets/{prefix}stats/{slug}{suffix}.svg"
+                    self.assertEqual(md.count(path), 1, path)
+                    markup = (root / path).read_text(encoding="utf8")
+                    svg = ElementTree.fromstring(markup)
+                    self.assertEqual(svg.get("viewBox"), "0 0 392 126")
+                    self.assertTrue(svg.find('.//*[@id="release"]').text)
+                    if slug != "iSparta-next":
+                        self.assertEqual("@keyframes" in markup, not suffix, path)
+
     def test_profile_order_and_variants(self):
         root = Path(__file__).resolve().parents[1]
         for lang, prefix in [("", ""), (".zh-CN", "zh-CN/")]:

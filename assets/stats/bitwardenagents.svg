@@ -1,20 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="392" height="126" viewBox="0 0 392 126" role="img" aria-label="Bitwarden Agents · Manage Bitwarden vaults with AI agents · ★ 2　·　Updated 2026-10-13">
-<title>Bitwarden Agents · Manage Bitwarden vaults with AI agents · ★ 2　·　Updated 2026-10-13</title>
+<title>Bitwarden Agents · Vault access for AI agents</title>
 <style>
-text{font-family:system-ui,"Microsoft YaHei UI","PingFang SC",sans-serif;fill:#1c2923}
+text:where(:not([fill])){font-family:system-ui,"Microsoft YaHei UI","PingFang SC",sans-serif;fill:#1c2923}
 .card{fill:#f8faf7;stroke:#d1dbd4}.desc{fill:#394941}.meta{fill:#56665e}
 @media(prefers-color-scheme:dark){
-.card{fill:#151b23;stroke:#303a46}text{fill:#f0f4f8}.desc{fill:#cbd4de}.meta{fill:#a0acba}
+.card{fill:#151b23;stroke:#303a46}text:where(:not([fill])){fill:#f0f4f8}.desc{fill:#cbd4de}.meta{fill:#a0acba}
 }
 </style>
 <rect class="card" x=".5" y=".5" width="391" height="125" rx="14"/>
-<g transform="translate(17 17)" stroke-linejoin="round" stroke-linecap="round">
+<style>@keyframes anim0{0%,22%,82%,100%{transform:none}38%,69%{transform:translateY(-9px) rotate(26deg)}} .anim0{transform-origin:77px 42px;animation:anim0 5.5s ease-in-out -3.35s infinite}@keyframes anim1{0%,28%,82%,100%{opacity:1}37%,72%{opacity:0}} .anim1{transform-origin:0 0;animation:anim1 5.5s ease-in-out -3.35s infinite}@keyframes anim2{0%,35%,100%{opacity:0;transform:scale(.65)}45%,70%{opacity:1;transform:scale(1)}} .anim2{transform-origin:64px 52px;animation:anim2 5.5s ease-in-out -3.35s infinite}@keyframes anim3{0%,43%,100%{opacity:0;transform:scale(.65)}53%,73%{opacity:1;transform:scale(1)}} .anim3{transform-origin:64px 48px;animation:anim3 5.5s ease-in-out -3.35s infinite}</style><g transform="translate(17 17)" stroke-linejoin="round" stroke-linecap="round">
 <rect width="36" height="36" rx="10" fill="#8ec5ff"/>
 <path d="M12 2l9 3v6q0 7-9 11Q3 18 3 11V5z M12 14v2 M14 11a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z" transform="translate(6 6)" stroke="#15211d" stroke-width="1.85" fill="none"/>
-</g>
-<text x="65" y="42" font-size="19" font-weight="700">Bitwarden Agents</text>
-<path d="M361 36l11-11m-11 0h11v11" stroke="#84928e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text class="desc" x="18" y="77" font-size="14">Manage Bitwarden vaults with AI agents</text>
-<g class="meta" font-size="13"><text class="meta" x="18" y="107">★ 2</text><text class="meta" x="90" y="107" id="release"></text>
-<text class="meta" x="374" y="107" text-anchor="end">Updated 2026-10-13</text></g>
-</svg>
+</g><text x="63" y="42" font-size="17" font-weight="700">Bitwarden Agents</text><text class="desc" x="18" y="77" font-size="14">Vault access for AI agents</text><text class="meta" x="18" y="107" font-size="13">★ 2</text><text class="meta" x="72" y="107" font-size="13" id="release">Updated 2026-10-13</text><path d="M361 36l11-11m-11 0h11v11" fill="none" stroke="#84928e" stroke-width="1.8"/><g stroke-linejoin="round" stroke-linecap="round" transform="translate(221 15)"><path d="M64 4L99 15V42Q99 75 64 91Q29 75 29 42V15Z" fill="#345fad" stroke="#8fc8ff" stroke-width="2.5"/><path d="M64 11L92 20V42Q92 68 64 83Z" fill="#274a8c" stroke="none" stroke-width="2"/><g class="anim0"><path d="M51 45V34a13 13 0 0 1 26 0v11" fill="none" stroke="#f0f6ff" stroke-width="6"/></g><rect x="43" y="39" width="42" height="29" rx="7" fill="#b8dbff"/><g class="anim1"><circle cx="64" cy="51" r="4" fill="#141d2e"/><rect x="62" y="51" width="4" height="10" rx="3" fill="#141d2e"/></g><g class="anim2"><path d="M54 52l7 7 13-13" fill="none" stroke="#154781" stroke-width="4"/></g><g class="anim3"><path d="M104 18q0 7 7 7-7 0-7 7 0-7-7-7 7 0 7-7" fill="#ffce71" stroke="none" stroke-width="2"/><path d="M20 51q0 7 7 7-7 0-7 7 0-7-7-7 7 0 7-7" fill="#90cdfd" stroke="none" stroke-width="2"/></g></g></svg>
