@@ -16,6 +16,6 @@ Select a file in Windows File Explorer and press Space to preview it.
 
 | Plugin | Formats | Download |
 | --- | --- | --- |
-| [AlphaVideoViewer](https://yancongya.github.io/QuickLook.Plugin.AlphaVideoViewer/) | AlphaPlayer, Tencent VAP, YYEVA | [v1.1.2](https://github.com/yancongya/QuickLook.Plugin.AlphaVideoViewer/releases/latest) |
-| [PagViewer](https://yancongya.github.io/QuickLook.Plugin.PagViewer/) | PAG animations | [v1.3.5](https://github.com/yancongya/QuickLook.Plugin.PagViewer/releases/latest) |
-| [SvgaViewer](https://yancongya.github.io/QuickLook.Plugin.SvgaViewer/) | SVGA 1.x and 2.x | [v1.1.3](https://github.com/yancongya/QuickLook.Plugin.SvgaViewer/releases/latest) |
+| [AlphaVideoViewer](https://yancongya.github.io/QuickLook.Plugin.AlphaVideoViewer/) | AlphaPlayer, Tencent VAP, YYEVA | [v1.2.0](https://github.com/yancongya/QuickLook.Plugin.AlphaVideoViewer/releases/latest) |
+| [PagViewer](https://yancongya.github.io/QuickLook.Plugin.PagViewer/) | PAG animations | [v1.4.0](https://github.com/yancongya/QuickLook.Plugin.PagViewer/releases/latest) |
+| [SvgaViewer](https://yancongya.github.io/QuickLook.Plugin.SvgaViewer/) | SVGA 1.x and 2.x | [v1.2.0](https://github.com/yancongya/QuickLook.Plugin.SvgaViewer/releases/latest) |
